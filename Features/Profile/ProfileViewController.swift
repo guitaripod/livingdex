@@ -9,8 +9,11 @@ import UIKit
 final class ProfileViewController: UIViewController, UITableViewDataSource, UITableViewDelegate {
     private let tableView = UITableView(frame: .zero, style: .insetGrouped)
     private let headerView = ProfileHeaderView()
+    private let recentView = RecentCatchesView()
     private let pro = ProAccess.shared
     private var cancellables = Set<AnyCancellable>()
+    private var dexObserver: AnyObject?
+    private var recentEntries: [DexEntry] = []
 
     private enum Row {
         case stat(title: String, value: String)
@@ -34,6 +37,11 @@ final class ProfileViewController: UIViewController, UITableViewDataSource, UITa
             })
         navigationItem.rightBarButtonItem?.title = String(localized: "Settings")
         view.backgroundColor = .systemGroupedBackground
+        configureSideBar()
+        recentView.onSelect = { [weak self] entry in
+            self?.navigationController?.pushViewController(CardDetailViewController(entry: entry), animated: true)
+        }
+        observeCollection()
         tableView.translatesAutoresizingMaskIntoConstraints = false
         tableView.dataSource = self
         tableView.delegate = self
@@ -86,6 +94,34 @@ final class ProfileViewController: UIViewController, UITableViewDataSource, UITa
 
     private static let headerHeight: CGFloat = 210
 
+    /// The foot of a vertical bar: the two places this tab leads to, each one press.
+    private func configureSideBar() {
+        let guideItem = UIBarButtonItem(
+            title: String(localized: "Guide"), image: UIImage(systemName: "book.fill"),
+            primaryAction: UIAction { [weak self] _ in
+                self?.navigationController?.pushViewController(FieldGuideViewController(), animated: true)
+            })
+        let boardsItem = UIBarButtonItem(
+            title: String(localized: "Boards"), image: UIImage(systemName: "trophy.fill"),
+            primaryAction: UIAction { [weak self] _ in
+                guard let self else { return }
+                GameCenterService.shared.presentDashboard(from: self)
+            })
+        toolbarItems = [guideItem, boardsItem]
+    }
+
+    /// Keeps the recent-catch shelf in step with the collection, including a catch made in the
+    /// Field while this tab waits behind it.
+    private func observeCollection() {
+        dexObserver = CollectionStore.shared.observeDex { [weak self] entries in
+            MainActor.assumeIsolated {
+                guard let self else { return }
+                self.recentEntries = entries
+                self.recentView.show(entries)
+            }
+        }
+    }
+
     private lazy var stackedLeading = tableView.leadingAnchor.constraint(equalTo: view.leadingAnchor)
     private lazy var splitLeading = tableView.leadingAnchor.constraint(
         equalTo: view.centerXAnchor, constant: AdaptiveLayout.foldGap / 2)
@@ -93,6 +129,10 @@ final class ProfileViewController: UIViewController, UITableViewDataSource, UITa
         headerView.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor, constant: DesignSystem.Spacing.s),
         headerView.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor),
         headerView.trailingAnchor.constraint(equalTo: view.centerXAnchor, constant: -AdaptiveLayout.foldGap / 2),
+        recentView.topAnchor.constraint(equalTo: headerView.bottomAnchor, constant: 20),
+        recentView.leadingAnchor.constraint(equalTo: headerView.leadingAnchor),
+        recentView.trailingAnchor.constraint(equalTo: headerView.trailingAnchor),
+        recentView.bottomAnchor.constraint(lessThanOrEqualTo: view.safeAreaLayoutGuide.bottomAnchor, constant: -12),
     ]
     private var arrangement = AdaptiveLayout.Arrangement.stacked
 
@@ -116,13 +156,17 @@ final class ProfileViewController: UIViewController, UITableViewDataSource, UITa
         if resolved == .sideBySide {
             tableView.tableHeaderView = nil
             headerView.translatesAutoresizingMaskIntoConstraints = false
+            recentView.translatesAutoresizingMaskIntoConstraints = false
             view.addSubview(headerView)
+            view.addSubview(recentView)
+            recentView.show(recentEntries)
             stackedLeading.isActive = false
             splitLeading.isActive = true
             NSLayoutConstraint.activate(paneConstraints)
         } else {
             NSLayoutConstraint.deactivate(paneConstraints)
             headerView.removeFromSuperview()
+            recentView.removeFromSuperview()
             headerView.translatesAutoresizingMaskIntoConstraints = true
             headerView.frame = CGRect(x: 0, y: 0, width: tableView.bounds.width, height: Self.headerHeight)
             tableView.tableHeaderView = headerView

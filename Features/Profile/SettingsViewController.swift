@@ -21,6 +21,7 @@ final class SettingsViewController: UIViewController {
         super.viewDidLoad()
         title = String(localized: "Settings")
         view.backgroundColor = .systemGroupedBackground
+        configureSideBar()
         embedList()
     }
 
@@ -32,6 +33,20 @@ final class SettingsViewController: UIViewController {
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
         refreshList()
+    }
+
+    /// The foot of a vertical bar: the two things people open Settings for, each one press.
+    private func configureSideBar() {
+        let creditsItem = UIBarButtonItem(
+            title: String(localized: "Credits"), image: UIImage(systemName: "heart.text.square"),
+            primaryAction: UIAction { [weak self] _ in
+                self?.navigationController?.pushViewController(CreditsViewController(), animated: true)
+            })
+        let logsItem = UIBarButtonItem(
+            title: String(localized: "Logs"), image: UIImage(systemName: "square.and.arrow.up"),
+            primaryAction: UIAction { [weak self] _ in self?.exportLogs() })
+        logsItem.accessibilityLabel = String(localized: "Export logs")
+        toolbarItems = [creditsItem, logsItem]
     }
 
     /// Builds every row again from the current state.

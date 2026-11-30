@@ -42,6 +42,7 @@ enum AdaptiveLayout {
 final class ScrollColumn {
     let maxWidth: NSLayoutConstraint
     private let centering: NSLayoutConstraint
+    private let leading: NSLayoutConstraint
 
     /// Pins `scrollView` to the horizontal safe area of `view` and `content` to a centred,
     /// width-capped column inside the scroll view's content.
@@ -59,8 +60,9 @@ final class ScrollColumn {
         fill.priority = .defaultHigh
         centering = content.centerXAnchor.constraint(equalTo: contentGuide.centerXAnchor)
         centering.priority = UILayoutPriority(rawValue: 999)
+        leading = scrollView.leadingAnchor.constraint(equalTo: safe.leadingAnchor)
         NSLayoutConstraint.activate([
-            scrollView.leadingAnchor.constraint(equalTo: safe.leadingAnchor),
+            leading,
             scrollView.trailingAnchor.constraint(equalTo: safe.trailingAnchor),
             contentGuide.widthAnchor.constraint(equalTo: frame.widthAnchor),
             content.topAnchor.constraint(equalTo: contentGuide.topAnchor, constant: top),
@@ -72,6 +74,15 @@ final class ScrollColumn {
             fill,
         ])
     }
+
+    /// Moves the scroll view in from the leading safe edge, or back to it, when a rail or a
+    /// list column takes the leading part of a wide window.
+    func setLeadingInset(_ inset: CGFloat) {
+        leadingInset = inset
+        leading.constant = inset
+    }
+
+    private(set) var leadingInset: CGFloat = 0
 
     /// Moves the column's centre from the safe area's centre to the window's, so a split down
     /// the middle of the window lands on the fold when a vertical bar takes one side.

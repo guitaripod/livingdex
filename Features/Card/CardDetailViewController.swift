@@ -42,6 +42,7 @@ final class CardDetailViewController: UIViewController {
         title = entry.commonName
         navigationItem.largeTitleDisplayMode = .never
         configureNavigationActions()
+        configureSideBar()
         buildLayout()
         fetchCall()
     }
@@ -67,6 +68,14 @@ final class CardDetailViewController: UIViewController {
         overflowItem.title = String(localized: "More")
         overflowItem.accessibilityLabel = String(localized: "More")
         navigationItem.rightBarButtonItems = [shareItem, overflowItem]
+    }
+
+    /// The foot of a vertical bar keeps the next catch one press from the card the person is reading.
+    private func configureSideBar() {
+        let catchItem = UIBarButtonItem(
+            title: String(localized: "Catch"), image: UIImage(systemName: "camera.fill"),
+            primaryAction: UIAction { [weak self] _ in self?.tabBarController?.selectedIndex = 0 })
+        toolbarItems = [catchItem]
     }
 
     private func shareCatch() {

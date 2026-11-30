@@ -33,6 +33,10 @@ final class DexViewController: UIViewController, UICollectionViewDelegate, UISea
     private var searchWork: DispatchWorkItem?
     private lazy var locationManager = CLLocationManager()
     private var awaitingRegionFix = false
+    private var searchItem: UIBarButtonItem!
+    private var modeItem: UIBarButtonItem!
+    private var catchItem: UIBarButtonItem!
+    private var readingItems: [UIBarButtonItem] = []
 
     private enum Sort: String, CaseIterable {
         case recent = "Recent", name = "A–Z", rarity = "Rarity"
@@ -66,7 +70,6 @@ final class DexViewController: UIViewController, UICollectionViewDelegate, UISea
         navigationItem.largeTitleDisplayMode = .never
         segmented.selectedSegmentIndex = 0
         segmented.addTarget(self, action: #selector(modeChanged), for: .valueChanged)
-        navigationItem.titleView = segmented
         #if DEBUG
         if ["caught", "reveal", "search"].contains(DemoSeeder.route) { segmented.selectedSegmentIndex = 1; mode = .caught }
         #endif
@@ -74,6 +77,7 @@ final class DexViewController: UIViewController, UICollectionViewDelegate, UISea
         configureCollectionView()
         configureDataSource()
         configureSearch()
+        configureSideBar()
         updateBarButtons()
         startObserving()
         locationManager.delegate = self
@@ -190,7 +194,21 @@ final class DexViewController: UIViewController, UICollectionViewDelegate, UISea
         searchController.obscuresBackgroundDuringPresentation = false
         searchController.searchBar.placeholder = String(localized: "Search species")
         navigationItem.searchController = searchController
-        navigationItem.preferredSearchBarPlacement = .integrated
+        updateSearchPlacement()
+    }
+
+    override func viewDidLayoutSubviews() {
+        super.viewDidLayoutSubviews()
+        updateSearchPlacement()
+    }
+
+    /// In a vertical bar the search is a button rather than a field, because a field is centred in
+    /// the navigation bar and a book pose puts the fold through its middle.
+    private func updateSearchPlacement() {
+        let placement: UINavigationItem.SearchBarPlacement =
+            VerticalBar.isPresent(in: traitCollection) ? .integratedButton : .integrated
+        guard navigationItem.preferredSearchBarPlacement != placement else { return }
+        navigationItem.preferredSearchBarPlacement = placement
     }
 
     /// Sort (Caught only) + realm filter + a caught/uncaught filter (Nearby only).
@@ -200,6 +218,24 @@ final class DexViewController: UIViewController, UICollectionViewDelegate, UISea
             menu: buildFilterMenu())
         item.title = String(localized: "Filter")
         navigationItem.rightBarButtonItems = [item]
+        modeItem.title = mode == .nearby ? String(localized: "Caught") : String(localized: "Nearby")
+        modeItem.image = UIImage(systemName: mode == .nearby ? "list.bullet.rectangle" : "mappin.and.ellipse")
+    }
+
+    /// The foot of a vertical bar: find what the person is looking for, switch rooms, and the one
+    /// action this screen exists for. Plain bar items with an icon and a title, never a menu.
+    private func configureSideBar() {
+        searchItem = UIBarButtonItem(
+            title: String(localized: "Search"), image: UIImage(systemName: "magnifyingglass"),
+            primaryAction: UIAction { [weak self] _ in self?.focusSearch() })
+        modeItem = UIBarButtonItem(
+            title: String(localized: "Caught"), image: UIImage(systemName: "list.bullet.rectangle"),
+            primaryAction: UIAction { [weak self] _ in self?.toggleMode() })
+        catchItem = UIBarButtonItem(
+            title: String(localized: "Catch"), image: UIImage(systemName: "camera.fill"),
+            primaryAction: UIAction { [weak self] _ in self?.goToField() })
+        readingItems = [searchItem, modeItem, catchItem]
+        toolbarItems = readingItems
     }
 
     private func buildFilterMenu() -> UIMenu {
@@ -207,6 +243,7 @@ final class DexViewController: UIViewController, UICollectionViewDelegate, UISea
         if mode == .caught {
             let sortActions = Sort.allCases.map { s in
                 UIAction(title: s.displayName, state: sort == s ? .on : .off) { [weak self] _ in
+                    self?.view.endEditing(true)
                     self?.sort = s; self?.updateBarButtons(); self?.reload()
                 }
             }
@@ -214,6 +251,7 @@ final class DexViewController: UIViewController, UICollectionViewDelegate, UISea
         }
         let realmActions = ([Realm?.none] + Realm.allCases.map { Optional($0) }).map { r in
             UIAction(title: r.map { RealmArt.displayName($0) } ?? String(localized: "All realms"), state: realmFilter == r ? .on : .off) { [weak self] _ in
+                self?.view.endEditing(true)
                 self?.realmFilter = r; self?.updateBarButtons(); self?.reload()
             }
         }
@@ -221,12 +259,26 @@ final class DexViewController: UIViewController, UICollectionViewDelegate, UISea
         if mode == .nearby {
             let showActions = CaughtFilter.allCases.map { f in
                 UIAction(title: f.title, state: caughtFilter == f ? .on : .off) { [weak self] _ in
+                    self?.view.endEditing(true)
                     self?.caughtFilter = f; self?.updateBarButtons(); self?.reload()
                 }
             }
             children.append(UIMenu(title: String(localized: "Show"), options: .displayInline, children: showActions))
         }
         return UIMenu(children: children)
+    }
+
+    private func focusSearch() {
+        guard let searchController = navigationItem.searchController else { return }
+        view.endEditing(true)
+        searchController.isActive = true
+        searchController.searchBar.becomeFirstResponder()
+    }
+
+    private func toggleMode() {
+        view.endEditing(true)
+        segmented.selectedSegmentIndex = segmented.selectedSegmentIndex == 0 ? 1 : 0
+        modeChanged()
     }
 
     // MARK: Search
@@ -377,6 +429,7 @@ final class DexViewController: UIViewController, UICollectionViewDelegate, UISea
     }
 
     private func configureHeaderView(_ header: DexHeaderView) {
+        header.embedModeControl(segmented)
         header.realmStrip.onSelect = { [weak self] realm in
             guard let self else { return }
             self.realmFilter = realm

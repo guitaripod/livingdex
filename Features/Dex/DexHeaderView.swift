@@ -8,6 +8,7 @@ import UIKit
 final class DexHeaderView: UICollectionReusableView {
     static let elementKind = "DexHeaderView"
 
+    private let modeHolder = UIView()
     private let countLabel = UILabel()
     private let captionLabel = UILabel()
     private let track = UIView()
@@ -36,7 +37,10 @@ final class DexHeaderView: UICollectionReusableView {
         fill.backgroundColor = DesignSystem.Color.accent
         fill.layer.cornerRadius = 4
 
-        for v in [countLabel, captionLabel, track, realmStrip] { v.translatesAutoresizingMaskIntoConstraints = false; addSubview(v) }
+        for v in [modeHolder, countLabel, captionLabel, track, realmStrip] {
+            v.translatesAutoresizingMaskIntoConstraints = false
+            addSubview(v)
+        }
         fill.translatesAutoresizingMaskIntoConstraints = false
         track.addSubview(fill)
 
@@ -44,7 +48,12 @@ final class DexHeaderView: UICollectionReusableView {
         stripTop = realmStrip.topAnchor.constraint(equalTo: track.bottomAnchor, constant: 16)
         stripHeight = realmStrip.heightAnchor.constraint(equalToConstant: RealmStripView.preferredHeight)
         NSLayoutConstraint.activate([
-            countLabel.topAnchor.constraint(equalTo: topAnchor, constant: 10),
+            modeHolder.topAnchor.constraint(equalTo: topAnchor, constant: 8),
+            modeHolder.leadingAnchor.constraint(equalTo: leadingAnchor, constant: 20),
+            modeHolder.trailingAnchor.constraint(lessThanOrEqualTo: trailingAnchor, constant: -20),
+            modeHolder.heightAnchor.constraint(equalToConstant: 32),
+
+            countLabel.topAnchor.constraint(equalTo: modeHolder.bottomAnchor, constant: 10),
             countLabel.leadingAnchor.constraint(equalTo: leadingAnchor, constant: 20),
             countLabel.trailingAnchor.constraint(lessThanOrEqualTo: trailingAnchor, constant: -20),
 
@@ -77,6 +86,20 @@ final class DexHeaderView: UICollectionReusableView {
 
     @available(*, unavailable)
     required init?(coder: NSCoder) { fatalError() }
+
+    /// Puts the Nearby/Caught switch in the header, where the fold of a book pose falls between
+    /// columns instead of through the middle of a navigation-bar control.
+    func embedModeControl(_ control: UISegmentedControl) {
+        guard control.superview !== modeHolder else { return }
+        control.translatesAutoresizingMaskIntoConstraints = false
+        modeHolder.addSubview(control)
+        NSLayoutConstraint.activate([
+            control.topAnchor.constraint(equalTo: modeHolder.topAnchor),
+            control.leadingAnchor.constraint(equalTo: modeHolder.leadingAnchor),
+            control.trailingAnchor.constraint(lessThanOrEqualTo: modeHolder.trailingAnchor),
+            control.bottomAnchor.constraint(equalTo: modeHolder.bottomAnchor),
+        ])
+    }
 
     func showCompletion(caught: Int, total: Int, title: String) {
         let pct = total > 0 ? Int((Double(caught) / Double(total) * 100).rounded()) : 0

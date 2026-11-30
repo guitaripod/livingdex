@@ -34,6 +34,9 @@ final class FieldViewController: UIViewController {
     private var tallHUDConstraints: [NSLayoutConstraint] = []
     private var wideHUDConstraints: [NSLayoutConstraint] = []
     private var isWideHUD = false
+    private var isBarPresent = false
+    private var captureBottom: NSLayoutConstraint!
+    private var creditsItem: UIBarButtonItem!
 
     private var pinchGesture: UIPinchGestureRecognizer!
     private var focusTapGesture: UITapGestureRecognizer!
@@ -65,12 +68,14 @@ final class FieldViewController: UIViewController {
         view.backgroundColor = .black
         camera.previewLayer.opacity = 0
         view.layer.addSublayer(camera.previewLayer)
+        registerForBarPresence()
 
         loadingView.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(loadingView)
 
         setupHUD()
         setupGestures()
+        configureSideBar()
         observeCredits()
         observeModelRegion()
 
@@ -96,9 +101,36 @@ final class FieldViewController: UIViewController {
 
     override func viewDidLayoutSubviews() {
         super.viewDidLayoutSubviews()
+        applyBarPresence()
+        applyTabBarInset()
         camera.previewLayer.frame = view.bounds
         let wide = view.bounds.width > view.bounds.height
         if wide != isWideHUD { applyHUDLayout(wide: wide) }
+    }
+
+    /// Lifts the tall HUD's shutter above a tab bar that floats along the bottom, so the app's
+    /// primary control is never half-hidden behind the glass.
+    private func applyTabBarInset() {
+        guard !isBarPresent, let tabBar = tabBarController?.tabBar, !tabBar.isHidden else {
+            captureBottom?.constant = -DesignSystem.Spacing.l
+            return
+        }
+        let frame = tabBar.convert(tabBar.bounds, to: view)
+        let obstruction = max(0, view.bounds.maxY - frame.minY)
+        let extra = max(0, obstruction - view.safeAreaInsets.bottom)
+        captureBottom?.constant = -(DesignSystem.Spacing.l + extra)
+    }
+
+    /// Follows the bar moving between a side edge and a horizontal bar while the camera runs.
+    private func registerForBarPresence() {
+        #if canImport(UIKit, _version: 9127.0.85)
+        if #available(iOS 27.1, *) {
+            registerForTraitChanges(UITraitCollection.systemTraitsAffectingVerticalBarEdge) {
+                (controller: FieldViewController, _: UITraitCollection) in
+                MainActor.assumeIsolated { controller.applyBarPresence() }
+            }
+        }
+        #endif
     }
 
     /// In a landscape window the capture control docks to the trailing edge, centred
@@ -281,12 +313,14 @@ final class FieldViewController: UIViewController {
 
         let statusCentering = statusChip.centerXAnchor.constraint(equalTo: view.centerXAnchor)
         statusCentering.priority = .defaultHigh
+        captureBottom = captureButton.bottomAnchor.constraint(
+            equalTo: view.safeAreaLayoutGuide.bottomAnchor, constant: -DesignSystem.Spacing.l)
         tallHUDConstraints = [
             statusCentering,
             photosButton.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor, constant: DesignSystem.Spacing.l),
             photosButton.centerYAnchor.constraint(equalTo: captureButton.centerYAnchor),
             captureButton.centerXAnchor.constraint(equalTo: view.centerXAnchor),
-            captureButton.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor, constant: -DesignSystem.Spacing.l),
+            captureBottom,
             zoomChip.centerXAnchor.constraint(equalTo: view.centerXAnchor),
             zoomChip.bottomAnchor.constraint(equalTo: captureButton.topAnchor, constant: -DesignSystem.Spacing.m),
         ]
@@ -326,6 +360,38 @@ final class FieldViewController: UIViewController {
             permissionView.topAnchor.constraint(equalTo: view.topAnchor),
             permissionView.bottomAnchor.constraint(equalTo: view.bottomAnchor),
         ])
+    }
+
+    /// With a vertical bar the camera's controls live in it: the wallet at the top, and the two
+    /// ways to catch something without aiming at the foot beside the shutter, which stays a ring on
+    /// the canvas for the thumb. A horizontal bar keeps the whole HUD on the photo instead.
+    private func configureSideBar() {
+        let photoItem = UIBarButtonItem(
+            title: String(localized: "Photo"), image: UIImage(systemName: "photo.on.rectangle"),
+            primaryAction: UIAction { [weak self] _ in self?.chooseFromLibrary() })
+        let sampleItem = UIBarButtonItem(
+            title: String(localized: "Sample"), image: UIImage(systemName: "sparkles"),
+            primaryAction: UIAction { [weak self] _ in self?.trySample() })
+        toolbarItems = [photoItem, sampleItem]
+        creditsItem = UIBarButtonItem(
+            title: String(localized: "Credits"), image: UIImage(systemName: "sparkles.rectangle.stack"),
+            primaryAction: UIAction { [weak self] _ in self?.didTapCredits() })
+        creditsItem.accessibilityLabel = String(localized: "Identifications")
+        navigationItem.rightBarButtonItem = creditsItem
+    }
+
+    /// Moves the wallet and the photo button into the bar when the window has one, and back onto the
+    /// canvas when it does not, so neither control is ever drawn twice.
+    private func applyBarPresence() {
+        let vertical = VerticalBar.isPresent(in: traitCollection)
+        guard vertical != isBarPresent else { return }
+        isBarPresent = vertical
+        if isPreviewRevealed {
+            dismissGates()
+        } else {
+            photosButton.isHidden = true
+            creditsButton.isHidden = true
+        }
     }
 
     private func setupGestures() {
@@ -487,8 +553,8 @@ final class FieldViewController: UIViewController {
         permissionView.isHidden = true
         captureButton.isHidden = !visibility.showsCloudIdentification
         statusChip.isHidden = false
-        photosButton.isHidden = false
-        creditsButton.isHidden = !creditsKnown || !visibility.showsCredits
+        photosButton.isHidden = isBarPresent
+        creditsButton.isHidden = isBarPresent || !creditsKnown || !visibility.showsCredits
     }
 
     /// Enables the live controls once a device is confirmed attached — driven by
@@ -846,7 +912,14 @@ final class FieldViewController: UIViewController {
             #endif
             self.creditsKnown = isPro || balance != nil
             self.creditsButton.configure(balance: balance ?? 0, isPro: isPro)
-            if !self.captureButton.isHidden { self.creditsButton.isHidden = !self.creditsKnown }
+            self.creditsItem.title = isPro
+                ? String(localized: "Pro") : (balance.map(String.init) ?? String(localized: "Credits"))
+            self.creditsItem.image = UIImage(
+                systemName: isPro ? "sparkles.rectangle.stack.fill" : "sparkles.rectangle.stack")
+            self.creditsItem.badge = isPro ? nil : balance.map { .count(max(0, $0)) }
+            if !self.captureButton.isHidden {
+                self.creditsButton.isHidden = self.isBarPresent || !self.creditsKnown
+            }
         }
         .store(in: &cancellables)
     }
@@ -900,6 +973,7 @@ extension FieldViewController {
     }
 
     private func revealDemoHUD() {
+        isPreviewRevealed = true
         loadingView.isHidden = true
         permissionView.isHidden = true
         dismissGates()
@@ -907,6 +981,8 @@ extension FieldViewController {
         torchButton.isHidden = false
         creditsKnown = true
         creditsButton.configure(balance: 27, isPro: false)
+        creditsItem.title = "27"
+        creditsItem.badge = .count(27)
         creditsButton.isHidden = false
         if ProcessInfo.processInfo.environment["LIVINGDEX_DEMO_HINT"] != nil {
             AppSettings.hasSeenFieldHint = false

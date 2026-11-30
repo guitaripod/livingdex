@@ -114,7 +114,7 @@ final class PaywallViewController: UIViewController {
         backdrop.show(art: "realm-animals", animated: false)
 
         scrollView.alwaysBounceVertical = true
-        scrollView.contentInsetAdjustmentBehavior = .never
+        scrollView.contentInsetAdjustmentBehavior = .never  // duo-audit:ignore pinned between the safe area and the purchase bar, so its insets are set by hand
         view.addSubview(scrollView)
 
         cardsStack.axis = .vertical

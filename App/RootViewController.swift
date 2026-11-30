@@ -25,9 +25,13 @@ final class RootViewController: UITabBarController, UITabBarControllerDelegate {
         let field = FieldViewController()
         field.tabBarItem = UITabBarItem(
             title: String(localized: "Field"), image: UIImage(systemName: "camera.viewfinder"), selectedImage: nil)
+        let fieldNav = ChromeNavigationController(rootViewController: field)
+        fieldNav.keepsNavigationBarHidden = true
+        fieldNav.setNavigationBarHidden(true, animated: false)
+        fieldNav.tabBarItem = field.tabBarItem
 
         viewControllers = [
-            field,
+            fieldNav,
             wrap(DexViewController(), title: String(localized: "Dex"), symbol: "square.grid.2x2.fill"),
             wrap(ProfileViewController(), title: String(localized: "Profile"), symbol: "person.crop.circle.fill"),
         ]
@@ -53,7 +57,7 @@ final class RootViewController: UITabBarController, UITabBarControllerDelegate {
     private func wrap(_ vc: UIViewController, title: String, symbol: String) -> UINavigationController {
         vc.title = title
         vc.tabBarItem = UITabBarItem(title: title, image: UIImage(systemName: symbol), selectedImage: nil)
-        let nav = UINavigationController(rootViewController: vc)
+        let nav = ChromeNavigationController(rootViewController: vc)
         nav.navigationBar.prefersLargeTitles = true
         return nav
     }
