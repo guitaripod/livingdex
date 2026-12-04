@@ -1,4 +1,5 @@
 import MidgarCore
+import MidgarStage
 import UIKit
 
 @main
@@ -9,6 +10,7 @@ final class AppDelegate: UIResponder, UIApplicationDelegate {
     ) -> Bool {
         LivingDexMidgar.configureLogging()
         LivingDexMidgar.shared.start()
+        MidgarHeroRenderer.prepare()
         ReviewPrompt.beginSession()
         _ = DatabaseManager.shared
         #if DEBUG

@@ -1,10 +1,15 @@
+import MidgarStage
 import UIKit
 
-/// The top of the Pro paywall: the fan of rarity-framed cards the first run opened with, the promise, why the
+/// The top of the Pro paywall: the person's own catches on the hero stage (`PaywallStage`), the promise, why the
 /// paywall is showing, and what Pro adds. Every benefit is something Pro really changes on this device.
 final class PaywallHeroView: UIView {
-    private let fan = CardFanView()
-    private var entranceDone = false
+    private let stage = MidgarHeroView(look: PaywallStage.look)
+
+    /// How far the stage's light reaches past it: up to the top of the scrolling column, out to the sheet's
+    /// edges, and down behind the headline.
+    private static let bleed = UIEdgeInsets(
+        top: DesignSystem.Spacing.s, left: DesignSystem.Spacing.l, bottom: 44, right: DesignSystem.Spacing.l)
 
     init(reason: String, showsCloudEntries: Bool = !OnDeviceNarrator.isAvailable) {
         super.init(frame: .zero)
@@ -21,24 +26,29 @@ final class PaywallHeroView: UIView {
         text.spacing = 6
         text.setCustomSpacing(DesignSystem.Spacing.s, after: title)
 
-        let stack = UIStackView(arrangedSubviews: [fan, text, Self.benefits(showsCloudEntries: showsCloudEntries)])
+        stage.surface = .dark
+        stage.bleed = Self.bleed
+        let stack = UIStackView(arrangedSubviews: [stage, text, Self.benefits(showsCloudEntries: showsCloudEntries)])
         stack.axis = .vertical
         stack.spacing = DesignSystem.Spacing.m
-        stack.setCustomSpacing(DesignSystem.Spacing.s, after: fan)
+        stack.setCustomSpacing(DesignSystem.Spacing.s, after: stage)
         addSubview(stack)
         stack.pinEdges(to: self)
-        fan.heightAnchor.constraint(equalToConstant: 140).isActive = true
+        stage.heightAnchor.constraint(equalToConstant: PaywallStage.height).isActive = true
+        Task { [stage] in stage.show(await PaywallStage.cards()) }
     }
 
     @available(*, unavailable)
     required init?(coder: NSCoder) { fatalError() }
 
-    /// Deals the cards in once, the first time the paywall is on screen.
-    func playEntrance() {
-        guard !entranceDone else { return }
-        entranceDone = true
-        guard !Motion.reduced else { return }
-        fan.playEntrance()
+    /// Sends a swell of light out from the cards, as when another plan is chosen.
+    func pulse() {
+        stage.pulse()
+    }
+
+    /// Lights the stage up for a purchase that went through.
+    func celebrate() {
+        stage.celebrate()
     }
 
     private static func benefits(showsCloudEntries: Bool) -> UIView {

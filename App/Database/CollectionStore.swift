@@ -79,6 +79,17 @@ final class CollectionStore: Sendable {
         try dbQueue.read { try DexEntry.fetchCount($0) }
     }
 
+    /// The species caught most recently that have a photo, newest first.
+    func latestCatches(limit: Int) throws -> [DexEntry] {
+        try dbQueue.read { db in
+            try DexEntry
+                .filter(Column("bestImagePath") != "")
+                .order(Column("lastCaughtAt").desc)
+                .limit(limit)
+                .fetchAll(db)
+        }
+    }
+
     /// Collection summary: total unique species, total catches, and a per-rarity
     /// breakdown — the progress surface for the Profile tab.
     struct Stats: Sendable {

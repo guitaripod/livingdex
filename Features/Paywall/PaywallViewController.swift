@@ -1,11 +1,12 @@
 import Combine
 import MidgarCommerce
 import MidgarCore
+import MidgarStage
 import UIKit
 
 /// Living Dex Pro's paywall — the naturalist's field companion tier, in the dark illustrated look of the first run.
 /// Shown at the end of the first run, from the Profile "Identifications" row, the Field credits meter, a growing Dex
-/// and the credits-exhausted capture path. The card fan and what Pro changes on top, selectable plan cards where the
+/// and the credits-exhausted capture path. The person's own catches on the hero stage and what Pro changes on top, selectable plan cards where the
 /// billed price dominates, the annual default-selected, a single dynamic CTA pinned with its price line, honest live
 /// pricing with a loading/unavailable state, and Restore in the bar and the footer.
 ///
@@ -47,6 +48,7 @@ final class PaywallViewController: UIViewController {
     private var selectedIndex = 0
     private var isPurchasing = false
     private var isRestoring = false
+    private var isCelebrating = false
     private lazy var restoreBarItem = UIBarButtonItem(
         primaryAction: UIAction(title: String(localized: "Restore"), image: UIImage(systemName: "arrow.clockwise")) { [weak self] _ in
             self?.restore()
@@ -69,7 +71,6 @@ final class PaywallViewController: UIViewController {
 
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
-        hero.playEntrance()
         noteShownOnce()
     }
 
@@ -223,7 +224,7 @@ final class PaywallViewController: UIViewController {
             .sink { [weak self] isPro in
                 guard isPro else { return }
                 UINotificationFeedbackGenerator().notificationOccurred(.success)
-                self?.dismissPaywall()
+                self?.celebrateThenDismiss()
             }
             .store(in: &cancellables)
 
@@ -234,6 +235,18 @@ final class PaywallViewController: UIViewController {
                 self?.dismissPaywall()
             }
             .store(in: &cancellables)
+    }
+
+    /// Lets the hero celebrate Pro arriving, then closes the paywall once the celebration has been seen.
+    private func celebrateThenDismiss() {
+        guard !isCelebrating else { return }
+        isCelebrating = true
+        updateCTA()
+        hero.celebrate()
+        Task { [weak self] in
+            if let watched = MidgarHeroView.celebrationWorthWatching { try? await Task.sleep(for: watched) }
+            self?.dismissPaywall()
+        }
     }
 
     private func render(_ state: PaywallPlansState) {
@@ -285,6 +298,7 @@ final class PaywallViewController: UIViewController {
         guard index != selectedIndex, plans.indices.contains(index) else { return }
         selectedIndex = index
         Haptics.tap()
+        hero.pulse()
         for (i, card) in cards.enumerated() { card.isSelected = (i == index) }
         updateCTA()
     }
@@ -296,7 +310,7 @@ final class PaywallViewController: UIViewController {
             trialNoteLabel.text = nil
             return
         }
-        ctaButton.isEnabled = !isPurchasing
+        ctaButton.isEnabled = !isPurchasing && !isCelebrating
         let plan = plans[selectedIndex]
         ctaButton.configuration?.title = ctaTitle(for: plan)
         trialNoteLabel.text = trialNote(for: plan)
@@ -377,7 +391,7 @@ final class PaywallViewController: UIViewController {
     }
 
     @objc private func didTapCTA() {
-        guard plans.indices.contains(selectedIndex) else { return }
+        guard !isCelebrating, plans.indices.contains(selectedIndex) else { return }
         let plan = plans[selectedIndex]
         setPurchasing(true)
         Task { [weak self] in
@@ -437,7 +451,7 @@ final class PaywallViewController: UIViewController {
 
     private func setPurchasing(_ purchasing: Bool) {
         isPurchasing = purchasing
-        ctaButton.isEnabled = !purchasing
+        ctaButton.isEnabled = !purchasing && !isCelebrating
         ctaButton.configuration?.showsActivityIndicator = purchasing
         cards.forEach { $0.isEnabled = !purchasing }
     }

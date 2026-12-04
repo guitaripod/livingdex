@@ -43,7 +43,8 @@ enum ImageStore {
         return UIImage(contentsOfFile: url.path)
     }
 
-    private static func resolve(_ relativePath: String) -> URL? {
+    /// Where the photo stored at `relativePath` lies, for a reader that decodes it at its own size.
+    static func resolve(_ relativePath: String) -> URL? {
         guard let support = try? FileManager.default.url(
             for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: false)
         else { return nil }

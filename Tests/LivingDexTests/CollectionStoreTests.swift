@@ -9,11 +9,14 @@ final class CollectionStoreTests: XCTestCase {
         return CollectionStore(dbQueue: db.dbQueue)
     }
 
-    private func sighting(species: String = "gbif:1", rarity: Rarity = .common, enriched: Bool = false) -> Sighting {
+    private func sighting(
+        species: String = "gbif:1", rarity: Rarity = .common, enriched: Bool = false, capturedAt: Date = Date(),
+        imagePath: String = "x.jpg"
+    ) -> Sighting {
         Sighting(
             id: UUID().uuidString, speciesId: species, commonName: "Test", scientificName: "Testus testus",
-            realm: .animals, rarity: rarity, confidence: 0.9, capturedAt: Date(),
-            latitude: nil, longitude: nil, elevationMeters: nil, imagePath: "x.jpg", pokedexEntry: nil,
+            realm: .animals, rarity: rarity, confidence: 0.9, capturedAt: capturedAt,
+            latitude: nil, longitude: nil, elevationMeters: nil, imagePath: imagePath, pokedexEntry: nil,
             enriched: enriched)
     }
 
@@ -54,6 +57,17 @@ final class CollectionStoreTests: XCTestCase {
         XCTAssertEqual(stats.totalCatches, 3)
         XCTAssertEqual(stats.byRarity[.common], 1)
         XCTAssertEqual(stats.byRarity[.rare], 1)
+    }
+
+    func testLatestCatchesAreTheNewestSpeciesWithAPhoto() throws {
+        let store = try makeStore()
+        let start = Date(timeIntervalSince1970: 1_700_000_000)
+        _ = try store.save(sighting(species: "gbif:1", capturedAt: start))
+        _ = try store.save(sighting(species: "gbif:2", capturedAt: start.addingTimeInterval(60)))
+        _ = try store.save(sighting(species: "gbif:3", capturedAt: start.addingTimeInterval(120), imagePath: ""))
+        _ = try store.save(sighting(species: "gbif:4", capturedAt: start.addingTimeInterval(180)))
+        XCTAssertEqual(try store.latestCatches(limit: 2).map(\.speciesId), ["gbif:4", "gbif:2"])
+        XCTAssertEqual(try store.latestCatches(limit: 9).map(\.speciesId), ["gbif:4", "gbif:2", "gbif:1"])
     }
 
     func testPokedexEntryPersists() throws {
