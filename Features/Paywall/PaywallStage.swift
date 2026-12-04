@@ -1,6 +1,7 @@
 import CoreGraphics
 import Foundation
 import ImageIO
+import MidgarCommerceUI
 import MidgarStage
 
 /// How Living Dex's paywall hero looks on the stage every Midgar app shares (`MidgarHeroView`): the person's own
@@ -18,6 +19,11 @@ enum PaywallStage {
         lightFollowsCards: true,
         cardHeight: 0.88
     )
+
+    /// The same look and catches at the top of the credit store.
+    static var creditStore: MidgarPaywallStage {
+        MidgarPaywallStage(look: look, cards: { await cards() })
+    }
 
     /// The stage's height, the same as the fan of cards it took over from, so the plans start where they did.
     static let height: CGFloat = 140
