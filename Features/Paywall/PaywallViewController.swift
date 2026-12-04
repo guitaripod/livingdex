@@ -74,6 +74,22 @@ final class PaywallViewController: UIViewController {
         noteShownOnce()
     }
 
+    override func viewSafeAreaInsetsDidChange() {
+        super.viewSafeAreaInsetsDidChange()
+        keepContentBelowTheBar()
+    }
+
+    /// The scroll area runs up under the navigation bar, so the hero's light rises through the bar to the top of
+    /// the sheet; its content still starts below the bar.
+    private func keepContentBelowTheBar() {
+        let top = view.safeAreaInsets.top
+        let moved = top - scrollView.contentInset.top
+        guard moved != 0 else { return }
+        scrollView.contentInset.top = top
+        scrollView.verticalScrollIndicatorInsets.top = top
+        scrollView.contentOffset.y -= moved
+    }
+
     /// Reports the paywall once per presentation, not again when a sheet over it closes.
     private func noteShownOnce() {
         guard !hasNotedShown else { return }
@@ -115,7 +131,7 @@ final class PaywallViewController: UIViewController {
         backdrop.show(art: "realm-animals", animated: false)
 
         scrollView.alwaysBounceVertical = true
-        scrollView.contentInsetAdjustmentBehavior = .never  // duo-audit:ignore pinned between the safe area and the purchase bar, so its insets are set by hand
+        scrollView.contentInsetAdjustmentBehavior = .never  // duo-audit:ignore pinned between the sheet's top and the purchase bar, so its insets are set by hand
         view.addSubview(scrollView)
 
         cardsStack.axis = .vertical
@@ -143,7 +159,7 @@ final class PaywallViewController: UIViewController {
             content: column, in: scrollView, of: view, margin: DesignSystem.Spacing.l,
             maxWidth: Self.columnWidth, top: DesignSystem.Spacing.s, bottom: DesignSystem.Spacing.l)
         NSLayoutConstraint.activate([
-            scrollView.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor),
+            scrollView.topAnchor.constraint(equalTo: view.topAnchor),
             scrollView.bottomAnchor.constraint(equalTo: purchaseBar.topAnchor),
             purchaseBar.leadingAnchor.constraint(equalTo: view.leadingAnchor),
             purchaseBar.trailingAnchor.constraint(equalTo: view.trailingAnchor),
