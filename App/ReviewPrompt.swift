@@ -1,30 +1,20 @@
 import MidgarCommerce
+import MidgarCommerceUI
 import MidgarCore
-import StoreKit
 import UIKit
 
-/// Asks for an App Store rating after the player catches a new species for their Dex. `MidgarReviewPolicy` decides
-/// whether an ask is due (the shared Midgar rules: not in the first days or sessions, not within 120 days of the last
-/// ask or on the version that asked, not within a week of a failed purchase); this type reports each catch to it and,
-/// when it says yes, asks StoreKit a beat later, once the reveal card has gone and only while nothing else is
-/// covering the screen.
+/// Asks for an App Store rating at the end of a good moment (`docs/review-moments.md` in the monorepo): the reveal of a catch, once its card is dismissed. A new entry in the Dex is the peak and asks by itself; a catch that reached a level or was shared is a good moment, which asks when another came in the half hour before it; any other saved catch only adds to that momentum, and a sample photo carries nothing. `MidgarReviewPolicy` decides, and `MidgarReviewPrompter` asks after a beat, only while the Field is still on top with nothing over it, so the catch offer's paywall or another reveal wins.
 ///
-/// The only positive moment reported is a new entry that was saved to the Dex: a sample photo or a repeat catch is
-/// not one, and neither is a starter, which is a gift. The app never asked for a rating before the policy, so there
-/// is no earlier ask history to carry over.
+/// The app never asked for a rating before the policy, so there is no earlier ask history to carry over.
 @MainActor
 enum ReviewPrompt {
-    static let askDelay: Duration = .milliseconds(1_500)
-
-    /// Guards against a second catch landing while the first ask is still delayed: without it, two catches within the
-    /// same delay could each see themselves as due and both call StoreKit.
-    private static var askPending = false
-
     nonisolated static let policy = MidgarReviewPolicy(appID: LivingDexMidgar.appID)
 
-    /// Counts one session. Call it once per launch.
-    nonisolated static func beginSession() {
-        policy.beginSession()
+    private static let prompter = MidgarReviewPrompter(policy: policy)
+
+    /// Counts this launch and every return to the app as visits. Call it once at launch.
+    static func start() {
+        prompter.start()
     }
 
     /// Reports a purchase that failed, which holds the prompt back for a week.
@@ -32,48 +22,24 @@ enum ReviewPrompt {
         policy.notePurchaseFailure()
     }
 
-    /// Call after the player dismisses the reveal of a new Dex entry. Tallies the catch with the policy and, if it
-    /// allows an ask, asks for a rating a beat later. The scene is captured now, because by the time the ask runs the
-    /// screen may be gone.
-    static func recordNewEntry(from viewController: UIViewController) {
-        guard policy.noteSuccess() else {
-            MidgarLog.info("review prompt skipped: \(policy.evaluate())", category: .app)
-            return
-        }
-        guard let scene = viewController.view.window?.windowScene else {
-            MidgarLog.info("review prompt skipped (no window scene)", category: .app)
-            return
-        }
-        guard !askPending else {
-            MidgarLog.info("review prompt skipped: an ask is already pending", category: .app)
-            return
-        }
-        askPending = true
-        Task { [weak viewController] in
-            defer { askPending = false }
-            try? await Task.sleep(for: askDelay)
-            ask(in: scene, from: viewController)
-        }
+    /// Reports a catch as its reveal closes onto `screen`.
+    static func noteCatch(saved: Bool, isNew: Bool, leveledUp: Bool, shared: Bool, on screen: UIViewController) {
+        guard let moment = catchMoment(saved: saved, isNew: isNew, leveledUp: leveledUp, shared: shared) else { return }
+        prompter.note(moment, from: screen)
     }
 
-    /// Re-checks that nothing moved between the policy's decision and the delayed ask: the view still on screen with
-    /// nothing presented over it (no paywall, consent sheet, alert, or another reveal that appeared in the meantime),
-    /// and the scene still the one the player is actively looking at.
-    private static func ask(in scene: UIWindowScene, from viewController: UIViewController?) {
-        guard let viewController, viewController.viewIfLoaded?.window != nil else {
-            MidgarLog.info("review prompt skipped (the originating screen left the window)", category: .app)
-            return
+    /// What a catch carries once its reveal closes: a new entry in the Dex is the peak; a level reached on the catch or a catch shared is good; any other saved catch only adds to the momentum; a sample photo, which is never saved, carries nothing.
+    nonisolated static func catchMoment(saved: Bool, isNew: Bool, leveledUp: Bool, shared: Bool) -> MidgarReviewMoment? {
+        guard saved else { return nil }
+        if isNew {
+            return .peak(.discovery)
         }
-        guard viewController.presentedViewController == nil else {
-            MidgarLog.info("review prompt skipped (something presented before the delay elapsed)", category: .app)
-            return
+        if shared {
+            return .good(.advocacy)
         }
-        guard scene.activationState == .foregroundActive else {
-            MidgarLog.info("review prompt skipped (scene not foreground-active)", category: .app)
-            return
+        if leveledUp {
+            return .good(.mastery)
         }
-        policy.notePrompted()
-        MidgarLog.info("review prompt requested", category: .app)
-        AppStore.requestReview(in: scene)
+        return .minor(.discovery)
     }
 }

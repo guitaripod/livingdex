@@ -753,6 +753,7 @@ final class FieldViewController: UIViewController {
         switch outcome {
         case let .identifyFailed(error):
             Haptics.failure()
+            Self.reportFailure(error)
             let shortfall = error.creditShortfall
             finishCapture(reset: Self.message(for: error), isFailure: shortfall == nil)
             if let shortfall { promptGoProForCredits(shortfall: shortfall) }
@@ -764,6 +765,7 @@ final class FieldViewController: UIViewController {
             finishCapture(reset: String(localized: "Couldn't confirm that species — try a clearer shot"))
         case .saveFailed:
             Haptics.failure()
+            MidgarLog.failure(.storage, .unknown, "catch not saved", category: .capture)
             finishCapture(reset: String(localized: "Couldn't save that catch — try again"))
         case let .minted(capture):
             MidgarLog.info(
@@ -771,7 +773,7 @@ final class FieldViewController: UIViewController {
             presentCard(
                 for: capture.sighting, image: capture.image, isNew: capture.isNew, progress: capture.progress,
                 caption: capture.saved ? nil : String(localized: "Sample photo — not added to your Dex"),
-                reportsNewEntry: capture.saved && capture.isNew)
+                saved: capture.saved)
             finishCapture(reset: ModelFeatureVisibility.current.idleStatus, isFailure: false)
             if capture.saved {
                 narrate(capture.candidate, sightingId: capture.sighting.id, grounding: capture.grounding)
@@ -801,6 +803,18 @@ final class FieldViewController: UIViewController {
 
     /// Distinct, honest recovery copy per identification failure — an offline user
     /// or one out of credits is never told their photo was simply bad.
+    /// Logs an identification that broke as a failure the person saw, which also holds a rating ask back for a while. Running out of credits, a frame with nothing in it and a region without model features are no breakage.
+    private static func reportFailure(_ error: IdentifyError) {
+        switch error {
+        case .offline:
+            MidgarLog.failure(.network, .offline, "identification failed: offline", category: .capture)
+        case .serverError:
+            MidgarLog.failure(.ai, .server, "identification failed: server error", category: .capture)
+        case .creditsExhausted, .noSpecies, .unavailableInRegion:
+            return
+        }
+    }
+
     private static func message(for error: IdentifyError) -> String {
         switch error {
         case .offline: return String(localized: "You're offline — reconnect and try again")
@@ -826,15 +840,15 @@ final class FieldViewController: UIViewController {
 
     private func presentCard(
         for sighting: Sighting, image: UIImage, isNew: Bool, progress: ProgressEvent?, caption: String? = nil,
-        reportsNewEntry: Bool = false
+        saved: Bool = false
     ) {
         let card = CardRevealViewController(
             sighting: sighting, image: image, isNewDexEntry: isNew, progress: progress, caption: caption)
-        card.onDismiss = { [weak self] in
+        card.onDismiss = { [weak self, weak card] in
             guard let self else { return }
-            if reportsNewEntry {
-                ReviewPrompt.recordNewEntry(from: self)
-            }
+            ReviewPrompt.noteCatch(
+                saved: saved, isNew: isNew, leveledUp: progress?.leveledUpTo != nil, shared: card?.sharedCatch ?? false,
+                on: self)
             CatchOffer.offerIfDue(over: self)
         }
         card.modalPresentationStyle = .overFullScreen

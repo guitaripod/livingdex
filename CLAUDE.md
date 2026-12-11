@@ -26,7 +26,7 @@ Run from the monorepo as `apps/living-dex`; the mirror is `guitaripod/livingdex`
 - **Species verification.** The worker answers 404 with a plain `{"error": ...}` for a name GBIF rejects, which `SpeciesEnricher` reads as "unresolved" and never mints; a 404 with an error code is the gateway's own and only makes the result unavailable.
 - **Logging.** `MidgarLog` writes `Library/Logs/livingdex.log` (the name `ios-device-logs` pulls). Categories are in `App/Logging`. Never log photos, prompts, model output, coordinates or tokens.
 - **Settings.** `SettingsViewController` hosts MidgarUI's `MidgarSettingsViewController` with the portal card (`LivingDexMidgar.portalConfig`) in `MidgarTheme.livingDex`.
-- **Reviews.** `ReviewPrompt` reports a saved new Dex entry to `MidgarReviewPolicy` and asks StoreKit only when it allows.
+- **Reviews.** `ReviewPrompt` asks through MidgarKit's shared `MidgarReviewPrompter` (`docs/review-moments.md` in the monorepo) once a catch's reveal is dismissed: a new Dex entry is the peak; a level reached on the catch or a catch shared is good; any other saved catch adds momentum, and a sample photo carries nothing. Settings has a Rate row (`MidgarSettingsRow.rate`).
 - **Legal.** Policy and terms live at `https://midgarcorp.cc/legal/living-dex/{privacy,terms}/` (`LegalLinks`); the source is `web/midgarcorp/src/content/legal/living-dex/`. Keep `Resources/PrivacyInfo.xcprivacy`, `store/privacy-label.md` and the policy in step.
 - **Worker** (`services/living-dex`, `livingdex-worker`): GBIF rarity, Regional Dex and species call. Deploy it and the gateway before an app release that depends on a route.
 

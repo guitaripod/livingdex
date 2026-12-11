@@ -15,6 +15,8 @@ final class CardRevealViewController: UIViewController {
     private let caption: String?
 
     var onDismiss: (() -> Void)?
+    /// True once the catch was shared and the share went out.
+    private(set) var sharedCatch = false
 
     private let card = GlassPanel(cornerRadius: DesignSystem.Radius.card)
     private let contentRow = UIStackView()
@@ -293,6 +295,10 @@ final class CardRevealViewController: UIViewController {
         let share = UIActivityViewController(
             activityItems: ShareCardRenderer.shareItems(for: model), applicationActivities: nil)
         share.popoverPresentationController?.sourceView = shareButton ?? view
+        share.completionWithItemsHandler = { [weak self] _, completed, _, _ in
+            guard completed else { return }
+            Task { @MainActor in self?.sharedCatch = true }
+        }
         present(share, animated: true)
     }
 

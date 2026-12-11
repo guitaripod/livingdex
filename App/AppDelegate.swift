@@ -11,7 +11,7 @@ final class AppDelegate: UIResponder, UIApplicationDelegate {
         LivingDexMidgar.configureLogging()
         LivingDexMidgar.shared.start()
         MidgarHeroRenderer.prepare()
-        ReviewPrompt.beginSession()
+        ReviewPrompt.start()
         _ = DatabaseManager.shared
         #if DEBUG
         DemoSeeder.seedIfNeeded()
