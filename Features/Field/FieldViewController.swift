@@ -618,7 +618,7 @@ final class FieldViewController: UIViewController {
         let point = gesture.location(in: view)
         let devicePoint = camera.previewLayer.captureDevicePointConverted(fromLayerPoint: point)
         camera.focusAndExpose(atDevicePoint: devicePoint)
-        showFocusReticle(at: point)
+        focusReticle.flash(at: point)
         Haptics.tap()
     }
 
@@ -647,29 +647,8 @@ final class FieldViewController: UIViewController {
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.2, execute: work)
     }
 
-    private func showFocusReticle(at point: CGPoint) {
-        let reticle = focusReticle
-        view.bringSubviewToFront(reticle)
-        reticle.center = point
-        reticle.layer.removeAllAnimations()
-        reticle.alpha = 1
-        reticle.transform = CGAffineTransform(scaleX: 1.3, y: 1.3)
-        UIView.animate(withDuration: 0.25, delay: 0, usingSpringWithDamping: 0.6, initialSpringVelocity: 0.5) {
-            reticle.transform = .identity
-        }
-        UIView.animate(withDuration: 0.3, delay: 0.7, options: []) {
-            reticle.alpha = 0
-        }
-    }
-
-    private lazy var focusReticle: UIView = {
-        let reticle = UIView(frame: CGRect(x: 0, y: 0, width: 74, height: 74))
-        reticle.layer.borderColor = DesignSystem.Color.accent.cgColor
-        reticle.layer.borderWidth = 1.5
-        reticle.layer.cornerRadius = 6
-        reticle.layer.cornerCurve = .continuous
-        reticle.isUserInteractionEnabled = false
-        reticle.alpha = 0
+    private lazy var focusReticle: FocusReticleView = {
+        let reticle = FocusReticleView()
         view.addSubview(reticle)
         return reticle
     }()
