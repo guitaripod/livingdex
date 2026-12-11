@@ -65,6 +65,7 @@ extension SettingsViewController {
                 .privacyPolicy(url: LegalLinks.privacy),
                 .termsOfUse(url: LegalLinks.terms),
                 .support(),
+                .rate(appStoreID: LegalLinks.appStoreID),
                 .custom(id: "credits", title: String(localized: "Credits"), systemImage: "heart.text.square.fill") { [weak self] in
                     self?.navigationController?.pushViewController(CreditsViewController(), animated: true)
                 },

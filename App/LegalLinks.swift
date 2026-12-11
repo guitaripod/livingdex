@@ -5,5 +5,6 @@ import Foundation
 enum LegalLinks {
     static let privacy = URL(string: "https://midgarcorp.cc/legal/living-dex/privacy/")!
     static let terms = URL(string: "https://midgarcorp.cc/legal/living-dex/terms/")!
-    static let appStore = URL(string: "https://apps.apple.com/app/id6787688416")!
+    static let appStoreID = "6787688416"
+    static let appStore = URL(string: "https://apps.apple.com/app/id\(appStoreID)")!
 }
