@@ -1,0 +1,33 @@
+us:animal identifier
+us:bird identifier
+us:plant identifier
+us:bug identifier
+us:insect identifier
+us:mushroom identifier
+us:species identifier
+us:wildlife identifier
+us:nature identifier
+us:animal scanner
+us:pokedex
+us:real life pokedex
+gb:bird identifier
+de:tiere erkennen
+us:wildlife journal
+us:wildlife spotting
+us:species tracker
+us:life list
+us:nature journal
+us:nature scavenger hunt
+us:wildlife collection
+us:animal collection
+us:critter
+us:nature bingo
+us:bioblitz
+us:species collector
+us:nature game
+us:creature collector
+us:nature collector
+us:bug scanner
+us:nature app
+us:wildlife tracker
+us:animal spotting
