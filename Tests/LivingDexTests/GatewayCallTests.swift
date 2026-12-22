@@ -76,6 +76,20 @@ struct GatewayCallTests {
         #expect(request.value(forHTTPHeaderField: "X-App-ID") == "livingdex")
     }
 
+    @Test("In another language the Regional Dex asks for local names and keeps them apart from the English list")
+    func regionAsksForLocalNames() async throws {
+        let body = #"{"count":1,"species":[{"taxonKey":1,"commonName":"Rotkehlchen","scientificName":"Erithacus rubecula","realm":"animals","rarity":"common"}]}"#
+        let store = RegionStore(gateway: GatewayStub.gateway(body: body), language: "de")
+        store.clear()
+        defer { store.clear() }
+        let species = await store.regionalSpecies(latitude: 60.1, longitude: 24.9)
+        #expect(species?.map(\.commonName) == ["Rotkehlchen"])
+        let request = try #require(GatewayStub.captured)
+        #expect(request.url?.query?.hasSuffix("&limit=120&lang=de") == true)
+        #expect(RegionStore.cacheKey(latitude: 60.1, longitude: 24.9, language: "de") == "de:120,50")
+        #expect(RegionStore.cacheKey(latitude: 60.1, longitude: 24.9, language: nil) == "120,50")
+    }
+
     @Test("A species call is fetched from the worker's detail route")
     func detailUsesTheWorkerRoute() async throws {
         let body = #"{"call":{"url":"https://example.test/call.mp3","recordist":"A","license":"CC0","source":"xeno-canto"}}"#

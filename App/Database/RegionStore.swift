@@ -26,6 +26,7 @@ final class RegionStore: @unchecked Sendable {
 
     private let gateway: LivingDexGateway
     private let ttl: TimeInterval
+    private let language: String?
     private var cache: [String: CacheEntry] = [:]
     private var refreshing: Set<String> = []
     private var loadedFromDisk = false
@@ -33,15 +34,19 @@ final class RegionStore: @unchecked Sendable {
 
     init(
         gateway: LivingDexGateway = LivingDexMidgar.workerGateway(timeout: RegionStore.timeout),
-        staleAfter: TimeInterval = 24 * 60 * 60
+        staleAfter: TimeInterval = 24 * 60 * 60,
+        language: String? = SpeciesEnricher.factLanguage
     ) {
         self.gateway = gateway
         self.ttl = staleAfter
+        self.language = language
     }
 
-    /// Coarse cache key (~0.5° cells) so nearby fetches share a result.
-    private func key(_ lat: Double, _ lng: Double) -> String {
-        "\(Int((lat * 2).rounded())),\(Int((lng * 2).rounded()))"
+    /// Coarse cache key (~0.5° cells) so nearby fetches share a result. The list carries names in `language`, so each
+    /// language keeps its own; English keeps the bare cell, the key every earlier version wrote.
+    static func cacheKey(latitude: Double, longitude: Double, language: String?) -> String {
+        let cell = "\(Int((latitude * 2).rounded())),\(Int((longitude * 2).rounded()))"
+        return language.map { "\($0):\(cell)" } ?? cell
     }
 
     /// The center of the ~0.5° cell a coordinate falls in. Requesting the cell
@@ -56,7 +61,7 @@ final class RegionStore: @unchecked Sendable {
     /// and returns nil only when there is no persisted data *and* the fetch fails —
     /// so the caller can still distinguish an empty region from a failed one.
     func regionalSpecies(latitude: Double, longitude: Double) async -> [RegionSpecies]? {
-        let k = key(latitude, longitude)
+        let k = Self.cacheKey(latitude: latitude, longitude: longitude, language: language)
         let cellLat = cellCenter(latitude)
         let cellLng = cellCenter(longitude)
 
@@ -94,7 +99,7 @@ final class RegionStore: @unchecked Sendable {
             URLQueryItem(name: "lat", value: String(lat)),
             URLQueryItem(name: "lng", value: String(lng)),
             URLQueryItem(name: "limit", value: "120"),
-        ]
+        ] + (language.map { [URLQueryItem(name: "lang", value: $0)] } ?? [])
         do {
             let data = try await gateway.fetchFromWorker("v1/region", query: query)
             let decoded = try JSONDecoder().decode(RegionResponse.self, from: data)

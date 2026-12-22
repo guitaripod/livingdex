@@ -31,7 +31,7 @@ final class CloudVisionIdentifier: SpeciesIdentifier {
             return IdentificationResult(candidates: [], error: .serverError)
         }
         let request = CapabilityRequest.chat(
-            messages: [ChatTurn(role: "user", content: Self.prompt)],
+            messages: [ChatTurn(role: "user", content: Self.prompt(localLanguage: NarrationLanguage.promptName))],
             images: [base64],
             responseJSON: true,
             model: model)
@@ -102,20 +102,27 @@ final class CloudVisionIdentifier: SpeciesIdentifier {
         return .serverError
     }
 
-    private static let prompt = """
-    You are a careful field naturalist. Identify the single, clearly-visible living \
-    organism that is the main subject of this photo — a wild animal, bird, insect, \
-    plant, or fungus.
-    Be conservative: if the main subject is a room, furniture, a screen, a manufactured \
-    object, food, a human, or if you are not reasonably sure of the species, set \
-    confidence to 0. Do not guess.
-    Reply with JSON only, no prose:
-    {"commonName": "<English common name>", "scientificName": "<genus species binomial>", \
-    "realm": "animals|plants|fungi|protists|other", "confidence": <0..1 how sure you are of the species>}.
-    """
+    /// Asks for the species in English and, when the interface runs in another language, for its everyday name there too, which the card keeps when no name source knows one.
+    static func prompt(localLanguage: String?) -> String {
+        let localName = localLanguage.map {
+            "\"localName\": \"<the everyday name in \($0) as a field guide prints it, or an empty string if there is none>\", "
+        } ?? ""
+        return """
+        You are a careful field naturalist. Identify the single, clearly-visible living \
+        organism that is the main subject of this photo — a wild animal, bird, insect, \
+        plant, or fungus.
+        Be conservative: if the main subject is a room, furniture, a screen, a manufactured \
+        object, food, a human, or if you are not reasonably sure of the species, set \
+        confidence to 0. Do not guess.
+        Reply with JSON only, no prose:
+        {"commonName": "<English common name>", \(localName)"scientificName": "<genus species binomial>", \
+        "realm": "animals|plants|fungi|protists|other", "confidence": <0..1 how sure you are of the species>}.
+        """
+    }
 
     private struct VisionID: Decodable {
         let commonName: String
+        let localName: String?
         let scientificName: String
         let realm: String
         let confidence: Double
@@ -137,7 +144,7 @@ final class CloudVisionIdentifier: SpeciesIdentifier {
         guard decoded.confidence >= minConfidence, sci.split(separator: " ").count >= 2 else { return nil }
         return SpeciesCandidate(
             speciesId: "sci:\(sci.lowercased())",
-            commonName: decoded.commonName.isEmpty ? sci : decoded.commonName,
+            commonName: [decoded.localName, decoded.commonName].compactMap { $0?.trimmingCharacters(in: .whitespaces) }.first { !$0.isEmpty } ?? sci,
             scientificName: sci,
             realm: Realm(rawValue: decoded.realm) ?? .other,
             rarity: .common, // provisional — the domain Worker sets real rarity on enrich

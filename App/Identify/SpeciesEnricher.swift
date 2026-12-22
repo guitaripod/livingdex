@@ -16,19 +16,23 @@ struct SpeciesEnrichment: Sendable {
     var commonName: String?
     var summary: String?
     var iucnCategory: String?
+    /// The name in the interface language, nil when the app runs in English or no source knows one.
+    var localName: String? = nil
 
     /// The single common-name adoption rule shared by the capture and heal paths:
-    /// take the enrichment's common name only when it confirms the same species
-    /// (case-insensitive scientific-name match) and is non-empty; otherwise keep
-    /// the caller's current name unchanged. Centralized so the two call sites can't
-    /// drift (the heal copy previously omitted the non-empty guard and could blank
-    /// a card title with an empty enrichment name).
-    func adoptedCommonName(current commonName: String, scientificName: String) -> String {
-        guard let sci = self.scientificName,
-              sci.caseInsensitiveCompare(scientificName) == .orderedSame,
-              let candidate = self.commonName, !candidate.isEmpty else {
-            return commonName
-        }
+    /// take a name only when the enrichment confirms the same species
+    /// (case-insensitive scientific-name match) and the name is non-empty; otherwise
+    /// keep the caller's current name unchanged. The local name wins. Without one, an
+    /// interface in another language keeps the name it has, which the vision model
+    /// gave in that language, because the enrichment's `commonName` is then English.
+    func adoptedCommonName(
+        current commonName: String, scientificName: String, language: String? = SpeciesEnricher.factLanguage
+    ) -> String {
+        guard let sci = self.scientificName, sci.caseInsensitiveCompare(scientificName) == .orderedSame else { return commonName }
+        if let localName, !localName.isEmpty { return localName }
+        let hasOwnName = !commonName.isEmpty && commonName.caseInsensitiveCompare(scientificName) != .orderedSame
+        if language != nil, hasOwnName { return commonName }
+        guard let candidate = self.commonName, !candidate.isEmpty else { return commonName }
         return candidate
     }
 }
@@ -72,7 +76,8 @@ final class SpeciesEnricher: Sendable {
                 scientificName: decoded.factSheet.scientificName,
                 commonName: decoded.factSheet.commonName,
                 summary: decoded.factSheet.summary,
-                iucnCategory: decoded.factSheet.iucnCategory))
+                iucnCategory: decoded.factSheet.iucnCategory,
+                localName: decoded.factSheet.localName))
         } catch {
             MidgarLog.notice("enrich failed: \(error.localizedDescription)", category: .identify)
             return .unavailable
@@ -94,11 +99,13 @@ final class SpeciesEnricher: Sendable {
         return items
     }
 
-    /// The language the worker writes the fact sheet in: the interface language when the worker carries local names
-    /// for it (the Nordic languages), else none, which keeps the English names and summary.
+    /// The language the worker names species in: the interface language, or none in English, which is what the worker answers in by itself.
     static var factLanguage: String? {
-        let code = Bundle.main.preferredLocalizations.first ?? "en"
-        return ["sv", "da", "nb", "fi", "is"].contains(code) ? code : nil
+        factLanguage(for: Bundle.main.preferredLocalizations.first ?? "en")
+    }
+
+    static func factLanguage(for localization: String) -> String? {
+        localization == "en" || localization.hasPrefix("en-") || localization == "Base" ? nil : localization
     }
 
     /// The worker answers 404 with a plain `{"error": "unresolved species"}` when GBIF rejects the name, which carries
@@ -133,6 +140,7 @@ final class SpeciesEnricher: Sendable {
             var commonName: String?
             var summary: String?
             var iucnCategory: String?
+            var localName: String?
         }
     }
 }

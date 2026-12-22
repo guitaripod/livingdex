@@ -50,6 +50,18 @@ final class CloudVisionIdentifierTests: XCTestCase {
         XCTAssertEqual(candidate?.commonName, "Vulpes vulpes")
     }
 
+    func testNameInTheInterfaceLanguageWins() {
+        let named = #"{"commonName":"Stag Beetle","localName":"ミヤマクワガタ","scientificName":"Lucanus cervus","realm":"animals","confidence":0.9}"#
+        XCTAssertEqual(CloudVisionIdentifier.parse(named)?.commonName, "ミヤマクワガタ")
+        let unnamed = #"{"commonName":"Stag Beetle","localName":" ","scientificName":"Lucanus cervus","realm":"animals","confidence":0.9}"#
+        XCTAssertEqual(CloudVisionIdentifier.parse(unnamed)?.commonName, "Stag Beetle")
+    }
+
+    func testPromptAsksForALocalNameOnlyOutsideEnglish() {
+        XCTAssertFalse(CloudVisionIdentifier.prompt(localLanguage: nil).contains("localName"))
+        XCTAssertTrue(CloudVisionIdentifier.prompt(localLanguage: "Japanese").contains(#""localName": "<the everyday name in Japanese"#))
+    }
+
     func testMalformedJSONYieldsNil() {
         XCTAssertNil(CloudVisionIdentifier.parse("no organism here"))
     }
