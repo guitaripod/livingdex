@@ -81,7 +81,7 @@ extension SettingsViewController {
                 .deleteAccount(
                     confirmation: .init(
                         title: String(localized: "Delete account and data?"),
-                        message: String(localized: "This permanently deletes your Dex, photos, progress, credits and your Living Dex account on our server. It can't be undone.\n\nAn App Store subscription is not cancelled by this. Manage it in iOS Settings, Apple Account, Subscriptions."),
+                        message: String(localized: "This permanently deletes your Dex, photos, progress, credits and your Living Dex account on the server. It can't be undone.\n\nAn App Store subscription is not cancelled by this. Manage it in iOS Settings, Apple Account, Subscriptions."),
                         confirmTitle: String(localized: "Delete Everything"))
                 ) { [weak self] in try await self?.deleteAccount() }
             ])

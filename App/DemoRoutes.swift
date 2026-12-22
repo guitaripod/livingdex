@@ -6,7 +6,7 @@ import UIKit
 /// DEBUG-only routes beyond the first-screen ones in `DemoSeeder`: Field Guide,
 /// Settings (the guide also scrolled to its realm cards), the cloud consent sheet, Dex search, a chosen species' card,
 /// and the shareable trading cards written to Documents/sharecards for the store artwork.
-/// `LIVINGDEX_DEMO_SPECIES` names the species the `card` route opens (by common
+/// `LIVINGDEX_DEMO_SPECIES` names the species the `card` route opens (by its English
 /// name) and `LIVINGDEX_DEMO_QUERY` is the text the `search` route types.
 extension DemoSeeder {
     private static let tabForRoute: [String: Int] = ["consent": 0, "search": 1, "guide": 2, "guide-realms": 2, "settings": 2]
@@ -29,7 +29,7 @@ extension DemoSeeder {
     /// The entry the `card` route opens: the species named in the environment when it
     /// was caught, else the most recent catch.
     static func cardEntry(in caught: [DexEntry]) -> DexEntry? {
-        let name = ProcessInfo.processInfo.environment["LIVINGDEX_DEMO_SPECIES"]
+        let name = ProcessInfo.processInfo.environment["LIVINGDEX_DEMO_SPECIES"].map(localName)
         return caught.first { $0.commonName == name } ?? caught.first
     }
 
@@ -61,7 +61,7 @@ extension DemoSeeder {
         for (index, sample) in samples.enumerated() {
             guard let photo = photo(for: sample) else { continue }
             let model = ShareCardModel(
-                commonName: sample.common, scientificName: sample.scientific, realm: sample.realm,
+                commonName: localName(sample.common), scientificName: sample.scientific, realm: sample.realm,
                 rarity: sample.rarity, caughtAt: Date().addingTimeInterval(-Double(index) * 3600), photo: photo)
             let name = sample.common.lowercased().replacingOccurrences(of: " ", with: "-")
             try? ShareCardRenderer.render(model).pngData()?.write(to: folder.appendingPathComponent("\(name).png"))

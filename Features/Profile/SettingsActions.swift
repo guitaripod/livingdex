@@ -10,7 +10,7 @@ extension SettingsViewController {
         var errorDescription: String? {
             switch self {
             case .nothingToRestore: return String(localized: "There were no previous purchases to restore for this Apple ID.")
-            case .failed: return String(localized: "We couldn't restore your purchases. Check your connection and try again.")
+            case .failed: return String(localized: "Your purchases couldn't be restored. Check your connection and try again.")
             }
         }
     }
@@ -101,7 +101,7 @@ extension SettingsViewController {
         }
         presentAlert(
             title: String(localized: "Account deleted"),
-            message: String(localized: "Your account was deleted from our servers, but some data couldn't be removed from this device. Deleting the app removes the rest."),
+            message: String(localized: "Your account was deleted from the server, but some data couldn't be removed from this device. Deleting the app removes the rest."),
             then: { [weak self] in self?.returnToFirstRun() })
     }
 

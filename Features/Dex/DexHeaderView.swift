@@ -101,13 +101,13 @@ final class DexHeaderView: UICollectionReusableView {
         ])
     }
 
-    func showCompletion(caught: Int, total: Int, title: String) {
+    func showCompletion(caught: Int, total: Int) {
         let pct = total > 0 ? Int((Double(caught) / Double(total) * 100).rounded()) : 0
         let fraction = "\(caught) / \(total)"
         countLabel.text = fraction
         captionLabel.text = total > 0
-            ? String(localized: "\(title) species · \(pct)% complete")
-            : String(localized: "\(title) species")
+            ? String(localized: "Nearby species · \(pct)% complete")
+            : String(localized: "Nearby species")
         track.isHidden = false
         setFill(total > 0 ? CGFloat(caught) / CGFloat(total) : 0)
     }
@@ -115,7 +115,9 @@ final class DexHeaderView: UICollectionReusableView {
     func showSummary(species: Int, detail: String) {
         let count = "\(species)"
         countLabel.text = count
-        captionLabel.text = String(localized: "species · \(detail)")
+        captionLabel.text = species == 1
+            ? String(localized: "caption.oneSpecies", defaultValue: "species · \(detail)", comment: "Caption under the number 1, so the noun is singular.")
+            : String(localized: "species · \(detail)", comment: "Caption under a number other than 1, so the noun is plural.")
         track.isHidden = true
         setFill(0)
     }

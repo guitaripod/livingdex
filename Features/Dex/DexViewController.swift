@@ -439,7 +439,7 @@ final class DexViewController: UIViewController, UICollectionViewDelegate, UISea
         if mode == .nearby {
             let caughtIds = Set(caught.map { $0.speciesId })
             let owned = regional.filter { caughtIds.contains($0.speciesId) }.count
-            header.showCompletion(caught: owned, total: regional.count, title: String(localized: "Nearby"))
+            header.showCompletion(caught: owned, total: regional.count)
         } else {
             let rarePlus = caught.filter { $0.rarity >= .rare }.count
             header.showSummary(

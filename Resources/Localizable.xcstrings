@@ -95,194 +95,6 @@
         }
       }
     },
-    "%@ species" : {
-      "localizations" : {
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ arter"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ Arten"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ especies"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ lajia"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ espèces"
-          }
-        },
-        "is" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ tegundir"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ specie"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@種"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@종"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ arter"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ gatunków"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ espécies"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ arter"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ 种物种"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ 種物種"
-          }
-        }
-      }
-    },
-    "%@ species · %lld%% complete" : {
-      "localizations" : {
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ arter · %lld%% fuldført"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ Arten · %lld%% vollständig"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ especies · %lld%% completado"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ lajia · %lld%% valmis"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ espèces · %lld%% complété"
-          }
-        },
-        "is" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ tegundir · %lld%% lokið"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ specie · %lld%% completato"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@種 · 完成度 %lld%%"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@종 · %lld%% 완성"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ arter · %lld%% fullført"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ gatunków · %lld%% ukończone"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ espécies · %lld%% completo"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ arter · %lld %% klart"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ 种物种 · 已完成 %lld%%"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ 種物種 · 已完成 %lld%%"
-          }
-        }
-      }
-    },
     "%@ · %@ (%lld%%)" : {
       "localizations" : {
         "da" : {
@@ -424,13 +236,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ · 捕獲 %@"
+            "value" : "%@ · 捕獲済み %@"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ · 잡음 %@"
+            "value" : "%@ · 포획 %@"
           }
         },
         "nb" : {
@@ -770,7 +582,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@, %@. El %@."
+            "value" : "%@, %@. %@."
           }
         },
         "fi" : {
@@ -794,7 +606,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@, %@. Il %@."
+            "value" : "%@, %@. %@."
           }
         },
         "ja" : {
@@ -818,13 +630,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@, %@. Gatunek %@."
+            "value" : "%@, %@. %@."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@, %@. O %@."
+            "value" : "%@, %@. %@."
           }
         },
         "sv" : {
@@ -988,13 +800,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@、Living Dex で %@ に捕獲"
+            "value" : "%@、Living Dexで%@に捕獲"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@, Living Dex에서 %@에 잡음"
+            "value" : "%@, Living Dex에서 %@에 포획"
           }
         },
         "nb" : {
@@ -2306,7 +2118,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld sjældne eller bedre"
+            "value" : "Sjældne eller bedre: %lld"
           }
         },
         "de" : {
@@ -2324,13 +2136,13 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld harvinaista tai harvinaisempaa"
+            "value" : "Harvinaisia tai harvinaisempia: %lld"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld rare ou mieux"
+            "value" : "Rares ou mieux : %lld"
           }
         },
         "is" : {
@@ -2360,7 +2172,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld sjelden eller bedre"
+            "value" : "Sjeldne eller bedre: %lld"
           }
         },
         "pl" : {
@@ -2378,7 +2190,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld sällsynta eller bättre"
+            "value" : "Sällsynta eller bättre: %lld"
           }
         },
         "zh-Hans" : {
@@ -2870,7 +2682,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Et dyr (%@) lever i nærheden. Find det ude i felten for at tilføje det til din Dex."
+            "value" : "Et dyr (%@) lever i nærheden. Find det ude i felten for at tilføje det til dit Dex."
           }
         },
         "de" : {
@@ -2912,7 +2724,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "近くに%@の動物が生息しています。フィールドで見つけると Dex に追加できます。"
+            "value" : "近くに%@の動物が生息しています。フィールドで見つけるとDexに追加できます。"
           }
         },
         "ko" : {
@@ -2964,7 +2776,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En svamp (%@) lever i nærheden. Find den ude i felten for at tilføje den til din Dex."
+            "value" : "En svamp (%@) lever i nærheden. Find den ude i felten for at tilføje den til dit Dex."
           }
         },
         "de" : {
@@ -3006,7 +2818,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "近くに%@の菌類が生息しています。フィールドで見つけると Dex に追加できます。"
+            "value" : "近くに%@の菌類が生息しています。フィールドで見つけるとDexに追加できます。"
           }
         },
         "ko" : {
@@ -3058,7 +2870,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En organisme (%@) lever i nærheden. Find den ude i felten for at tilføje den til din Dex."
+            "value" : "En organisme (%@) lever i nærheden. Find den ude i felten for at tilføje den til dit Dex."
           }
         },
         "de" : {
@@ -3100,7 +2912,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "近くに%@の生物が生息しています。フィールドで見つけると Dex に追加できます。"
+            "value" : "近くに%@の生物が生息しています。フィールドで見つけるとDexに追加できます。"
           }
         },
         "ko" : {
@@ -3152,7 +2964,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En plante (%@) lever i nærheden. Find den ude i felten for at tilføje den til din Dex."
+            "value" : "En plante (%@) lever i nærheden. Find den ude i felten for at tilføje den til dit Dex."
           }
         },
         "de" : {
@@ -3194,7 +3006,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "近くに%@の植物が生息しています。フィールドで見つけると Dex に追加できます。"
+            "value" : "近くに%@の植物が生息しています。フィールドで見つけるとDexに追加できます。"
           }
         },
         "ko" : {
@@ -3246,7 +3058,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En protist (%@) lever i nærheden. Find den ude i felten for at tilføje den til din Dex."
+            "value" : "En protist (%@) lever i nærheden. Find den ude i felten for at tilføje den til dit Dex."
           }
         },
         "de" : {
@@ -3288,7 +3100,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "近くに%@の原生生物が生息しています。フィールドで見つけると Dex に追加できます。"
+            "value" : "近くに%@の原生生物が生息しています。フィールドで見つけるとDexに追加できます。"
           }
         },
         "ko" : {
@@ -4710,7 +4522,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En forhåndsvisning av fanen I nærheten med låste artsplasser"
+            "value" : "En forhåndsvisning av fanen «I nærheten» med låste artsplasser"
           }
         },
         "pl" : {
@@ -5280,7 +5092,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Towarzyski, hałaśliwy mewa, której czekoladowobrązowa głowa latem zmienia się zimą w niewielką ciemną plamkę.\n\n• Gniazduje w dużych, hałaśliwych koloniach na podmokłych terenach\n• Podąża za pługami i traktorami, by łapać wyrzucone dżdżownice\n• Łapie owady w locie jak jaskółka"
+            "value" : "Towarzyska, hałaśliwa mewa, której czekoladowobrązowa głowa latem zmienia się zimą w niewielką ciemną plamkę.\n\n• Gniazduje w dużych, hałaśliwych koloniach na podmokłych terenach\n• Podąża za pługami i traktorami, by łapać wyrzucone dżdżownice\n• Łapie owady w locie jak jaskółka"
           }
         },
         "pt-BR" : {
@@ -5638,7 +5450,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "画像認識AIが写真を見て、確信度とともに種を提案します。その後 Living Dex が GBIF でその名前を照合し、実在して認められた種でないものは除外します。写真は識別するときだけ暗号化された接続で送信され、その目的にのみ使われます。通信環境が必要です。"
+            "value" : "画像認識AIが写真を見て、確信度とともに種を提案します。その後Living DexがGBIFでその名前を照合し、実在して認められた種でないものは除外します。写真は識別するときだけ暗号化された接続で送信され、その目的にのみ使われます。通信環境が必要です。"
           }
         },
         "ko" : {
@@ -5668,7 +5480,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En AI för bildigenkänning tittar på ditt foto och föreslår en art med en säkerhetspoäng. Living Dex kontrollerar sedan namnet mot GBIF och avvisar allt som inte är en verklig, godkänd art. Fotot skickas bara när du identifierar, över en krypterad anslutning, och används endast för det – du behöver en internetanslutning."
+            "value" : "En AI för bildigenkänning tittar på ditt foto och föreslår en art med en säkerhetspoäng. Living Dex kontrollerar sedan namnet mot GBIF och avvisar allt som inte är en verklig, godkänd art. Fotot skickas bara när du identifierar, över en krypterad anslutning, och används endast för det. Du behöver en internetanslutning."
           }
         },
         "zh-Hans" : {
@@ -5908,7 +5720,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Beindu myndavélinni að hvaða lifandi veru sem er – fugli, villiblómi, sveppi eða skordýri – og bankaðu til að ná. Engin lífvera í seilingu? Greindu mynd úr myndasafninu þínu í staðinn."
+            "value" : "Beindu myndavélinni að hvaða lifandi veru sem er (fugli, villiblómi, sveppi eða skordýri) og bankaðu til að ná. Engin lífvera í seilingu? Greindu mynd úr myndasafninu þínu í staðinn."
           }
         },
         "it" : {
@@ -5956,7 +5768,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "将相机对准任何生物（一只鸟、一株野花、一个蘑菇、一只昆虫），然后点按即可捕获。附近没有生物？可以改为识别资料库中的照片。"
+            "value" : "将相机对准任何生物（一只鸟、一株野花、一个蘑菇、一只昆虫），然后点按即可捕获。附近没有生物？可以改为识别相册中的照片。"
           }
         },
         "zh-Hant" : {
@@ -6784,7 +6596,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zwierzęta się poruszają, więc bądź cierpliwy i spokojny: podchodź powoli, utrzymaj kadr na odpoczywającym ptaku lub pracującej pszczole i dotknij w chwili, gdy się zatrzyma."
+            "value" : "Zwierzęta się poruszają, więc zachowaj cierpliwość i spokój: podchodź powoli, utrzymaj kadr na odpoczywającym ptaku lub pracującej pszczole i dotknij w chwili, gdy się zatrzyma."
           }
         },
         "pt-BR" : {
@@ -6954,13 +6766,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "外見"
+            "value" : "外観"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "외형"
+            "value" : "모양"
           }
         },
         "nb" : {
@@ -7118,7 +6930,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yli 1 000 paikallisen havainnon perusteella yleinen laji on naapuri, jonka kanssa jaat oman palasi maapalloa joka päivä – runsas, menestyvä ja paikallisen ekosysteemisi ystävällinen selkäranka."
+            "value" : "Yli 1 000 paikallisen havainnon perusteella yleinen laji on naapuri, jonka kanssa jaat oman palasi maapalloa joka päivä: runsas, menestyvä ja paikallisen ekosysteemisi ystävällinen selkäranka."
           }
         },
         "fr" : {
@@ -7130,7 +6942,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Studdur af 1.000 eða fleiri staðbundnum athugunum er Algengur nágranni sem þú deilir jarðarskika þínum með dag hvern – nóg af honum, dafnandi, hinn vingjarnlegi burðarás staðbundins vistkerfis þíns."
+            "value" : "Studdur af 1.000 eða fleiri staðbundnum athugunum er Algengur nágranni sem þú deilir jarðarskika þínum með dag hvern: nóg af honum, dafnandi, hinn vingjarnlegi burðarás staðbundins vistkerfis þíns."
           }
         },
         "it" : {
@@ -7172,7 +6984,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En vanlig art har över 1 000 lokala observationer bakom sig och är en granne som du delar din bit jord med dagligen – riklig, frodig och den vänliga ryggraden i ditt lokala ekosystem."
+            "value" : "En vanlig art har över 1 000 lokala observationer bakom sig och är en granne som du delar din bit jord med dagligen: riklig, frodig och den vänliga ryggraden i ditt lokala ekosystem."
           }
         },
         "zh-Hans" : {
@@ -7800,7 +7612,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dex を育てよう"
+            "value" : "Dexを育てよう"
           }
         },
         "ko" : {
@@ -7830,7 +7642,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bygg upp din Dex"
+            "value" : "Bygg upp ditt Dex"
           }
         },
         "zh-Hans" : {
@@ -8505,6 +8317,108 @@
         }
       }
     },
+    "caption.oneSpecies" : {
+      "comment" : "Caption under the number 1, so the noun is singular.",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "art · %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Art · %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "species · %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "especie · %@"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "laji · %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "espèce · %@"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tegund · %@"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "specie · %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "種 · %@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "종 · %@"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "art · %@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "gatunek · %@"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "espécie · %@"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "art · %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "物种 · %@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "物種 · %@"
+          }
+        }
+      }
+    },
     "Capture" : {
       "localizations" : {
         "da" : {
@@ -8588,13 +8502,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "捕获"
+            "value" : "拍摄"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "捕獲"
+            "value" : "拍攝"
           }
         }
       }
@@ -8646,7 +8560,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "近くの生き物を捕まえて、地域の Dex を始めましょう。"
+            "value" : "近くの生き物を捕まえて、地域のDexを始めましょう。"
           }
         },
         "ko" : {
@@ -8886,7 +8800,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fanget"
+            "value" : "Fangede"
           }
         },
         "de" : {
@@ -8898,31 +8812,31 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Capturada"
+            "value" : "Capturadas"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Saatu kiinni"
+            "value" : "Saadut"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Capturé"
+            "value" : "Capturées"
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Náð"
+            "value" : "Náðar"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Catturata"
+            "value" : "Catturate"
           }
         },
         "ja" : {
@@ -8934,13 +8848,13 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "잡음"
+            "value" : "포획한 종"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fanget"
+            "value" : "Fangede"
           }
         },
         "pl" : {
@@ -8952,13 +8866,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Capturada"
+            "value" : "Capturadas"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fångad"
+            "value" : "Fångade"
           }
         },
         "zh-Hans" : {
@@ -9028,7 +8942,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "잡았어요. %@, %@, 일치율 %lld%%."
+            "value" : "포획했어요. %@, %@, 일치율 %lld%%."
           }
         },
         "nb" : {
@@ -9380,7 +9294,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choisissez %@ comme starter"
+            "value" : "Choisissez %@ comme espèce de départ"
           }
         },
         "is" : {
@@ -9528,7 +9442,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在“野外”标签页点按照片按钮，从资料库中选择一张自然照片。"
+            "value" : "在“野外”标签页点按照片按钮，从相册中选择一张自然照片。"
           }
         },
         "zh-Hant" : {
@@ -9622,7 +9536,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "从资料库选择照片，或试用示例"
+            "value" : "从相册选择照片，或试用示例"
           }
         },
         "zh-Hant" : {
@@ -9756,7 +9670,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choisissez votre starter"
+            "value" : "Choisissez votre espèce de départ"
           }
         },
         "is" : {
@@ -9838,7 +9752,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La elige como su inicial"
+            "value" : "La eliges como tu inicial"
           }
         },
         "fi" : {
@@ -9850,7 +9764,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le choisit comme starter"
+            "value" : "Choisit cette espèce comme espèce de départ"
           }
         },
         "is" : {
@@ -9862,7 +9776,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lo sceglie come tuo iniziale"
+            "value" : "Lo scegli come tuo iniziale"
           }
         },
         "ja" : {
@@ -9892,7 +9806,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escolhe como sua espécie inicial"
+            "value" : "Escolha como sua espécie inicial"
           }
         },
         "sv" : {
@@ -10332,7 +10246,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gareggia"
+            "value" : "Competizione"
           }
         },
         "ja" : {
@@ -10356,7 +10270,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rywalizuj"
+            "value" : "Rywalizacja"
           }
         },
         "pt-BR" : {
@@ -10790,7 +10704,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Impossible d'ajouter votre starter"
+            "value" : "Impossible d'ajouter votre espèce de départ"
           }
         },
         "is" : {
@@ -10938,13 +10852,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "无法捕获，请重试"
+            "value" : "无法拍摄，请重试"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "無法捕獲，請再試一次"
+            "value" : "無法拍攝，請再試一次"
           }
         }
       }
@@ -11184,7 +11098,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "「近く」の一覧を今は読み込めませんでした。Dex タブで準備ができます。"
+            "value" : "「近く」の一覧を今は読み込めませんでした。Dexタブで準備ができます。"
           }
         },
         "ko" : {
@@ -11466,7 +11380,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "App Store に接続できませんでした"
+            "value" : "App Storeに接続できませんでした"
           }
         },
         "ko" : {
@@ -11842,7 +11756,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "クレジットと Pro"
+            "value" : "クレジットとPro"
           }
         },
         "ko" : {
@@ -12864,7 +12778,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Greiningar"
+            "value" : "Villuleit"
           }
         },
         "it" : {
@@ -12958,7 +12872,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Greiningar birtast hér eftir að þú notar appið."
+            "value" : "Villuleitarskrár birtast hér eftir að þú notar appið."
           }
         },
         "it" : {
@@ -13158,7 +13072,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "捕獲するたびに、写真、鳴き声、豆知識、説明文からなるフィールドの記録が開放され、コレクションが見つけた生き物の生きたフィールドガイドのようになります。"
+            "value" : "捕獲するたびに、写真、鳴き声、豆知識、説明文からなるフィールドの記録が解放され、コレクションが見つけた生き物の生きたフィールドガイドのようになります。"
           }
         },
         "ko" : {
@@ -13176,7 +13090,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Każde złapanie odblokowuje pełny wpis terenowy: zdjęcia, odgłosy, ciekawostki i opis, dzięki czemu Twoja kolekcja staje się żywym przewodnikiem po tym, co odkryłeś."
+            "value" : "Każde złapanie odblokowuje pełny wpis terenowy: zdjęcia, odgłosy, ciekawostki i opis, dzięki czemu Twoja kolekcja staje się żywym przewodnikiem po tym, co znaleziono."
           }
         },
         "pt-BR" : {
@@ -13210,7 +13124,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hver identifikation koster én kredit, også når AI'en ikke finder noget tydeligt. Hver enhed starter med 30 gratis; derefter kan du købe en kreditpakke eller opgradere til Pro for ubegrænsede identifikationer. Det er altid gratis at gennemse dit Dex, fanen I nærheden og feltposterne."
+            "value" : "Hver identifikation koster én kredit, også når AI'en ikke finder noget tydeligt. Hver enhed starter med 30 gratis; derefter kan du købe en kreditpakke eller opgradere til Pro for ubegrænsede identifikationer. Det er altid gratis at gennemse dit Dex, fanen »I nærheden« og feltposterne."
           }
         },
         "de" : {
@@ -13252,7 +13166,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI が明確な結果を見つけられなかった場合でも、識別のたびに1クレジットを消費します。どの端末も最初に30回無料です。その後はクレジットパックを購入するか、Pro で識別し放題にできます。Dex、「近く」、フィールドの記録の閲覧は常に無料です。"
+            "value" : "AIが明確な結果を見つけられなかった場合でも、識別のたびに1クレジットを消費します。どの端末も最初に30回無料です。その後はクレジットパックを購入するか、Proで識別し放題にできます。Dex、「近く」、フィールドの記録の閲覧は常に無料です。"
           }
         },
         "ko" : {
@@ -13264,25 +13178,25 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hver identifisering koster ett kreditt, også når AI-en ikke finner noe tydelig. Hver enhet starter med 30 gratis; deretter kan du kjøpe en kredittpakke eller oppgradere til Pro for ubegrenset antall identifiseringer. Å bla i Dex-en, «I nærheten» og feltpostene dine er alltid gratis."
+            "value" : "Hver identifisering koster én kreditt, også når AI-en ikke finner noe tydelig. Hver enhet starter med 30 gratis; deretter kan du kjøpe en kredittpakke eller oppgradere til Pro for ubegrenset antall identifiseringer. Å bla i Dex-en, «I nærheten» og feltpostene dine er alltid gratis."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Każda identyfikacja kosztuje jeden kredyt, nawet gdy AI nic wyraźnego nie znajdzie. Każde urządzenie zaczyna z 30 darmowymi; potem możesz kupić pakiet kredytów albo wykupić Pro dla nieograniczonych identyfikacji. Przeglądanie Dex, listy W pobliżu i wpisów terenowych jest zawsze bezpłatne."
+            "value" : "Każda identyfikacja kosztuje jeden kredyt, nawet gdy AI nic wyraźnego nie znajdzie. Każde urządzenie zaczyna z 30 darmowymi identyfikacjami; potem możesz kupić pakiet kredytów albo wykupić Pro dla nieograniczonych identyfikacji. Przeglądanie Dex, listy W pobliżu i wpisów terenowych jest zawsze bezpłatne."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cada identificação custa um crédito, mesmo quando a IA não encontra nada claro. Todo dispositivo começa com 30 grátis; depois disso, você pode comprar um pacote de créditos ou assinar o Pro para identificações ilimitadas. Navegar pelo seu Dex, por Por perto e pelas entradas de campo é sempre grátis."
+            "value" : "Cada identificação custa um crédito, mesmo quando a IA não encontra nada claro. Todo dispositivo começa com 30 grátis; depois disso, você pode comprar um pacote de créditos ou assinar o Pro para identificações ilimitadas. Navegar pelo seu Dex, pela aba Por perto e pelas entradas de campo é sempre grátis."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Varje identifiering kostar en kredit, även när AI:n inte hittar något tydligt. Varje enhet börjar med 30 gratis identifieringar. Därefter kan du köpa ett kreditpaket eller gå över till Pro för obegränsade identifieringar. Att bläddra i din Dex, i närheten och bland fältposterna är alltid gratis."
+            "value" : "Varje identifiering kostar en kredit, även när AI:n inte hittar något tydligt. Varje enhet börjar med 30 gratis identifieringar. Därefter kan du köpa ett kreditpaket eller gå över till Pro för obegränsade identifieringar. Att bläddra i ditt Dex, i närheten och bland fältposterna är alltid gratis."
           }
         },
         "zh-Hans" : {
@@ -13522,7 +13436,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Veitt þegar tegund hefur aðeins um 20 eða fleiri staðbundnar athuganir. Sjaldgæfur er raunverulegur staðbundinn skortur: sjón sem flestir á þínu svæði fara lengi án þess að sjá."
+            "value" : "Veitt þegar tegund hefur aðeins um 20 staðbundnar athuganir. Sjaldgæfur er raunverulegur staðbundinn skortur: sjón sem flestir á þínu svæði fara lengi án þess að sjá."
           }
         },
         "it" : {
@@ -13675,6 +13589,100 @@
         }
       }
     },
+    "European Robin" : {
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rødhals"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rotkehlchen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Petirrojo europeo"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punarinta"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rougegorge familier"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glóbrystingur"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pettirosso"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヨーロッパコマドリ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "유럽울새"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rødstrupe"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rudzik"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pisco-de-peito-ruivo"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rödhake"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "欧亚鸲"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "歐亞鴝"
+          }
+        }
+      }
+    },
     "Every bird on the walk, every bug in the garden. No credits to count." : {
       "localizations" : {
         "da" : {
@@ -13816,7 +13824,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dex は本物の一種から始まります。スワイプして、気になる一種を選びましょう。"
+            "value" : "Dexは本物の一種から始まります。スワイプして、気になる一種を選びましょう。"
           }
         },
         "ko" : {
@@ -14098,7 +14106,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "識別のたびに確信度が表示されます。モデルがその一致にどれだけ確信があるかを示します。確信度の低い結果は Dex に追加されません。より鮮明で近い写真をお願いするので、コレクションには推測ではなく答えだけが残ります。"
+            "value" : "識別のたびに確信度が表示されます。モデルがその一致にどれだけ確信があるかを示します。確信度の低い結果はDexに追加されません。より鮮明で近い写真をお願いするので、コレクションには推測ではなく答えだけが残ります。"
           }
         },
         "ko" : {
@@ -14116,19 +14124,19 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Każda identyfikacja ma poziom pewności, czyli to, jak pewny jest model dopasowania. Wynik o niskiej pewności nie trafia do Dex: zostaniesz poproszony o wyraźniejsze i bliższe zdjęcie, dzięki czemu kolekcja zawiera odpowiedzi, a nie domysły."
+            "value" : "Każda identyfikacja ma poziom pewności, czyli to, jak pewny jest model dopasowania. Wynik o niskiej pewności nie trafia do Dex: Living Dex prosi o wyraźniejsze i bliższe zdjęcie, dzięki czemu kolekcja zawiera odpowiedzi, a nie domysły."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cada identificação traz um nível de confiança, ou seja, o quão seguro o modelo está da correspondência. Um resultado de baixa confiança não é adicionado ao seu Dex: você será convidado a tirar uma foto mais nítida e de mais perto, para que sua coleção tenha respostas, e não palpites."
+            "value" : "Cada identificação traz um nível de confiança, ou seja, o quanto o modelo tem certeza da correspondência. Um resultado de baixa confiança não é adicionado ao seu Dex: você será convidado a tirar uma foto mais nítida e de mais perto, para que sua coleção tenha respostas, e não palpites."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Varje identifiering har en säkerhetsnivå, alltså hur säker modellen är på träffen. Ett resultat med låg säkerhet läggs inte till i din Dex. Du får i stället en uppmaning att ta en tydligare och närmare bild, så att din samling innehåller svar i stället för gissningar."
+            "value" : "Varje identifiering har en säkerhetsnivå, alltså hur säker modellen är på träffen. Ett resultat med låg säkerhet läggs inte till i ditt Dex. Du får i stället en uppmaning att ta en tydligare och närmare bild, så att din samling innehåller svar i stället för gissningar."
           }
         },
         "zh-Hans" : {
@@ -14204,7 +14212,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hver identifisering bruker ett kreditt."
+            "value" : "Hver identifisering bruker én kreditt."
           }
         },
         "pl" : {
@@ -14362,7 +14370,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chaque badge de rareté d'Living Dex est mérité, jamais tiré au sort. Il est calculé à partir de données réelles sur la biodiversité : la densité à laquelle une espèce apparaît réellement près de vous dans les relevés d'occurrences GBIF, ainsi que son statut de conservation officiel selon la Liste rouge de l'UICN. Le niveau d'un être vivant reflète sa rareté réelle dans votre région : un badge rare signifie que vous avez trouvé quelque chose d'honnêtement et de vérifiablement difficile à trouver."
+            "value" : "Chaque badge de rareté de Living Dex est mérité, jamais tiré au sort. Il est calculé à partir de données réelles sur la biodiversité : la densité à laquelle une espèce apparaît réellement près de vous dans les relevés d'occurrences GBIF, ainsi que son statut de conservation officiel selon la Liste rouge de l'UICN. Le niveau d'un être vivant reflète sa rareté réelle dans votre région : un badge rare signifie que vous avez trouvé quelque chose d'honnêtement et de vérifiablement difficile à trouver."
           }
         },
         "is" : {
@@ -14380,7 +14388,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Living Dex のレアリティバッジはすべて、抽選ではなく実際の生物多様性データから算出されます。GBIF の出現記録でその種が近くでどれだけ多く見られるかと、IUCN レッドリストの公式な保全状況が基になっています。生き物の階級は、あなたの地域でどれだけ本当に希少かを反映するので、レアバッジは、確かめられるほど見つけにくいものを見つけた証です。"
+            "value" : "Living Dexのレアリティバッジはすべて、抽選ではなく実際の生物多様性データから算出されます。GBIFの出現記録でその種が近くでどれだけ多く見られるかと、IUCNレッドリストの公式な保全状況が基になっています。生き物の階級は、あなたの地域でどれだけ本当に希少かを反映するので、レアバッジは、確かめられるほど見つけにくいものを見つけた証です。"
           }
         },
         "ko" : {
@@ -14398,7 +14406,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Każda odznaka rzadkości w Living Dex jest zdobywana, a nigdy nie losowana. Jest obliczana na podstawie prawdziwych danych o bioróżnorodności: jak gęsto dany gatunek faktycznie pojawia się w pobliżu, według zapisów występowania GBIF, oraz jego oficjalnego statusu ochrony z Czerwonej Listy IUCN. Poziom stworzenia odzwierciedla, jak naprawdę jest rzadki w Twoim zakątku świata, więc rzadka odznaka oznacza, że znalazłeś coś uczciwie i sprawdzalnie trudnego do znalezienia."
+            "value" : "Każda odznaka rzadkości w Living Dex jest zdobywana, a nigdy nie losowana. Jest obliczana na podstawie prawdziwych danych o bioróżnorodności: jak gęsto dany gatunek faktycznie pojawia się w pobliżu, według zapisów występowania GBIF, oraz jego oficjalnego statusu ochrony z Czerwonej Listy IUCN. Poziom stworzenia odzwierciedla, jak naprawdę jest rzadki w Twoim zakątku świata, więc rzadka odznaka oznacza, że trafiło się na coś, co naprawdę i w sprawdzalny sposób trudno znaleźć."
           }
         },
         "pt-BR" : {
@@ -14662,7 +14670,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "近くの Dex を探検しよう"
+            "value" : "近くのDexを探検しよう"
           }
         },
         "ko" : {
@@ -14692,7 +14700,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Utforska din Dex i närheten"
+            "value" : "Utforska ditt Dex i närheten"
           }
         },
         "zh-Hans" : {
@@ -15179,6 +15187,100 @@
         }
       }
     },
+    "Fly Agaric" : {
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rød fluesvamp"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fliegenpilz"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Matamoscas"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punakärpässieni"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Amanite tue-mouches"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Berserkjasveppur"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ovolaccio"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ベニテングタケ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "광대버섯"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rød fluesopp"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muchomor czerwony"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agário-das-moscas"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Röd flugsvamp"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "毒蝇伞"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "毒蠅傘"
+          }
+        }
+      }
+    },
     "For walks where every hedge hides something new." : {
       "localizations" : {
         "da" : {
@@ -15484,19 +15586,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sienet eivät ole kasveja: ne eivät pysty fotosynteesiin, ja ne ovat itse asiassa lähempänä eläimiä kuin mitään vihreää. Sieni sulattaa ravintonsa kehonsa ulkopuolella, päästää kemikaaleja kuolleeseen puuhun, maahan tai lehtiin ja imee ravinteet takaisin. Näkemäsi sieni on vain laajan, lankamaisen verkoston – rihmaston – hedelmäkappale, joka on piilossa alla."
+            "value" : "Sienet eivät ole kasveja: ne eivät pysty fotosynteesiin, ja ne ovat itse asiassa lähempänä eläimiä kuin mitään vihreää. Sieni sulattaa ravintonsa kehonsa ulkopuolella, päästää kemikaaleja kuolleeseen puuhun, maahan tai lehtiin ja imee ravinteet takaisin. Näkemäsi sieni on vain laajan, lankamaisen verkoston (rihmaston) hedelmäkappale, joka on piilossa alla."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les champignons ne sont pas des plantes : ils ne font pas de photosynthèse et sont plus proches des animaux que de tout ce qui est vert. Un champignon digère sa nourriture hors de son corps, en libérant des substances dans le bois mort, le sol ou les feuilles, puis réabsorbe les nutriments. Le champignon que vous voyez n'est que le fructification d'un vaste réseau filamenteux, le mycélium, caché sous la surface."
+            "value" : "Les champignons ne sont pas des plantes : ils ne font pas de photosynthèse et sont plus proches des animaux que de tout ce qui est vert. Un champignon digère sa nourriture hors de son corps, en libérant des substances dans le bois mort, le sol ou les feuilles, puis réabsorbe les nutriments. Le champignon que vous voyez n'est que la fructification d'un vaste réseau filamenteux, le mycélium, caché sous la surface."
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sveppir eru ekki plöntur: þeir geta ekki ljóstillífað og eru í raun skyldari dýrum en nokkru grænu. Sveppur meltir fæðu utan líkamans, sleppir efnum út í dautt tré, jarðveg eða lauf og sýgur næringarefnin til baka. Sveppurinn sem þú sérð er aðeins ávaxtarhlutinn af víðfeðmu þráðakerfi (mycelium) sem leynist undir yfirborðinu."
+            "value" : "Sveppir eru ekki plöntur: þeir geta ekki ljóstillífað og eru í raun skyldari dýrum en nokkru grænu. Sveppur meltir fæðu utan líkamans, sleppir efnum út í dautt tré, jarðveg eða lauf og sýgur næringarefnin til baka. Sveppurinn sem þú sérð er aðeins ávaxtarhlutinn af víðfeðmu þráðakerfi sem leynist undir yfirborðinu."
           }
         },
         "it" : {
@@ -15854,7 +15956,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Más"
+            "value" : "Obtener más"
           }
         },
         "fi" : {
@@ -15878,7 +15980,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Altro"
+            "value" : "Ottieni di più"
           }
         },
         "ja" : {
@@ -15978,7 +16080,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro にする"
+            "value" : "Proにする"
           }
         },
         "ko" : {
@@ -16072,7 +16174,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro にするか、クレジットを入手"
+            "value" : "Proにするか、クレジットを入手"
           }
         },
         "ko" : {
@@ -16730,7 +16832,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Living Dex の仕組みと、すべての捕獲の背後にある科学について。"
+            "value" : "Living Dexの仕組みと、すべての捕獲の背後にある科学について。"
           }
         },
         "ko" : {
@@ -17288,7 +17390,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Identifica"
+            "value" : "Identificazione"
           }
         },
         "ja" : {
@@ -17312,7 +17414,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Identyfikuj"
+            "value" : "Identyfikacja"
           }
         },
         "pt-BR" : {
@@ -17576,7 +17678,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "クラウド AI で識別"
+            "value" : "クラウドAIで識別"
           }
         },
         "ko" : {
@@ -17852,7 +17954,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Solo curioso?"
+            "value" : "Solo per curiosità?"
           }
         },
         "ja" : {
@@ -17882,7 +17984,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Só curioso?"
+            "value" : "Só por curiosidade?"
           }
         },
         "sv" : {
@@ -18892,7 +18994,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Living Dex は、カメラを向けた生き物を識別して集めます。設定でカメラを有効にするか、代わりに写真を識別してください。"
+            "value" : "Living Dexは、カメラを向けた生き物を識別して集めます。設定でカメラを有効にするか、代わりに写真を識別してください。"
           }
         },
         "ko" : {
@@ -18986,7 +19088,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Living Dex は作り話ではなく、実際の科学に基づいています。種のリスト、分布、解説は GBIF から取得しています。動物の鳴き声と写真は Wikimedia Commons と Xeno-canto から取得しています。フィールドの記録は、端末が対応している場合はオンデバイス AI が、Pro 会員にはクラウド AI が書きます。それ以外の場合は、出典のある Wikipedia の要約を引用します。その裏付けとなる事実は、常に出典が明確です。"
+            "value" : "Living Dexは作り話ではなく、実際の科学に基づいています。種のリスト、分布、解説はGBIFから取得しています。動物の鳴き声と写真はWikimedia CommonsとXeno-cantoから取得しています。フィールドの記録は、端末が対応している場合はオンデバイスAIが、Pro会員にはクラウドAIが書きます。それ以外の場合は、出典のあるWikipediaの要約を引用します。その裏付けとなる事実は、常に出典が明確です。"
           }
         },
         "ko" : {
@@ -19004,7 +19106,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Living Dex opiera się na prawdziwej nauce, a nie wymyślonych faktach. Listy gatunków, zasięgi i karty informacyjne pochodzą z GBIF. Nagrania dźwięków i zdjęcia zwierząt pochodzą z Wikimedia Commons i Xeno-canto. Wpisy terenowe piszone są przez AI na urządzeniu, jeśli Twój telefon je obsługuje (a dla członków Pro przez AI w chmurze), w przeciwnym razie cytują źródłowe podsumowanie z Wikipedii. Fakty stojące za nimi są zawsze podane ze źródłem."
+            "value" : "Living Dex opiera się na prawdziwej nauce, a nie wymyślonych faktach. Listy gatunków, zasięgi i karty informacyjne pochodzą z GBIF. Nagrania dźwięków i zdjęcia zwierząt pochodzą z Wikimedia Commons i Xeno-canto. Wpisy terenowe są pisane przez AI na urządzeniu, jeśli Twój telefon je obsługuje (a dla członków Pro przez AI w chmurze), w przeciwnym razie cytują źródłowe podsumowanie z Wikipedii. Fakty stojące za nimi są zawsze podane ze źródłem."
           }
         },
         "pt-BR" : {
@@ -19080,7 +19182,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "App Store から価格を読み込み中"
+            "value" : "App Storeから価格を読み込み中"
           }
         },
         "ko" : {
@@ -19174,7 +19276,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "App Store から Living Dex Pro の価格をもう一度読み込みます"
+            "value" : "App StoreからLiving Dex Proの価格をもう一度読み込みます"
           }
         },
         "ko" : {
@@ -19532,7 +19634,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Regardez bas et dans l'humidité : après la pluie, cherchez dans les sols ombragés, les troncs pourris et au pied des arbres, et photographiez de côté pour capturer chapeau, pied et lamelles ensemble."
+            "value" : "Regardez au ras du sol et dans l'humidité : après la pluie, cherchez dans les sols ombragés, les troncs pourris et au pied des arbres, et photographiez de côté pour capturer chapeau, pied et lamelles ensemble."
           }
         },
         "is" : {
@@ -20349,6 +20451,194 @@
         }
       }
     },
+    "Nearby species" : {
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arter i nærheden"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arten in der Nähe"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Especies cercanas"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lähialueen lajit"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Espèces à proximité"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tegundir í nágrenninu"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Specie vicine a te"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "近くの種"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "주변의 종"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arter i nærheten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gatunki w pobliżu"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Espécies por perto"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arter i närheten"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "附近的物种"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "附近的物種"
+          }
+        }
+      }
+    },
+    "Nearby species · %lld%% complete" : {
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arter i nærheden · %lld %% fuldført"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arten in der Nähe · %lld %% komplett"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Especies cercanas · %lld %% completado"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lähialueen lajit · %lld %% löydetty"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Espèces à proximité · %lld %% complété"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tegundir í nágrenninu · %lld%% lokið"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Specie vicine a te · %lld%% completato"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "近くの種 · 達成率 %lld%%"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "주변의 종 · %lld%% 완성"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arter i nærheten · %lld %% fullført"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gatunki w pobliżu · ukończono %lld%%"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Espécies por perto · %lld%% completo"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arter i närheten · %lld %% klart"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "附近的物种 · 已完成 %lld%%"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "附近的物種 · 已完成 %lld%%"
+          }
+        }
+      }
+    },
     "NEW DEX ENTRY" : {
       "localizations" : {
         "da" : {
@@ -20396,7 +20686,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "新しい Dex の記録"
+            "value" : "新しいDexの記録"
           }
         },
         "ko" : {
@@ -20490,7 +20780,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "クラウド AI が命名"
+            "value" : "クラウドAIが命名"
           }
         },
         "ko" : {
@@ -20514,7 +20804,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nomeado pela IA na nuvem"
+            "value" : "Nomeada pela IA na nuvem"
           }
         },
         "sv" : {
@@ -20772,7 +21062,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "新しい Dex の記録。%@、%@、一致率 %lld%%。"
+            "value" : "新しいDexの記録。%@、%@、一致率 %lld%%。"
           }
         },
         "ko" : {
@@ -20866,7 +21156,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "この Apple ID では有効な Living Dex Pro の購入が見つかりませんでした。別の端末で登録した場合は、同じ Apple ID でサインインしてもう一度お試しください。"
+            "value" : "このApple IDでは有効なLiving Dex Proの購入が見つかりませんでした。別の端末で登録した場合は、同じApple IDでサインインしてもう一度お試しください。"
           }
         },
         "ko" : {
@@ -20884,7 +21174,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nie znaleziono aktywnego zakupu Living Dex Pro na tym Apple ID. Jeśli subskrybowałeś na innym urządzeniu, zaloguj się tym samym Apple ID i spróbuj ponownie."
+            "value" : "Nie znaleziono aktywnego zakupu Living Dex Pro na tym Apple ID. Jeśli subskrypcja została wykupiona na innym urządzeniu, zaloguj się tym samym Apple ID i spróbuj ponownie."
           }
         },
         "pt-BR" : {
@@ -20996,7 +21286,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "目前没有可用的相机。你仍可以识别资料库中的照片，或试用示例。"
+            "value" : "目前没有可用的相机。你仍可以识别相册中的照片，或试用示例。"
           }
         },
         "zh-Hant" : {
@@ -21060,7 +21350,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "현재 필터와 맞는 잡은 종이 없어요."
+            "value" : "현재 필터에 맞는 포획한 종이 없어요."
           }
         },
         "nb" : {
@@ -21106,7 +21396,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Intet tydeligt levende væsen – kom tættere på"
+            "value" : "Intet tydeligt levende væsen: kom tættere på"
           }
         },
         "de" : {
@@ -21136,7 +21426,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Engin skýr lifandi vera – farðu nær"
+            "value" : "Engin skýr lifandi vera, farðu nær"
           }
         },
         "it" : {
@@ -21178,7 +21468,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ingen tydlig levande varelse – kom närmare"
+            "value" : "Ingen tydlig levande varelse, kom närmare"
           }
         },
         "zh-Hans" : {
@@ -21300,7 +21590,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keine Identifizierungen mehr übrig"
+            "value" : "Keine Identifizierungen mehr"
           }
         },
         "es" : {
@@ -21876,7 +22166,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ei hätää. Ota sijainti käyttöön Asetuksissa, kun haluat Lähellä-listasi."
+            "value" : "Ei hätää. Ota sijainti käyttöön Asetuksissa, kun haluat nähdä Lähellä-listasi."
           }
         },
         "fr" : {
@@ -22070,7 +22360,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Non capturé"
+            "value" : "Non capturées"
           }
         },
         "is" : {
@@ -22094,7 +22384,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "잡지 않음"
+            "value" : "미포획"
           }
         },
         "nb" : {
@@ -22224,7 +22514,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "暫時不要"
+            "value" : "暫不"
           }
         }
       }
@@ -22258,7 +22548,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pas encore capturé"
+            "value" : "Pas encore capturées"
           }
         },
         "is" : {
@@ -22282,7 +22572,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "아직 잡지 않았어요"
+            "value" : "아직 포획하지 않았어요"
           }
         },
         "nb" : {
@@ -22728,7 +23018,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trouvez maintenant votre deuxième"
+            "value" : "Trouvez votre deuxième espèce"
           }
         },
         "is" : {
@@ -22740,7 +23030,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ora trova il tuo secondo"
+            "value" : "Ora trova la tua seconda"
           }
         },
         "ja" : {
@@ -23116,7 +23406,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open source"
+            "value" : "Codice aperto"
           }
         },
         "ja" : {
@@ -23486,7 +23776,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Greiningar búnar – bættu við inneignum eða uppfærðu í Pro"
+            "value" : "Greiningar búnar: bættu við inneignum eða uppfærðu í Pro"
           }
         },
         "it" : {
@@ -23498,13 +23788,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "識別回数を使い切りました。クレジットを追加するか、Pro にしてください"
+            "value" : "識別回数を使い切りました。クレジットを追加するか、Proにしてください"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "식별 횟수를 모두 썼어요. 크레딧을 추가하거나 Pro로 시작하세요"
+            "value" : "식별 횟수를 모두 썼어요. 크레딧을 추가하거나 Pro를 시작해 보세요."
           }
         },
         "nb" : {
@@ -23644,13 +23934,13 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sletter permanent din Dex, dine fotos, dine fremskridt og din Living Dex-konto. Et App Store-abonnement administreres separat i Indstillinger på iOS. Dit Midgar-ID, som Midgars andre apps deler, slettes ikke. I privatlivspolitikken står det, hvordan du får det slettet."
+            "value" : "Dette sletter permanent dit Dex, dine fotos, dine fremskridt og din Living Dex-konto. Et App Store-abonnement administreres separat i Indstillinger på iOS. Dit Midgar-ID, som Midgars andre apps deler, slettes ikke. I privatlivspolitikken står det, hvordan du får det slettet."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Löscht deinen Dex, deine Fotos, deinen Fortschritt und dein Living-Dex-Konto dauerhaft. Ein App-Store-Abo wird separat in den iOS-Einstellungen verwaltet. Deine Midgar-ID, die auch andere Midgar-Apps nutzen, wird nicht gelöscht. Wie du sie löschen lassen kannst, steht in der Datenschutzerklärung."
+            "value" : "Dies löscht deinen Dex, deine Fotos, deinen Fortschritt und dein Living-Dex-Konto dauerhaft. Ein App-Store-Abo wird separat in den iOS-Einstellungen verwaltet. Deine Midgar-ID, die auch andere Midgar-Apps nutzen, wird nicht gelöscht. Wie du sie löschen lassen kannst, steht in der Datenschutzerklärung."
           }
         },
         "es" : {
@@ -23674,7 +23964,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eyðir varanlega Dex-ið þitt, myndirnar þínar, framvinduna og aðganginn þinn að Living Dex. Áskriftinni þinni í App Store er stýrt sérstaklega í Stillingum iOS. Midgar-auðkennið þitt, sem önnur Midgar-öpp deila, er ekki eytt; persónuverndarstefnan segir til um hvernig því er eytt."
+            "value" : "Þetta eyðir varanlega Dex-ið þitt, myndirnar þínar, framvinduna og aðganginn þinn að Living Dex. Áskriftinni þinni í App Store er stýrt sérstaklega í Stillingum iOS. Midgar-auðkennið þitt, sem önnur Midgar-öpp deila, er ekki eytt; persónuverndarstefnan segir til um hvernig því er eytt."
           }
         },
         "it" : {
@@ -23686,7 +23976,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dex、写真、進行状況、Living Dex アカウントを完全に削除します。App Store のサブスクリプションは iOS の設定で別途管理されます。Midgar の他のアプリと共有している Midgar ID は削除されません。その消去方法はプライバシーポリシーに記載されています。"
+            "value" : "Dex、写真、進行状況、Living Dexアカウントを完全に削除します。App StoreのサブスクリプションはiOSの設定で別途管理されます。Midgarの他のアプリと共有しているMidgar IDは削除されません。その消去方法はプライバシーポリシーに記載されています。"
           }
         },
         "ko" : {
@@ -23698,7 +23988,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sletter Dex-en, bildene, fremdriften og Living Dex-kontoen din permanent. Et App Store-abonnement administreres separat i Innstillinger på iOS. Midgar-ID-en din, som Midgars andre apper deler, slettes ikke; personvernerklæringen forklarer hvordan den kan slettes."
+            "value" : "Dette sletter Dex-en, bildene, fremdriften og Living Dex-kontoen din permanent. Et App Store-abonnement administreres separat i Innstillinger på iOS. Midgar-ID-en din, som Midgars andre apper deler, slettes ikke; personvernerklæringen forklarer hvordan den kan slettes."
           }
         },
         "pl" : {
@@ -23716,7 +24006,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Raderar permanent din Dex, dina foton, dina framsteg och ditt Living Dex-konto. En App Store-prenumeration hanteras separat i iOS-inställningarna. Ditt Midgar-ID, som andra Midgar-appar delar, raderas inte. Integritetspolicyn beskriver hur du får det raderat."
+            "value" : "Raderar permanent ditt Dex, dina foton, dina framsteg och ditt Living Dex-konto. En App Store-prenumeration hanteras separat i iOS-inställningarna. Ditt Midgar-ID, som andra Midgar-appar delar, raderas inte. Integritetspolicyn beskriver hur du får det raderat."
           }
         },
         "zh-Hans" : {
@@ -23956,7 +24246,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Plöntur standa kyrrar, svo komdu nær og fylltu rammann með einu skýru einkenni – einu blómi, einu áberandi blaði eða berki – í góðri dagsbirtu fyrir skarpasta greiningu."
+            "value" : "Plöntur standa kyrrar, svo komdu nær og fylltu rammann með einu skýru einkenni (einu blómi, einu áberandi blaði eða berki) í góðri dagsbirtu fyrir skarpasta greiningu."
           }
         },
         "it" : {
@@ -24020,19 +24310,19 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Planter laver deres egen føde af luft og lys: fotosyntese, hvor de optager sollys, vand og kuldioxid og omdanner dem til sukker (og afgiver den ilt, vi indånder). De sidder fast på ét sted, og deres grønne farve kommer fra klorofyl, pigmentet der står for den solkemi. Træer, mosser, bregner og blomster i vindueskassen er alle planter."
+            "value" : "Planter laver deres egen føde af luft og lys: fotosyntese, hvor de optager sollys, vand og kuldioxid og omdanner dem til sukker (og afgiver den ilt, du indånder). De sidder fast på ét sted, og deres grønne farve kommer fra klorofyl, pigmentet der står for den solkemi. Træer, mosser, bregner og blomster i vindueskassen er alle planter."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pflanzen stellen ihre Nahrung selbst aus Luft und Licht her: Photosynthese, bei der sie Sonnenlicht, Wasser und Kohlendioxid aufnehmen und in Zucker umwandeln (wobei der Sauerstoff entsteht, den wir atmen). Sie sind ortsgebunden, und ihr Grün stammt vom Chlorophyll, dem Farbstoff, der diese Sonnenchemie betreibt. Bäume, Moose, Farne und Blumen auf dem Fensterbrett sind alle Pflanzen."
+            "value" : "Pflanzen stellen ihre Nahrung selbst aus Luft und Licht her: Photosynthese, bei der sie Sonnenlicht, Wasser und Kohlendioxid aufnehmen und in Zucker umwandeln (wobei der Sauerstoff entsteht, den auch du atmest). Sie sind ortsgebunden, und ihr Grün stammt vom Chlorophyll, dem Farbstoff, der diese Sonnenchemie betreibt. Bäume, Moose, Farne und Blumen auf dem Fensterbrett sind alle Pflanzen."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Las plantas fabrican su propio alimento a partir del aire y la luz: la fotosíntesis, que capta luz solar, agua y dióxido de carbono y los convierte en azúcar (liberando el oxígeno que respiramos). Están arraigadas en el suelo y su color verde viene de la clorofila, el pigmento que realiza esa química solar. Los árboles, musgos, helechos y las flores de la jardinera son todos plantas."
+            "value" : "Las plantas fabrican su propio alimento a partir del aire y la luz: la fotosíntesis, que capta luz solar, agua y dióxido de carbono y los convierte en azúcar (liberando el oxígeno que se respira). Están arraigadas en el suelo y su color verde viene de la clorofila, el pigmento que realiza esa química solar. Los árboles, musgos, helechos y las flores de la jardinera son todos plantas."
           }
         },
         "fi" : {
@@ -24044,7 +24334,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les plantes fabriquent leur propre nourriture à partir de l'air et de la lumière : la photosynthèse, qui capte la lumière du soleil, l'eau et le dioxyde de carbone pour produire du sucre (en rejetant l'oxygène que nous respirons). Elles sont enracinées sur place, et leur couleur verte vient de la chlorophylle, le pigment qui réalise cette chimie solaire. Arbres, mousses, fougères et fleurs de balconnière sont toutes des plantes."
+            "value" : "Les plantes fabriquent leur propre nourriture à partir de l'air et de la lumière : la photosynthèse, qui capte la lumière du soleil, l'eau et le dioxyde de carbone pour produire du sucre (en rejetant l'oxygène qu'on respire). Elles sont enracinées sur place, et leur couleur verte vient de la chlorophylle, le pigment qui réalise cette chimie solaire. Arbres, mousses, fougères et fleurs de balconnière sont toutes des plantes."
           }
         },
         "is" : {
@@ -24056,7 +24346,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le piante producono il proprio cibo dall'aria e dalla luce: la fotosintesi, che assorbe luce solare, acqua e anidride carbonica e le trasforma in zucchero (liberando l'ossigeno che respiriamo). Sono radicate sul posto e il loro verde viene dalla clorofilla, il pigmento che compie quella chimica solare. Alberi, muschi, felci e fiori da balcone sono tutte piante."
+            "value" : "Le piante producono il proprio cibo dall'aria e dalla luce: la fotosintesi, che assorbe luce solare, acqua e anidride carbonica e le trasforma in zucchero (liberando l'ossigeno che si respira). Sono radicate sul posto e il loro verde viene dalla clorofilla, il pigmento che compie quella chimica solare. Alberi, muschi, felci e fiori da balcone sono tutte piante."
           }
         },
         "ja" : {
@@ -24068,25 +24358,25 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "식물은 빛과 공기로 스스로 양분을 만들어요. 광합성으로 햇빛, 물, 이산화탄소를 받아 당으로 바꾸고(그 과정에서 우리가 숨 쉬는 산소를 내보내요), 뿌리를 내리고 한자리에 살아요. 초록색은 이 태양 화학 반응을 담당하는 색소인 엽록소에서 나와요. 나무, 이끼, 고사리, 창가의 꽃 모두 식물이에요."
+            "value" : "식물은 빛과 공기로 스스로 양분을 만들어요. 광합성으로 햇빛, 물, 이산화탄소를 받아 당으로 바꾸고(그 과정에서 사람이 숨 쉬는 산소를 내보내요), 뿌리를 내리고 한자리에 살아요. 초록색은 이 태양 화학 반응을 담당하는 색소인 엽록소에서 나와요. 나무, 이끼, 고사리, 창가의 꽃 모두 식물이에요."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Planter lager sin egen mat av luft og lys: fotosyntese, der sollys, vann og karbondioksid tas opp og gjøres om til sukker (og gir fra seg oksygenet vi puster inn). De sitter fast på ett sted, og den grønne fargen kommer fra klorofyll, pigmentet som utfører denne solkjemien. Trær, moser, bregner og blomster i vinduskassen er alle planter."
+            "value" : "Planter lager sin egen mat av luft og lys: fotosyntese, der sollys, vann og karbondioksid tas opp og gjøres om til sukker (og gir fra seg oksygenet du puster inn). De sitter fast på ett sted, og den grønne fargen kommer fra klorofyll, pigmentet som utfører denne solkjemien. Trær, moser, bregner og blomster i vinduskassen er alle planter."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rośliny same wytwarzają pokarm z powietrza i światła: fotosynteza wiąże światło słoneczne, wodę i dwutlenek węgla i zamienia je w cukier (uwalniając tlen, którym oddychamy). Są zakorzenione w miejscu, a ich zieleń pochodzi od chlorofilu, barwnika prowadzącego tę słoneczną chemię. Drzewa, mchy, paprocie i kwiaty w skrzynkach na parapecie to wszystko rośliny."
+            "value" : "Rośliny same wytwarzają pokarm z powietrza i światła: fotosynteza wiąże światło słoneczne, wodę i dwutlenek węgla i zamienia je w cukier (uwalniając tlen niezbędny do oddychania). Są zakorzenione w miejscu, a ich zieleń pochodzi od chlorofilu, barwnika prowadzącego tę słoneczną chemię. Drzewa, mchy, paprocie i kwiaty w skrzynkach na parapecie to wszystko rośliny."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "As plantas produzem o próprio alimento a partir do ar e da luz: a fotossíntese, que capta luz solar, água e gás carbônico e os transforma em açúcar (liberando o oxigênio que respiramos). Elas são fixas no lugar, e seu verde vem da clorofila, o pigmento que faz essa química solar. Árvores, musgos, samambaias e flores de jardineira são todas plantas."
+            "value" : "As plantas produzem o próprio alimento a partir do ar e da luz: a fotossíntese, que capta luz solar, água e gás carbônico e os transforma em açúcar (liberando o oxigênio que se respira). Elas são fixas no lugar, e seu verde vem da clorofila, o pigmento que faz essa química solar. Árvores, musgos, samambaias e flores de jardineira são todas plantas."
           }
         },
         "sv" : {
@@ -24098,13 +24388,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "植物借助光与空气自行制造食物，这就是光合作用：它吸收阳光、水和二氧化碳，将其转化为糖（并释放我们呼吸的氧气）。植物扎根于原地，其绿色来自叶绿素，即进行这种太阳能化学反应的色素。树木、苔藓、蕨类和窗台上的花卉都是植物。"
+            "value" : "植物借助光与空气自行制造食物，这就是光合作用：它吸收阳光、水和二氧化碳，将其转化为糖（并释放人类呼吸所需的氧气）。植物扎根于原地，其绿色来自叶绿素，即进行这种太阳能化学反应的色素。树木、苔藓、蕨类和窗台上的花卉都是植物。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "植物能利用陽光與空氣自行製造食物，這就是光合作用：它吸收陽光、水和二氧化碳，將其轉化為糖（並釋放出我們呼吸的氧氣）。植物扎根於原地，其綠色來自葉綠素，也就是進行這項太陽能化學反應的色素。樹木、苔蘚、蕨類和窗臺上的花卉都是植物。"
+            "value" : "植物能利用陽光與空氣自行製造食物，這就是光合作用：它吸收陽光、水和二氧化碳，將其轉化為糖（並釋放出人類呼吸所需的氧氣）。植物扎根於原地，其綠色來自葉綠素，也就是進行這項太陽能化學反應的色素。樹木、苔蘚、蕨類和窗臺上的花卉都是植物。"
           }
         }
       }
@@ -24808,7 +25098,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferisci pagare a uso? Acquista crediti di identificazione"
+            "value" : "Preferisci pagare a consumo? Acquista crediti di identificazione"
           }
         },
         "ja" : {
@@ -24866,7 +25156,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Priser ikke tilgængelige – kontroller din forbindelse."
+            "value" : "Priser ikke tilgængelige, kontroller din forbindelse."
           }
         },
         "de" : {
@@ -24896,7 +25186,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verð ekki tiltækt – athugaðu tenginguna þína."
+            "value" : "Verð ekki tiltækt. Athugaðu tenginguna þína."
           }
         },
         "it" : {
@@ -25148,7 +25438,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro – ubegrænset"
+            "value" : "Pro, ubegrænset"
           }
         },
         "de" : {
@@ -25178,7 +25468,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pro – ótakmarkað"
+            "value" : "Pro, ótakmarkað"
           }
         },
         "it" : {
@@ -25454,7 +25744,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les protistes forment la catégorie fourre-tout : un ensemble de vies minuscules, souvent unicellulaires, qui ne sont ni tout à fait des animaux, ni des plantes, ni des champignons. Ce ne sont pas un arbre généalogique bien rangé, mais de nombreuses lignées sans parenté regroupées par commodité. Vivant dans toute eau, certains nagent et chassent comme des animaux, d'autres font la photosynthèse comme des plantes, et d'autres font un peu les deux."
+            "value" : "Les protistes forment la catégorie fourre-tout : un ensemble de vies minuscules, souvent unicellulaires, qui ne sont ni tout à fait des animaux, ni des plantes, ni des champignons. Ce n'est pas un arbre généalogique bien rangé, mais de nombreuses lignées sans parenté regroupées par commodité. Vivant dans toute eau, certains nagent et chassent comme des animaux, d'autres font la photosynthèse comme des plantes, et d'autres font un peu les deux."
           }
         },
         "is" : {
@@ -26271,6 +26561,100 @@
         }
       }
     },
+    "Red Fox" : {
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rød ræv"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rotfuchs"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zorro rojo"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kettu"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Renard roux"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rauðrefur"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volpe rossa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アカギツネ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "붉은여우"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rødrev"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lis rudy"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raposa-vermelha"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rödräv"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "赤狐"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "赤狐"
+          }
+        }
+      }
+    },
     "Regional (Nearby) Dex" : {
       "localizations" : {
         "da" : {
@@ -26318,7 +26702,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "地域（近く）の Dex"
+            "value" : "地域（近く）のDex"
           }
         },
         "ko" : {
@@ -26330,7 +26714,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Regionalt Dex (i nærheten)"
+            "value" : "Regional Dex (i nærheten)"
           }
         },
         "pl" : {
@@ -26788,7 +27172,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "この Apple ID の以前の Living Dex Pro の購入を復元します"
+            "value" : "このApple IDの以前のLiving Dex Proの購入を復元します"
           }
         },
         "ko" : {
@@ -27122,7 +27506,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eksempelfoto – ikke tilføjet til din Dex"
+            "value" : "Eksempelfoto, ikke tilføjet til dit Dex"
           }
         },
         "de" : {
@@ -27152,7 +27536,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sýnismynd – ekki bætt við Dex-ið þitt"
+            "value" : "Sýnismynd, ekki bætt við Dex-ið þitt"
           }
         },
         "it" : {
@@ -27164,7 +27548,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "サンプル写真。Dex には追加されません"
+            "value" : "サンプル写真。Dexには追加されません"
           }
         },
         "ko" : {
@@ -27194,7 +27578,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Exempelfoto, inte tillagt i din Dex"
+            "value" : "Exempelfoto, inte tillagt i ditt Dex"
           }
         },
         "zh-Hans" : {
@@ -27206,7 +27590,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "示例照片，未加入你的 Dex"
+            "value" : "範例照片，未加入你的 Dex"
           }
         }
       }
@@ -27300,7 +27684,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "示例照片"
+            "value" : "範例照片"
           }
         }
       }
@@ -27498,7 +27882,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tang på stranden (store alger – nogle tættere på planter)"
+            "value" : "Tang på stranden (store alger, nogle tættere på planter)"
           }
         },
         "de" : {
@@ -27804,7 +28188,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Envoyé par une connexion chiffrée, et seulement lorsque vous identifiez. Rien n'est envoyé en arrière-plan."
+            "value" : "Envoyée par une connexion chiffrée, et seulement lorsque vous identifiez. Rien n'est envoyé en arrière-plan."
           }
         },
         "is" : {
@@ -28862,7 +29246,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "슬롯 %lld, %@ %@, 아직 잡지 않음"
+            "value" : "슬롯 %lld, %@ %@, 아직 포획하지 않음"
           }
         },
         "nb" : {
@@ -28997,54 +29381,54 @@
         }
       }
     },
-    "Something went wrong on our side. Nothing was deleted, so try again in a moment." : {
+    "Something went wrong on the server. Nothing was deleted, so try again in a moment." : {
       "localizations" : {
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Noget gik galt hos os. Intet blev slettet, så prøv igen om et øjeblik."
+            "value" : "Noget gik galt på Living Dex-serveren. Intet blev slettet, så prøv igen om et øjeblik."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Auf unserer Seite ist etwas schiefgelaufen. Es wurde nichts gelöscht, also versuche es gleich noch einmal."
+            "value" : "Auf dem Living-Dex-Server ist etwas schiefgelaufen. Es wurde nichts gelöscht, also versuche es gleich noch einmal."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Algo salió mal por nuestra parte. No se borró nada, así que inténtalo de nuevo en un momento."
+            "value" : "Algo salió mal en el servidor. No se borró nada, así que inténtalo de nuevo en un momento."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jotain meni pieleen palvelimellamme. Mitään ei poistettu, joten yritä hetken kuluttua uudelleen."
+            "value" : "Jotain meni pieleen palvelimella. Mitään ei poistettu, joten yritä hetken kuluttua uudelleen."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un problème est survenu de notre côté. Rien n'a été supprimé, réessayez dans un instant."
+            "value" : "Un problème est survenu sur le serveur Living Dex. Rien n'a été supprimé, réessayez dans un instant."
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eitthvað fór úrskeiðis hjá okkur. Ekkert var eytt, svo reyndu aftur eftir augnablik."
+            "value" : "Eitthvað fór úrskeiðis á þjóninum. Ekkert var eytt, svo reyndu aftur eftir augnablik."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Qualcosa è andato storto da parte nostra. Nulla è stato eliminato, quindi riprova tra un momento."
+            "value" : "Qualcosa è andato storto sul server. Nulla è stato eliminato, quindi riprova tra un momento."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "こちら側で問題が発生しました。何も削除されていないので、少ししてからもう一度お試しください。"
+            "value" : "サーバーで問題が発生しました。何も削除されていないので、少ししてからもう一度お試しください。"
           }
         },
         "ko" : {
@@ -29056,37 +29440,37 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Noe gikk galt hos oss. Ingenting ble slettet, så prøv igjen om litt."
+            "value" : "Noe gikk galt på Living Dex-serveren. Ingenting ble slettet, så prøv igjen om litt."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Po naszej stronie coś poszło nie tak. Nic nie zostało usunięte, więc spróbuj ponownie za chwilę."
+            "value" : "Na serwerze Living Dex coś poszło nie tak. Nic nie zostało usunięte, więc spróbuj ponownie za chwilę."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Algo deu errado do nosso lado. Nada foi excluído, então tente novamente em instantes."
+            "value" : "Algo deu errado no servidor. Nada foi excluído, então tente novamente em instantes."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Något gick fel på vår sida. Inget raderades, så försök igen om en stund."
+            "value" : "Något gick fel på servern. Inget raderades, så försök igen om en stund."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我们这边出了点问题。什么都没有被删除，请稍后再试。"
+            "value" : "服务器出了点问题。什么都没有被删除，请稍后再试。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我們這邊發生了問題。什麼都沒有被刪除，請稍後再試一次。"
+            "value" : "伺服器發生了問題。什麼都沒有被刪除，請稍後再試一次。"
           }
         }
       }
@@ -29150,7 +29534,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Noe gikk galt da vi slapp løs denne arten. Prøv igjen."
+            "value" : "Noe gikk galt da denne arten ble sluppet løs. Prøv igjen."
           }
         },
         "pl" : {
@@ -30037,7 +30421,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abonnementer fornyes automatisk, medmindre de opsiges mindst 24 timer før perioden udløber. Administrér dem under dine Apple-id-indstillinger."
+            "value" : "Abonnementer fornyes automatisk, medmindre de opsiges mindst 24 timer før perioden udløber. Administrér dem under dine Apple-ID-indstillinger."
           }
         },
         "de" : {
@@ -30067,7 +30451,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Áskriftir endurnýjast sjálfkrafa nema þeim sé sagt upp að minnsta kosti 24 klukkustundum áður en tímabilið rennur út. Stjórnaðu þeim í Apple ID stillingunum þínum."
+            "value" : "Áskriftir endurnýjast sjálfkrafa nema þeim sé sagt upp að minnsta kosti 24 klukkustundum áður en tímabilið rennur út. Stjórnaðu þeim í stillingum Apple-auðkennisins þíns."
           }
         },
         "it" : {
@@ -30079,7 +30463,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "サブスクリプションは、期間終了の24時間前までに解約しない限り自動更新されます。Apple ID の設定で管理できます。"
+            "value" : "サブスクリプションは、期間終了の24時間前までに解約しない限り自動更新されます。Apple IDの設定で管理できます。"
           }
         },
         "ko" : {
@@ -30613,7 +30997,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El %@"
+            "value" : "%@"
           }
         },
         "fi" : {
@@ -30637,7 +31021,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Il %@"
+            "value" : "%@"
           }
         },
         "ja" : {
@@ -30661,13 +31045,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gatunek %@"
+            "value" : "%@"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O %@"
+            "value" : "%@"
           }
         },
         "sv" : {
@@ -30695,7 +31079,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fanen I nærheden er dit regionale Dex: alle arter, der sandsynligvis lever omkring dig, vist som låste silhuetter. Fang en i naturen for at afsløre den."
+            "value" : "Fanen »I nærheden« er dit regionale Dex: alle arter, der sandsynligvis lever omkring dig, vist som låste silhuetter. Fang en i naturen for at afsløre den."
           }
         },
         "de" : {
@@ -30725,7 +31109,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Flipinn „Í nágrenninu“ er svæðisbundni Dex-inn þinn: hver tegund sem líklega lifir í kringum þig, birt sem læstar skuggamyndir. Náðu eina í náttúrunni til að afhjúpa hana."
+            "value" : "Flipinn „Í nágrenninu“ er svæðisbundna Dex-ið þitt: hver tegund sem líklega lifir í kringum þig, birt sem læstar skuggamyndir. Náðu eina í náttúrunni til að afhjúpa hana."
           }
         },
         "it" : {
@@ -30737,7 +31121,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "「近く」タブは、あなたの地域の Dex です。近くに生息していそうな種がすべて、ロックされたシルエットで表示されます。野生で一種を捕まえると、正体が明らかになります。"
+            "value" : "「近く」タブは、あなたの地域のDexです。近くに生息していそうな種がすべて、ロックされたシルエットで表示されます。野生で一種を捕まえると、正体が明らかになります。"
           }
         },
         "ko" : {
@@ -30749,7 +31133,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fanen «I nærheten» er ditt regionalt Dex: alle arter som trolig lever rundt deg, vist som låste silhuetter. Fang en i naturen for å avdekke den."
+            "value" : "Fanen «I nærheten» er din regionale Dex: alle arter som trolig lever rundt deg, vist som låste silhuetter. Fang en i naturen for å avdekke den."
           }
         },
         "pl" : {
@@ -30889,7 +31273,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Das mikroskopisch Übrige."
+            "value" : "Der mikroskopische Rest."
           }
         },
         "es" : {
@@ -30995,7 +31379,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nimi tarkistetaan GBIF:ää vastaan, maailman biodiversiteettitietokantaa. Väärin kirjoitettu tai keksitty laji ei koskaan päädy Dexisi. Pro-jäsenet tunnistavat rajattomasti."
+            "value" : "Nimi tarkistetaan GBIF:ää vastaan, maailman biodiversiteettitietokantaa. Väärin kirjoitettu tai keksitty laji ei koskaan päädy Dexiisi. Pro-jäsenet tunnistavat rajattomasti."
           }
         },
         "fr" : {
@@ -31007,7 +31391,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nafnið er staðfest í GBIF, alþjóðlegum gagnagrunni um líffræðilega fjölbreytni. Rangt skrifuð eða uppspunnin tegund kemst aldrei í Dex-inn þinn, og Pro-notendur greina án takmarkana."
+            "value" : "Nafnið er staðfest í GBIF, alþjóðlegum gagnagrunni um líffræðilega fjölbreytni. Rangt skrifuð eða uppspunnin tegund kemst aldrei í Dex-ið þitt, og Pro-notendur greina án takmarkana."
           }
         },
         "it" : {
@@ -31019,7 +31403,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "名前は、世界の生物多様性データベースである GBIF で照合されます。綴りの誤りや架空の種が Dex に届くことはありません。また、Pro 会員は制限なく識別できます。"
+            "value" : "名前は、世界の生物多様性データベースであるGBIFで照合されます。綴りの誤りや架空の種がDexに届くことはありません。また、Pro会員は制限なく識別できます。"
           }
         },
         "ko" : {
@@ -31049,7 +31433,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Namnet kontrolleras mot GBIF, världens databas för biologisk mångfald. En felstavad eller påhittad art kommer aldrig in i ditt Dex – och Pro-medlemmar identifierar utan gräns."
+            "value" : "Namnet kontrolleras mot GBIF, världens databas för biologisk mångfald. En felstavad eller påhittad art kommer aldrig in i ditt Dex, och Pro-medlemmar identifierar utan gräns."
           }
         },
         "zh-Hans" : {
@@ -31259,7 +31643,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der var ingen tidligere køb at gendanne for dette Apple-id."
+            "value" : "Der var ingen tidligere køb at gendanne for dette Apple-ID."
           }
         },
         "de" : {
@@ -31289,7 +31673,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Engin fyrri kaup voru til að endurheimta fyrir þetta Apple ID."
+            "value" : "Engin fyrri kaup voru til að endurheimta fyrir þetta Apple-auðkenni."
           }
         },
         "it" : {
@@ -31301,7 +31685,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "この Apple ID には、復元できる以前の購入はありません。"
+            "value" : "このApple IDには、復元できる以前の購入はありません。"
           }
         },
         "ko" : {
@@ -31471,7 +31855,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elles bougent, mangent, perçoivent."
+            "value" : "Ils bougent, mangent, perçoivent."
           }
         },
         "is" : {
@@ -31583,7 +31967,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "この iPhone には Apple Intelligence がないため、Pro が捕獲ごとの記録をクラウドで作成します。"
+            "value" : "このiPhoneにはApple Intelligenceがないため、Proが捕獲ごとの記録をクラウドで作成します。"
           }
         },
         "ko" : {
@@ -31630,54 +32014,54 @@
         }
       }
     },
-    "This permanently deletes your Dex, photos, progress, credits and your Living Dex account on our server. It can't be undone.\n\nAn App Store subscription is not cancelled by this. Manage it in iOS Settings, Apple Account, Subscriptions." : {
+    "This permanently deletes your Dex, photos, progress, credits and your Living Dex account on the server. It can't be undone.\n\nAn App Store subscription is not cancelled by this. Manage it in iOS Settings, Apple Account, Subscriptions." : {
       "localizations" : {
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dette sletter permanent dit Dex, dine fotos, din fremgang, dine kreditter og din Living Dex-konto på vores server. Det kan ikke fortrydes.\n\nDette opsiger ikke et App Store-abonnement. Administrér det under Indstillinger, Apple-konto, Abonnementer."
+            "value" : "Dette sletter permanent dit Dex, dine fotos, din fremgang, dine kreditter og din Living Dex-konto på Living Dex-serveren. Det kan ikke fortrydes.\n\nDette opsiger ikke et App Store-abonnement. Administrér det under Indstillinger, Apple-konto, Abonnementer."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dies löscht deinen Dex, deine Fotos, deinen Fortschritt, deine Credits und dein Living-Dex-Konto auf unserem Server dauerhaft. Das kann nicht rückgängig gemacht werden.\n\nEin App-Store-Abo wird dadurch nicht gekündigt. Verwalte es in den iOS-Einstellungen unter Apple-Account, Abos."
+            "value" : "Dies löscht deinen Dex, deine Fotos, deinen Fortschritt, deine Credits und dein Living-Dex-Konto auf dem Living-Dex-Server dauerhaft. Das kann nicht rückgängig gemacht werden.\n\nEin App-Store-Abo wird dadurch nicht gekündigt. Verwalte es in den iOS-Einstellungen unter Apple-Account, Abos."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esto elimina de forma permanente tu Dex, fotos, progreso, créditos y tu cuenta de Living Dex en nuestro servidor. No se puede deshacer.\n\nUna suscripción de la App Store no se cancela con esto. Gestiónala en Ajustes de iOS, Cuenta de Apple, Suscripciones."
+            "value" : "Esto elimina de forma permanente tu Dex, fotos, progreso, créditos y tu cuenta de Living Dex en el servidor. No se puede deshacer.\n\nUna suscripción de la App Store no se cancela con esto. Gestiónala en Ajustes de iOS, Cuenta de Apple, Suscripciones."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tämä poistaa pysyvästi Dexisi, kuvasi, edistymisesi, krediittisi ja Living Dex -tilisi palvelimeltamme. Tätä ei voi perua.\n\nTämä ei peruuta App Store -tilausta. Hallinnoi sitä iOS-asetuksista kohdassa Apple-tili, Tilaukset."
+            "value" : "Tämä poistaa pysyvästi Dexisi, kuvasi, edistymisesi, krediittisi ja Living Dex -tilisi palvelimella. Tätä ei voi perua.\n\nTämä ei peruuta App Store -tilausta. Hallinnoi sitä iOS-asetuksista kohdassa Apple-tili, Tilaukset."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ceci supprime définitivement votre Dex, vos photos, votre progression, vos crédits et votre compte Living Dex sur notre serveur. C'est irréversible.\n\nUn abonnement à l'App Store n'est pas résilié par cette action. Gérez-le dans les Réglages iOS, section Compte Apple, Abonnements."
+            "value" : "Ceci supprime définitivement votre Dex, vos photos, votre progression, vos crédits et votre compte Living Dex côté serveur. C'est irréversible.\n\nUn abonnement à l'App Store n'est pas résilié par cette action. Gérez-le dans les Réglages iOS, section Compte Apple, Abonnements."
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Þetta eyðir varanlega Dex-inn þinn, myndirnar þínar, framfarirnar þínar, inneignirnar þínar og Living Dex aðganginn þinn á þjóninum okkar. Ekki er hægt að afturkalla það.\n\nÁskriftinni í App Store er ekki sagt upp með þessu. Stjórnaðu henni í iOS-stillingum undir Apple-aðgangi, Áskriftir."
+            "value" : "Þetta eyðir varanlega Dex-ið þitt, myndirnar þínar, framfarirnar þínar, inneignirnar þínar og Living Dex aðganginn þinn á þjóninum. Ekki er hægt að afturkalla það.\n\nÁskriftinni í App Store er ekki sagt upp með þessu. Stjórnaðu henni í iOS-stillingum undir Apple-aðgangi, Áskriftir."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Questo elimina in modo permanente il tuo Dex, le foto, i progressi, i crediti e il tuo account Living Dex sul nostro server. Non può essere annullato.\n\nUn abbonamento dell'App Store non viene annullato da questa operazione. Gestiscilo nelle Impostazioni di iOS, Account Apple, Abbonamenti."
+            "value" : "Questo elimina in modo permanente il tuo Dex, le foto, i progressi, i crediti e il tuo account Living Dex sul server. Non può essere annullato.\n\nUn abbonamento dell'App Store non viene annullato da questa operazione. Gestiscilo nelle Impostazioni di iOS, Account Apple, Abbonamenti."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "この操作で、Dex、写真、進行状況、クレジット、サーバー上の Living Dex アカウントが完全に削除されます。元に戻すことはできません。\n\nこの操作では App Store のサブスクリプションは解約されません。iOS の設定、Apple アカウント、サブスクリプションから管理してください。"
+            "value" : "この操作で、Dex、写真、進行状況、クレジット、サーバー上のLiving Dexアカウントが完全に削除されます。元に戻すことはできません。\n\nこの操作ではApp Storeのサブスクリプションは解約されません。iOSの設定、Appleアカウント、サブスクリプションから管理してください。"
           }
         },
         "ko" : {
@@ -31689,37 +32073,37 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dette sletter Dex-en din, bildene dine, fremgangen din, kredittene dine og Living Dex-kontoen din på serveren vår for godt. Dette kan ikke angres.\n\nEt App Store-abonnement avsluttes ikke av dette. Administrer det i iOS-innstillingene under Apple-konto, Abonnementer."
+            "value" : "Dette sletter Dex-en din, bildene dine, fremgangen din, kredittene dine og Living Dex-kontoen din på Living Dex-serveren for godt. Dette kan ikke angres.\n\nEt App Store-abonnement avsluttes ikke av dette. Administrer det i iOS-innstillingene under Apple-konto, Abonnementer."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trwale usuwa to Twój Dex, zdjęcia, postępy, kredyty i konto Living Dex na naszym serwerze. Nie można tego cofnąć.\n\nTo nie anuluje subskrypcji App Store. Zarządzaj nią w Ustawieniach iOS, w sekcji Apple ID, Subskrypcje."
+            "value" : "Trwale usuwa to Twój Dex, zdjęcia, postępy, kredyty i konto Living Dex na serwerze. Nie można tego cofnąć.\n\nTo nie anuluje subskrypcji App Store. Zarządzaj nią w Ustawieniach iOS, w sekcji Apple ID, Subskrypcje."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Isto exclui permanentemente seu Dex, fotos, progresso, créditos e sua conta do Living Dex no nosso servidor. Não é possível desfazer.\n\nUma assinatura da App Store não é cancelada por isto. Gerencie-a em Ajustes do iOS, Conta Apple, Assinaturas."
+            "value" : "Isto exclui permanentemente seu Dex, fotos, progresso, créditos e sua conta do Living Dex no servidor. Não é possível desfazer.\n\nUma assinatura da App Store não é cancelada por isto. Gerencie-a em Ajustes do iOS, Conta Apple, Assinaturas."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Detta raderar permanent ditt Dex, dina foton, dina framsteg, dina krediter och ditt Living Dex-konto på vår server. Det kan inte ångras.\n\nEn prenumeration i App Store avbryts inte av detta. Hantera den i iOS-inställningar, Apple-konto, Prenumerationer."
+            "value" : "Detta raderar permanent ditt Dex, dina foton, dina framsteg, dina krediter och ditt Living Dex-konto på servern. Det kan inte ångras.\n\nEn prenumeration i App Store avbryts inte av detta. Hantera den i iOS-inställningar, Apple-konto, Prenumerationer."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "这将永久删除你的 Dex、照片、进度、积分以及你在我们服务器上的 Living Dex 账户，且无法撤销。\n\nApp Store 订阅不会因此取消。请在 iOS“设置”、Apple 账户、订阅中管理。"
+            "value" : "这将永久删除你的 Dex、照片、进度、积分以及你在 Living Dex 服务器上的账户，且无法撤销。\n\nApp Store 订阅不会因此取消。请在 iOS“设置”、Apple 账户、订阅中管理。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "這將永久刪除你的 Dex、照片、進度、點數，以及我們伺服器上的 Living Dex 帳號。此操作無法復原。\n\nApp Store 訂閱不會因此取消。請在 iOS 的「設定」、Apple 帳號、訂閱中管理。"
+            "value" : "這將永久刪除你的 Dex、照片、進度、點數，以及你在 Living Dex 伺服器上的帳號。此操作無法復原。\n\nApp Store 訂閱不會因此取消。請在 iOS 的「設定」、Apple 帳號、訂閱中管理。"
           }
         }
       }
@@ -31771,7 +32155,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "この界には、ほかの界に当てはまらない生命が含まれます。主に細菌と古細菌で、DNA を核に収めてさえいないほど単純な単細胞ですが、地球上で最も数が多く、最も古い生命です。ウイルスなど、「生きている」の曖昧な境界線上にいる変わり者もここに分類されます。ふつうはコロニーやその痕跡として見かけます。"
+            "value" : "この界には、ほかの界に当てはまらない生命が含まれます。主に細菌と古細菌で、DNAを核に収めてさえいないほど単純な単細胞ですが、地球上で最も数が多く、最も古い生命です。ウイルスなど、「生きている」の曖昧な境界線上にいる変わり者もここに分類されます。ふつうはコロニーやその痕跡として見かけます。"
           }
         },
         "ko" : {
@@ -31865,7 +32249,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dex からこの記録を、写真とともに削除します。元に戻すことはできません。"
+            "value" : "Dexからこの記録を、写真とともに削除します。元に戻すことはできません。"
           }
         },
         "ko" : {
@@ -31959,7 +32343,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dex から写真とともに削除します。元に戻すことはできません。"
+            "value" : "Dexから写真とともに削除します。元に戻すことはできません。"
           }
         },
         "ko" : {
@@ -32023,7 +32407,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tres tarjetas de especies de ejemplo: petirrojo europeo, zorro rojo y Amanita muscaria"
+            "value" : "Tres tarjetas de especies de ejemplo: petirrojo europeo, zorro rojo y matamoscas"
           }
         },
         "fi" : {
@@ -32035,19 +32419,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trois exemples de cartes d'espèces : Rouge-gorge familier, Renard roux et Amanite tue-mouches"
+            "value" : "Trois exemples de cartes d'espèces : Rougegorge familier, Renard roux et Amanite tue-mouches"
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Þrjú dæmi um tegundaspjöld: Rauðbrjósti, Rauðrefur og Rauðflugusveppur"
+            "value" : "Þrjú dæmi um tegundaspjöld: Glóbrystingur, Rauðrefur og Berserkjasveppur"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tre schede di specie di esempio: pettirosso europeo, volpe rossa e Amanita muscaria"
+            "value" : "Tre schede di specie di esempio: pettirosso europeo, volpe rossa e ovolaccio"
           }
         },
         "ja" : {
@@ -32077,7 +32461,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Três exemplos de cartas de espécies: Pisco-de-peito-ruivo, Raposa-vermelha e Amanita-muscária"
+            "value" : "Três exemplos de cartas de espécies: Pisco-de-peito-ruivo, Raposa-vermelha e Agário-das-moscas"
           }
         },
         "sv" : {
@@ -32089,13 +32473,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "三张物种示例卡：欧洲知更鸟、赤狐和毒蝇伞"
+            "value" : "三张物种示例卡：欧亚鸲、赤狐和毒蝇伞"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "三張物種示例卡：歐洲知更鳥、赤狐與毒蠅傘"
+            "value" : "三張物種範例卡：歐亞鴝、赤狐與毒蠅傘"
           }
         }
       }
@@ -32194,96 +32578,96 @@
         }
       }
     },
-    "To name what you point at, Living Dex sends your photo to a cloud AI service (Google Gemini, through our server) that finds the species. That is the only thing it is used for." : {
+    "To name what you point at, Living Dex sends your photo to a cloud AI service (Google Gemini, through the Living Dex server) that finds the species. That is the only thing it is used for." : {
       "localizations" : {
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "For at navngive det, du retter kameraet mod, sender Living Dex dit foto til en cloud-AI-tjeneste (Google Gemini via vores server), som finder arten. Det er det eneste, det bruges til."
+            "value" : "For at navngive det, du retter kameraet mod, sender Living Dex dit foto til en cloud-AI-tjeneste (Google Gemini via Living Dex-serveren), som finder arten. Det er det eneste, det bruges til."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Um zu benennen, worauf du zielst, sendet Living Dex dein Foto an einen Cloud-KI-Dienst (Google Gemini, über unseren Server), der die Art findet. Dafür wird es ausschließlich verwendet."
+            "value" : "Um zu benennen, worauf du zielst, sendet Living Dex dein Foto an einen Cloud-KI-Dienst (Google Gemini, über den Living-Dex-Server), der die Art findet. Dafür wird es ausschließlich verwendet."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para identificar lo que apuntas, Living Dex envía tu foto a un servicio de IA en la nube (Google Gemini, a través de nuestro servidor) que encuentra la especie. Eso es lo único para lo que se usa."
+            "value" : "Para identificar lo que apuntas, Living Dex envía tu foto a un servicio de IA en la nube (Google Gemini, a través del servidor de Living Dex) que encuentra la especie. Eso es lo único para lo que se usa."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jotta voit nimetä kohteen, johon osoitat, Living Dex lähettää kuvasi pilvi-AI-palveluun (Google Gemini, palvelimemme kautta), joka tunnistaa lajin. Kuvaasi käytetään vain tähän."
+            "value" : "Jotta voit nimetä kohteen, johon osoitat, Living Dex lähettää kuvasi pilvi-AI-palveluun (Google Gemini, palvelimen kautta), joka tunnistaa lajin. Kuvaasi käytetään vain tähän."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pour nommer ce que vous visez, Living Dex envoie votre photo à un service d'IA dans le cloud (Google Gemini, via notre serveur) qui identifie l'espèce. Ce n'est que son seul usage."
+            "value" : "Pour nommer ce que vous visez, Living Dex envoie votre photo à un service d'IA dans le cloud (Google Gemini, via le serveur Living Dex) qui identifie l'espèce. Elle ne sert qu'à cela."
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Til að nefna það sem þú beinir myndavélinni að sendir Living Dex myndina þína til skýja-gervigreindarþjónustu (Google Gemini, í gegnum þjóninn okkar) sem finnur tegundina. Það er eina notkun hennar."
+            "value" : "Til að nefna það sem þú beinir myndavélinni að sendir Living Dex myndina þína til skýja-gervigreindarþjónustu (Google Gemini, í gegnum þjóninn) sem finnur tegundina. Það er eina notkun hennar."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Per dare un nome a ciò che inquadri, Living Dex invia la tua foto a un servizio di IA nel cloud (Google Gemini, tramite il nostro server) che trova la specie. È l'unico scopo per cui viene usata."
+            "value" : "Per dare un nome a ciò che inquadri, Living Dex invia la tua foto a un servizio di IA nel cloud (Google Gemini, tramite il server di Living Dex) che trova la specie. È l'unico scopo per cui viene usata."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "向けられたものの名前を特定するため、Living Dex は写真を（当社サーバーを経由して）Google Gemini のクラウド AI サービスに送信し、種を見つけます。写真が使われるのはこの目的のみです。"
+            "value" : "向けられたものの名前を特定するため、Living Dexは写真を（Living Dexのサーバーを経由して）Google GeminiのクラウドAIサービスに送信し、種を見つけます。写真が使われるのはこの目的のみです。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "가리키는 대상의 이름을 알아내기 위해 Living Dex는 사진을 (당사 서버를 거쳐) 종을 찾아내는 클라우드 AI 서비스, Google Gemini로 보내요. 사진은 이 용도로만 쓰여요."
+            "value" : "가리키는 대상의 이름을 알아내기 위해 Living Dex는 사진을 Living Dex 서버를 거쳐 종을 찾아내는 클라우드 AI 서비스, Google Gemini로 보내요. 사진은 이 용도로만 쓰여요."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "For å navngi det du retter kameraet mot, sender Living Dex bildet ditt til en sky-AI-tjeneste (Google Gemini, via serveren vår) som finner arten. Det er det eneste det brukes til."
+            "value" : "For å navngi det du retter kameraet mot, sender Living Dex bildet ditt til en sky-AI-tjeneste (Google Gemini, via Living Dex-serveren) som finner arten. Det er det eneste det brukes til."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aby nazwać to, na co celujesz, Living Dex wysyła Twoje zdjęcie do usługi AI w chmurze (Google Gemini, przez nasz serwer), która znajduje gatunek. Tylko do tego jest używane."
+            "value" : "Aby nazwać to, na co celujesz, Living Dex wysyła Twoje zdjęcie do usługi AI w chmurze (Google Gemini, przez serwer Living Dex), która znajduje gatunek. Tylko do tego jest używane."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para nomear o que você aponta, o Living Dex envia sua foto a um serviço de IA na nuvem (Google Gemini, pelo nosso servidor) que encontra a espécie. Essa é a única finalidade para a qual ela é usada."
+            "value" : "Para nomear o que você aponta, o Living Dex envia sua foto a um serviço de IA na nuvem (Google Gemini, pelo servidor do Living Dex) que encontra a espécie. Essa é a única finalidade para a qual ela é usada."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "För att namnge det du riktar kameran mot skickar Living Dex ditt foto till en moln-AI-tjänst (Google Gemini, via vår server) som hittar arten. Det används bara för detta."
+            "value" : "För att namnge det du riktar kameran mot skickar Living Dex ditt foto till en moln-AI-tjänst (Google Gemini, via servern) som hittar arten. Det används bara för detta."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "为了给你对准的生物命名，Living Dex 会将你的照片发送至云端 AI 服务（经由我们的服务器调用 Google Gemini），由其识别物种。这是照片唯一的用途。"
+            "value" : "为了给你对准的生物命名，Living Dex 会将你的照片发送至云端 AI 服务（经由 Living Dex 服务器调用 Google Gemini），由其识别物种。这是照片唯一的用途。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "為了替你對準的生物命名，Living Dex 會將你的照片傳送至雲端 AI 服務（透過我們的伺服器使用 Google Gemini），由其找出物種。照片只會用於此目的。"
+            "value" : "為了替你對準的生物命名，Living Dex 會將你的照片傳送至雲端 AI 服務（透過 Living Dex 伺服器使用 Google Gemini），由其找出物種。照片只會用於此目的。"
           }
         }
       }
@@ -32753,7 +33137,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "試用示例照片"
+            "value" : "試用範例照片"
           }
         }
       }
@@ -32787,7 +33171,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Essayez une photo d'exemple pour voir comment se passe une capture, sans avoir d'animal sous la main."
+            "value" : "Essayez une photo d'exemple pour voir comment se passe une capture, sans avoir besoin d'un être vivant sous la main."
           }
         },
         "is" : {
@@ -32847,7 +33231,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "試用示例照片，看看捕獲是怎麼進行的，無需對準任何生物。"
+            "value" : "試用範例照片，看看捕獲是怎麼進行的，無需對準任何生物。"
           }
         }
       }
@@ -32887,7 +33271,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kveiktu á staðsetningu til að afhjúpa tegundirnar sem lifa nálægt þér, svæðisbundna Dex-inn þinn."
+            "value" : "Kveiktu á staðsetningu til að afhjúpa tegundirnar sem lifa nálægt þér, svæðisbundna Dex-ið þitt."
           }
         },
         "it" : {
@@ -32899,7 +33283,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "位置情報をオンにして、近くに生息する種、つまり地域の Dex を明らかにしましょう。"
+            "value" : "位置情報をオンにして、近くに生息する種、つまり地域のDexを明らかにしましょう。"
           }
         },
         "ko" : {
@@ -32911,7 +33295,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slå på posisjon for å avdekke artene som lever nær deg, ditt regionalt Dex."
+            "value" : "Slå på posisjon for å avdekke artene som lever nær deg, din regionale Dex."
           }
         },
         "pl" : {
@@ -33257,7 +33641,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Débloqué uniquement par les espèces que l'UICN classe comme menacées (Vulnérable, En danger ou En danger critique) ou, plus grave encore, Éteinte à l'état sauvage. Une rencontre précieuse avec une forme de vie que le monde a presque perdue, ou risque de perdre pour toujours."
+            "value" : "Débloqué uniquement par les espèces que l'UICN classe comme menacées (Vulnérable, En danger ou En danger critique) ou, plus grave encore, Éteint à l'état sauvage. Une rencontre précieuse avec une forme de vie que le monde a presque perdue, ou risque de perdre pour toujours."
           }
         },
         "is" : {
@@ -33275,7 +33659,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "IUCN が危急種（VU）、絶滅危惧種（EN）、深刻な絶滅危惧種（CR）、さらに深刻な野生絶滅（EW）に指定した種だけで開放されます。世界がすでにほぼ失ったか、永遠に失う危機にある生命との貴重な出会いです。"
+            "value" : "IUCNが危急種（VU）、絶滅危惧種（EN）、深刻な絶滅危惧種（CR）、さらに深刻な野生絶滅（EW）に指定した種だけで解放されます。世界がすでにほぼ失ったか、永遠に失う危機にある生命との貴重な出会いです。"
           }
         },
         "ko" : {
@@ -33305,7 +33689,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Låses upp endast av arter som IUCN listar som hotade – sårbar, starkt hotad eller akut hotad – eller den ännu allvarligare utdöd i naturen: ett värdefullt möte med en livsform som världen redan nästan har förlorat, eller som riskerar att gå förlorad för alltid."
+            "value" : "Låses upp endast av arter som IUCN listar som hotade (sårbar, starkt hotad eller akut hotad), eller som är utdöda i naturen, en ännu allvarligare nivå: ett värdefullt möte med en livsform som världen redan nästan har förlorat, eller som riskerar att gå förlorad för alltid."
           }
         },
         "zh-Hans" : {
@@ -33416,24 +33800,24 @@
         }
       }
     },
-    "We couldn't restore your purchases. Check your connection and try again." : {
+    "Your purchases couldn't be restored. Check your connection and try again." : {
       "localizations" : {
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vi kunne ikke gendanne dine køb. Tjek din forbindelse, og prøv igen."
+            "value" : "Dine køb kunne ikke gendannes. Tjek din forbindelse, og prøv igen."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wir konnten deine Käufe nicht wiederherstellen. Prüfe deine Verbindung und versuche es erneut."
+            "value" : "Deine Käufe konnten nicht wiederhergestellt werden. Prüfe deine Verbindung und versuche es erneut."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No pudimos restaurar tus compras. Revisa tu conexión e inténtalo de nuevo."
+            "value" : "No se pudieron restaurar tus compras. Revisa tu conexión e inténtalo de nuevo."
           }
         },
         "fi" : {
@@ -33445,19 +33829,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nous n'avons pas pu restaurer vos achats. Vérifiez votre connexion et réessayez."
+            "value" : "Vos achats n'ont pas pu être restaurés. Vérifiez votre connexion et réessayez."
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Okkur tókst ekki að endurheimta kaupin þín. Athugaðu tenginguna og reyndu aftur."
+            "value" : "Ekki tókst að endurheimta kaupin þín. Athugaðu tenginguna og reyndu aftur."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Non siamo riusciti a ripristinare i tuoi acquisti. Controlla la connessione e riprova."
+            "value" : "Non è stato possibile ripristinare i tuoi acquisti. Controlla la connessione e riprova."
           }
         },
         "ja" : {
@@ -33475,7 +33859,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vi kunne ikke gjenopprette kjøpene dine. Sjekk tilkoblingen din og prøv igjen."
+            "value" : "Kjøpene dine kunne ikke gjenopprettes. Sjekk tilkoblingen din og prøv igjen."
           }
         },
         "pl" : {
@@ -33493,19 +33877,19 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vi kunde inte återställa dina köp. Kontrollera anslutningen och försök igen."
+            "value" : "Dina köp kunde inte återställas. Kontrollera anslutningen och försök igen."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我们无法恢复你的购买项目。请检查网络连接后重试。"
+            "value" : "无法恢复你的购买项目。请检查网络连接后重试。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我們無法恢復你的購買項目。請檢查網路連線後再試一次。"
+            "value" : "無法恢復你的購買項目。請檢查網路連線後再試一次。"
           }
         }
       }
@@ -33763,7 +34147,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przy co najmniej 200 lokalnych obserwacjach Nieczęsty to znany, ale niegwarantowany znalezisk: obecny w Twojej okolicy, ale trzeba go szukać, a nie natknąć się przypadkiem."
+            "value" : "Przy co najmniej 200 lokalnych obserwacjach Nieczęsty to znajome, ale niegwarantowane znalezisko: obecny w Twojej okolicy, ale trzeba go szukać, a nie natknąć się przypadkiem."
           }
         },
         "pt-BR" : {
@@ -33788,6 +34172,100 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "本地紀錄超過 200 筆的「不常見」，是熟悉但不保證能遇到的發現：它在你所在地區確實存在，但需要特意去尋找，而不是偶然撞見。"
+          }
+        }
+      }
+    },
+    "Wood Anemone" : {
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hvid anemone"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buschwindröschen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anémona de bosque"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valkovuokko"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anémone sylvie"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skógarsóley"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anemone dei boschi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヤブイチゲ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "유럽바람꽃"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hvitveis"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zawilec gajowy"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anêmona-dos-bosques"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vitsippa"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "林地银莲花"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "林地銀蓮花"
           }
         }
       }
@@ -34021,13 +34499,13 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stiamo scrivendo la scheda di questa creatura…"
+            "value" : "Scrivendo la scheda di questa creatura…"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "この生き物の Dex の記録を書いています…"
+            "value" : "この生き物のDexの記録を書いています…"
           }
         },
         "ko" : {
@@ -34273,7 +34751,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ein einzelnes Mikrobe lässt sich nicht fangen, also fotografiere die sichtbaren Spuren: eine Bakterienmatte, einen Biofilm oder ein fermentiertes Lebensmittel, wo unzählige Zellen etwas ergeben, das du sehen kannst."
+            "value" : "Eine einzelne Mikrobe lässt sich nicht fangen, also fotografiere die sichtbaren Spuren: eine Bakterienmatte, einen Biofilm oder ein fermentiertes Lebensmittel, wo unzählige Zellen etwas ergeben, das du sehen kannst."
           }
         },
         "es" : {
@@ -34339,7 +34817,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du kan inte fånga en enda mikrob, så fotografera det synliga spåret – en bakteriematta, en biofilm eller en fermenterad mat – där otaliga celler tillsammans blir något du kan se."
+            "value" : "Du kan inte fånga en enda mikrob, så fotografera det synliga spåret, till exempel en bakteriematta, en biofilm eller en fermenterad mat, där otaliga celler tillsammans blir något du kan se."
           }
         },
         "zh-Hans" : {
@@ -34497,7 +34975,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "最初に30回無料で識別できます。写真がクラウド AI に送信されるのは、あなたが同意した後だけで、それ以前には決して送信されません。"
+            "value" : "最初に30回無料で識別できます。写真がクラウドAIに送信されるのは、あなたが同意した後だけで、それ以前には決して送信されません。"
           }
         },
         "ko" : {
@@ -34861,7 +35339,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dex-inn þinn er að vaxa. Pro heldur þér áfram að greina án takmarkana, hvar sem líf kemur í ljós."
+            "value" : "Dex-ið þitt er að vaxa. Pro heldur þér áfram að greina án takmarkana, hvar sem líf kemur í ljós."
           }
         },
         "it" : {
@@ -34873,7 +35351,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dex が育っています。Pro なら、生命が現れる場所で、制限なく識別し続けられます。"
+            "value" : "Dexが育っています。Proなら、生命が現れる場所で、制限なく識別し続けられます。"
           }
         },
         "ko" : {
@@ -34955,7 +35433,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dex-inn þinn er tilbúinn. Með Pro fyllir þú hann eins hratt og þú finnur nýtt."
+            "value" : "Dex-ið þitt er tilbúið. Með Pro fyllir þú það eins hratt og þú finnur nýtt."
           }
         },
         "it" : {
@@ -34967,7 +35445,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dex の準備ができました。Pro なら、見つけた分だけどんどん埋められます。"
+            "value" : "Dexの準備ができました。Proなら、見つけた分だけどんどん埋められます。"
           }
         },
         "ko" : {
@@ -35019,7 +35497,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dit Dex, fanen I nærheden og dine feltposter forbliver gratis. Hver enhed starter med 30 gratis identifikationer, og alt, du fanger, forbliver dit."
+            "value" : "Dit Dex, fanen »I nærheden« og dine feltposter forbliver gratis. Hver enhed starter med 30 gratis identifikationer, og alt, du fanger, forbliver dit."
           }
         },
         "de" : {
@@ -35049,7 +35527,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dex-inn þinn, „Í nágrenninu“ og vettvangsfærslur eru áfram ókeypis. Hvert tæki byrjar með 30 ókeypis greiningum og allt sem þú nærð er áfram þitt."
+            "value" : "Dex-ið þitt, „Í nágrenninu“ og vettvangsfærslur eru áfram ókeypis. Hvert tæki byrjar með 30 ókeypis greiningum og allt sem þú nærð er áfram þitt."
           }
         },
         "it" : {
@@ -35113,7 +35591,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fanen I nærheden viser de vilde arter, der er registreret omkring dig, som låste pladser. Fang en for at låse den op."
+            "value" : "Fanen »I nærheden« viser de vilde arter, der er registreret omkring dig, som låste pladser. Fang en for at låse den op."
           }
         },
         "de" : {
@@ -35202,48 +35680,48 @@
         }
       }
     },
-    "Your account was deleted from our servers, but some data couldn't be removed from this device. Deleting the app removes the rest." : {
+    "Your account was deleted from the server, but some data couldn't be removed from this device. Deleting the app removes the rest." : {
       "localizations" : {
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Din konto er slettet fra vores servere, men nogle data kunne ikke fjernes fra denne enhed. Når du sletter appen, fjernes resten."
+            "value" : "Din konto er slettet fra Living Dex-serveren, men nogle data kunne ikke fjernes fra denne enhed. Når du sletter appen, fjernes resten."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dein Konto wurde von unseren Servern gelöscht, aber einige Daten konnten nicht von diesem Gerät entfernt werden. Wenn du die App löschst, werden die restlichen entfernt."
+            "value" : "Dein Konto wurde vom Living-Dex-Server gelöscht, aber einige Daten konnten nicht von diesem Gerät entfernt werden. Wenn du die App löschst, werden die restlichen entfernt."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tu cuenta se eliminó de nuestros servidores, pero algunos datos no se pudieron borrar de este dispositivo. Al borrar la app se eliminará el resto."
+            "value" : "Tu cuenta se eliminó del servidor de Living Dex, pero algunos datos no se pudieron borrar de este dispositivo. Al borrar la app se eliminará el resto."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tilisi on poistettu palvelimiltamme, mutta joitakin tietoja ei voitu poistaa tältä laitteelta. Sovelluksen poistaminen poistaa loput."
+            "value" : "Tilisi on poistettu palvelimelta, mutta joitakin tietoja ei voitu poistaa tältä laitteelta. Sovelluksen poistaminen poistaa loput."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Votre compte a été supprimé de nos serveurs, mais certaines données n'ont pas pu être retirées de cet appareil. Supprimer l'app efface le reste."
+            "value" : "Votre compte a été supprimé du serveur Living Dex, mais certaines données n'ont pas pu être retirées de cet appareil. Supprimer l'app efface le reste."
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aðgangur þinn var eyddur af þjónum okkar, en ekki tókst að fjarlægja sum gögn úr þessu tæki. Eyðing appsins fjarlægir restina."
+            "value" : "Aðgangur þinn var eyddur af þjóninum, en ekki tókst að fjarlægja sum gögn úr þessu tæki. Eyðing appsins fjarlægir restina."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Il tuo account è stato eliminato dai nostri server, ma alcuni dati non è stato possibile rimuoverli da questo dispositivo. Eliminare l'app rimuove il resto."
+            "value" : "Il tuo account è stato eliminato dal server, ma alcuni dati non è stato possibile rimuoverli da questo dispositivo. Eliminare l'app rimuove il resto."
           }
         },
         "ja" : {
@@ -35261,37 +35739,37 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kontoen din er slettet fra serverne våre, men noen data kunne ikke fjernes fra denne enheten. Når du sletter appen, fjernes resten."
+            "value" : "Kontoen din er slettet fra Living Dex-serveren, men noen data kunne ikke fjernes fra denne enheten. Når du sletter appen, fjernes resten."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Twoje konto zostało usunięte z naszych serwerów, ale niektórych danych nie udało się usunąć z tego urządzenia. Usunięcie aplikacji usunie resztę."
+            "value" : "Twoje konto zostało usunięte z serwera Living Dex, ale niektórych danych nie udało się usunąć z tego urządzenia. Usunięcie aplikacji usunie resztę."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sua conta foi excluída dos nossos servidores, mas alguns dados não puderam ser removidos deste aparelho. Excluir o app remove o restante."
+            "value" : "Sua conta foi excluída do servidor, mas alguns dados não puderam ser removidos deste aparelho. Excluir o app remove o restante."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ditt konto raderades från våra servrar, men vissa data kunde inte tas bort från den här enheten. Om du raderar appen tas resten bort."
+            "value" : "Ditt konto raderades från servern, men vissa data kunde inte tas bort från den här enheten. Om du raderar appen tas resten bort."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的账户已从我们的服务器删除，但此设备上的部分数据无法移除。删除应用即可清除其余数据。"
+            "value" : "你的账户已从 Living Dex 服务器删除，但此设备上的部分数据无法移除。删除应用即可清除其余数据。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的帳號已從我們的伺服器刪除，但此裝置上的部分資料無法移除。刪除應用程式即可清除其餘資料。"
+            "value" : "你的帳號已從 Living Dex 伺服器刪除，但此裝置上的部分資料無法移除。刪除應用程式即可清除其餘資料。"
           }
         }
       }
@@ -35331,7 +35809,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dex-inn þinn er tómur"
+            "value" : "Dex-ið þitt er tómt"
           }
         },
         "it" : {
@@ -35343,7 +35821,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dex は空です"
+            "value" : "Dexは空です"
           }
         },
         "ko" : {
@@ -35443,7 +35921,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "실제 출현 기록으로 만든, 여러분의 위치 근처에 실제로 살 법한 종의 개인 체크리스트예요. 잡지 않은 종은 잠긴 실루엣으로 보이고, 야생에서 하나를 잡으면 전체 기록이 드러나요. 가진 것뿐 아니라 찾을 수 있는 것의 지도예요."
+            "value" : "실제 출현 기록으로 만든, 여러분의 위치 근처에 실제로 살 법한 종의 개인 체크리스트예요. 포획하지 않은 종은 잠긴 실루엣으로 보이고, 야생에서 하나를 잡으면 전체 기록이 드러나요. 가진 것뿐 아니라 찾을 수 있는 것의 지도예요."
           }
         },
         "nb" : {
@@ -35455,7 +35933,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Twoja osobista lista gatunków, które realnie występują w pobliżu Twojej lokalizacji, zbudowana na podstawie prawdziwych zapisów występowania. Niezłapane gatunki pojawiają się jako zablokowane sylwetki; złapanie ich w naturze odsłania pełny wpis. To mapa tego, co mógłbyś znaleźć, a nie tylko tego, co już masz."
+            "value" : "Twoja osobista lista gatunków, które realnie występują w pobliżu Twojej lokalizacji, zbudowana na podstawie prawdziwych zapisów występowania. Niezłapane gatunki pojawiają się jako zablokowane sylwetki; złapanie ich w naturze odsłania pełny wpis. To mapa tego, co można znaleźć, a nie tylko tego, co już masz."
           }
         },
         "pt-BR" : {
@@ -35531,7 +36009,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "写真がクラウド AI に送信されるのは、何かを識別するときだけです。これをオフにすると、次の識別の前に Living Dex が改めて確認します。"
+            "value" : "写真がクラウドAIに送信されるのは、何かを識別するときだけです。これをオフにすると、次の識別の前にLiving Dexが改めて確認します。"
           }
         },
         "ko" : {
@@ -35719,7 +36197,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "購入は承認待ちです。承認されると、Living Dex Pro は自動的に有効になります。"
+            "value" : "購入は承認待ちです。承認されると、Living Dex Proは自動的に有効になります。"
           }
         },
         "ko" : {
@@ -35789,19 +36267,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aloituslajisi – lahja Dexisi aloittamiseen"
+            "value" : "Aloituslajisi: lahja, jolla aloitat Dexisi"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Votre starter, un cadeau pour commencer votre Dex"
+            "value" : "Votre espèce de départ, un cadeau pour commencer votre Dex"
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Byrjunartegundin þín, gjöf til að hefja Dex-inn þinn"
+            "value" : "Byrjunartegundin þín, gjöf til að hefja Dex-ið þitt"
           }
         },
         "it" : {
@@ -35813,7 +36291,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "最初の一種、Dex を始めるための贈り物"
+            "value" : "最初の一種、Dexを始めるための贈り物"
           }
         },
         "ko" : {
@@ -35843,7 +36321,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Din startart – en gåva för att börja ditt Dex"
+            "value" : "Din startart, en gåva för att börja ditt Dex"
           }
         },
         "zh-Hans" : {
@@ -36008,7 +36486,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "잡음 ×%lld"
+            "value" : "포획 ×%lld"
           }
         },
         "nb" : {
@@ -36260,7 +36738,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "lajit elävät lähelläsi"
+            "value" : "lajia elää lähelläsi"
           }
         },
         "fr" : {
@@ -36336,7 +36814,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Arter lever i nærheden – du har fanget %lld"
+            "value" : "arter lever i nærheden af dig, og du har fanget %lld"
           }
         },
         "de" : {
@@ -36354,7 +36832,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lajit elävät lähelläsi – olet saanut kiinni %lld"
+            "value" : "lajia elää lähelläsi, ja olet löytänyt %lld"
           }
         },
         "fr" : {
@@ -36366,7 +36844,7 @@
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tegundir lifa nálægt þér – þú hefur náð %lld"
+            "value" : "tegundir lifa nálægt þér og þú hefur náð %lld"
           }
         },
         "it" : {
@@ -36384,19 +36862,19 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "근처에 사는 종, 잡은 수 %lld"
+            "value" : "근처에 사는 종, 포획 수 %lld"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "arter lever nær deg – du har fanget %lld"
+            "value" : "arter lever nær deg, og du har fanget %lld"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "gatunków żyje w pobliżu, a Ty złapałeś %lld"
+            "value" : "gatunków żyje w pobliżu, a złapano %lld"
           }
         },
         "pt-BR" : {
@@ -36408,7 +36886,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Arter lever nära dig – du har fångat %lld"
+            "value" : "Arter lever nära dig: du har fångat %lld"
           }
         },
         "zh-Hans" : {
@@ -36430,13 +36908,13 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "art · %@"
+            "value" : "arter · %@"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Art · %@"
+            "value" : "Arten · %@"
           }
         },
         "es" : {
@@ -36448,19 +36926,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "laji · %@"
+            "value" : "lajia · %@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "espèce · %@"
+            "value" : "espèces · %@"
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "tegund · %@"
+            "value" : "tegundir · %@"
           }
         },
         "it" : {
@@ -36484,7 +36962,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "art · %@"
+            "value" : "arter · %@"
           }
         },
         "pl" : {
@@ -36502,7 +36980,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "art · %@"
+            "value" : "arter · %@"
           }
         },
         "zh-Hans" : {
@@ -36517,7 +36995,8 @@
             "value" : "物種 · %@"
           }
         }
-      }
+      },
+      "comment" : "Caption under a number other than 1, so the noun is plural."
     },
     "your collection" : {
       "localizations" : {

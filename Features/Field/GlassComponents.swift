@@ -112,10 +112,12 @@ final class GlassCreditsButton: UIControl {
         iconView.translatesAutoresizingMaskIntoConstraints = false
         iconView.contentMode = .center
         iconView.setContentHuggingPriority(.required, for: .horizontal)
+        iconView.setContentCompressionResistancePriority(.required, for: .horizontal)
 
         label.font = .preferredFont(forTextStyle: .subheadline)
         label.adjustsFontForContentSizeCategory = true
         label.textColor = .white
+        label.setContentCompressionResistancePriority(.required, for: .horizontal)
         label.layer.shadowColor = UIColor.black.cgColor
         label.layer.shadowOpacity = 0.5
         label.layer.shadowRadius = 3

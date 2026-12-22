@@ -92,7 +92,7 @@ final class DexCell: UICollectionViewCell {
         nameLabel.translatesAutoresizingMaskIntoConstraints = false
         nameLabel.font = .systemFont(ofSize: 13, weight: .semibold)
         nameLabel.textColor = .white
-        nameLabel.numberOfLines = 1
+        nameLabel.numberOfLines = 2
         nameLabel.adjustsFontSizeToFitWidth = true
         nameLabel.minimumScaleFactor = 0.8
         applyShadow(nameLabel)

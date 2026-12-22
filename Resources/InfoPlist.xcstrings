@@ -69,7 +69,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Living Dex は、向けられた生き物を識別して集めるためにカメラを使用します。"
+            "value" : "Living Dexは、向けられた生き物を識別して集めるためにカメラを使用します。"
           }
         },
         "ko" : {
@@ -123,7 +123,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Living Dex markerer hver observation med sin placering for at opbygge dit Regionalt Dex og vurdere sjældenhed. Din præcise placering deles aldrig med andre spillere."
+            "value" : "Living Dex markerer hver observation med sin placering for at opbygge dit regionale Dex og vurdere sjældenhed. Din præcise placering deles aldrig med andre spillere."
           }
         },
         "de" : {
@@ -171,7 +171,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Living Dex は、地域の Dex を作り、レアリティを測るために、各目撃に位置情報を付けます。正確な位置情報が他のプレイヤーと共有されることはありません。"
+            "value" : "Living Dexは、地域のDexを作り、レアリティを測るために、各目撃に位置情報を付けます。正確な位置情報が他のプレイヤーと共有されることはありません。"
           }
         },
         "ko" : {
@@ -273,7 +273,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Living Dex は、低地の種と高山の種を区別するために、目撃地点の標高を記録します。"
+            "value" : "Living Dexは、低地の種と高山の種を区別するために、目撃地点の標高を記録します。"
           }
         },
         "ko" : {

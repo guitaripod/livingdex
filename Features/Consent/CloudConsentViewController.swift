@@ -57,7 +57,7 @@ final class CloudConsentViewController: UIViewController {
         title.accessibilityTraits = .header
 
         let body = UILabel()
-        body.text = String(localized: "To name what you point at, Living Dex sends your photo to a cloud AI service (Google Gemini, through our server) that finds the species. That is the only thing it is used for.")
+        body.text = String(localized: "To name what you point at, Living Dex sends your photo to a cloud AI service (Google Gemini, through the Living Dex server) that finds the species. That is the only thing it is used for.")
         body.font = .preferredFont(forTextStyle: .callout)
         body.adjustsFontForContentSizeCategory = true
         body.textColor = .secondaryLabel

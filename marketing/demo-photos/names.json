@@ -1,0 +1,1542 @@
+{
+ "de": {
+  "Stag Beetle": {
+   "name": "Hirschkäfer",
+   "category": "Ritter des Eichenwalds",
+   "size": "ca. 7 cm",
+   "entry": "Europas größter Käfer. Die Männchen tragen geweihartige Kiefer und ringen an warmen Sommerabenden an alten Eichen miteinander.\n\n• Die großen Kiefer sind zum Ringen da, nicht zum Beißen\n• Die Larven fressen jahrelang im morschen Holz unter der Erde\n• Die Käfer leben nur wenige Wochen und lecken Baumsaft"
+  },
+  "European Garden Spider": {
+   "name": "Gartenkreuzspinne"
+  },
+  "Peacock Butterfly": {
+   "name": "Tagpfauenauge"
+  },
+  "Fly Agaric": {
+   "name": "Fliegenpilz"
+  },
+  "European Hornet": {
+   "name": "Hornisse"
+  },
+  "European Robin": {
+   "name": "Rotkehlchen"
+  },
+  "Seven-spot Ladybird": {
+   "name": "Siebenpunkt-Marienkäfer"
+  },
+  "Brown Marmorated Stink Bug": {
+   "name": "Marmorierte Baumwanze"
+  },
+  "Red Fox": {
+   "name": "Rotfuchs"
+  },
+  "Golden Eagle": {
+   "name": "Steinadler"
+  },
+  "Grey Heron": {
+   "name": "Graureiher"
+  },
+  "Great Tit": {
+   "name": "Kohlmeise"
+  },
+  "Eurasian Blue Tit": {
+   "name": "Blaumeise"
+  },
+  "Wood Anemone": {
+   "name": "Buschwindröschen"
+  },
+  "Lily-of-the-valley": {
+   "name": "Maiglöckchen"
+  },
+  "Common Brimstone": {
+   "name": "Zitronenfalter"
+  },
+  "Emperor Dragonfly": {
+   "name": "Große Königslibelle"
+  },
+  "Colt's-foot": {
+   "name": "Huflattich"
+  },
+  "Red Belted Conk": {
+   "name": "Rotrandiger Baumschwamm"
+  },
+  "Willow Warbler": {
+   "name": "Fitis"
+  },
+  "Norway Spruce": {
+   "name": "Gemeine Fichte"
+  },
+  "Common Chaffinch": {
+   "name": "Buchfink"
+  },
+  "Bilberry": {
+   "name": "Heidelbeere"
+  },
+  "Barn Swallow": {
+   "name": "Rauchschwalbe"
+  },
+  "European Pied Flycatcher": {
+   "name": "Trauerfliegenschnäpper"
+  },
+  "Black-headed Gull": {
+   "name": "Lachmöwe"
+  },
+  "Goldcrest": {
+   "name": "Wintergoldhähnchen"
+  },
+  "Scots Pine": {
+   "name": "Waldkiefer"
+  },
+  "European Starling": {
+   "name": "Star"
+  },
+  "Sedge Warbler": {
+   "name": "Schilfrohrsänger"
+  },
+  "Rowan": {
+   "name": "Eberesche"
+  },
+  "Common Coral Slime": {
+   "name": "Geweihförmiger Schleimpilz"
+  },
+  "Bladder Wrack": {
+   "name": "Blasentang"
+  },
+  "Tinder Bracket": {
+   "name": "Zunderschwamm"
+  },
+  "Herring Gull": {
+   "name": "Silbermöwe"
+  }
+ },
+ "fr": {
+  "Stag Beetle": {
+   "name": "Lucane cerf-volant",
+   "category": "Chevalier des chênes",
+   "size": "env. 7 cm",
+   "entry": "Le plus grand coléoptère d'Europe. Les mâles portent des mandibules en forme de bois de cerf et s'affrontent sur les vieux chênes les soirs d'été.\n\n• Les grandes mandibules servent à lutter, pas à mordre\n• Les larves se nourrissent de bois mort sous terre pendant des années\n• L'adulte ne vit que quelques semaines et boit la sève des arbres"
+  },
+  "European Garden Spider": {
+   "name": "Épeire diadème"
+  },
+  "Peacock Butterfly": {
+   "name": "Paon-du-jour"
+  },
+  "Fly Agaric": {
+   "name": "Amanite tue-mouches"
+  },
+  "European Hornet": {
+   "name": "Frelon européen"
+  },
+  "European Robin": {
+   "name": "Rougegorge familier"
+  },
+  "Seven-spot Ladybird": {
+   "name": "Coccinelle à sept points"
+  },
+  "Brown Marmorated Stink Bug": {
+   "name": "Punaise diabolique"
+  },
+  "Red Fox": {
+   "name": "Renard roux"
+  },
+  "Golden Eagle": {
+   "name": "Aigle royal"
+  },
+  "Grey Heron": {
+   "name": "Héron cendré"
+  },
+  "Great Tit": {
+   "name": "Mésange charbonnière"
+  },
+  "Eurasian Blue Tit": {
+   "name": "Mésange bleue"
+  },
+  "Wood Anemone": {
+   "name": "Anémone sylvie"
+  },
+  "Lily-of-the-valley": {
+   "name": "Muguet de mai"
+  },
+  "Common Brimstone": {
+   "name": "Citron"
+  },
+  "Emperor Dragonfly": {
+   "name": "Anax empereur"
+  },
+  "Colt's-foot": {
+   "name": "Tussilage"
+  },
+  "Red Belted Conk": {
+   "name": "Polypore marginé"
+  },
+  "Willow Warbler": {
+   "name": "Pouillot fitis"
+  },
+  "Norway Spruce": {
+   "name": "Épicéa commun"
+  },
+  "Common Chaffinch": {
+   "name": "Pinson des arbres"
+  },
+  "Bilberry": {
+   "name": "Myrtille"
+  },
+  "Barn Swallow": {
+   "name": "Hirondelle rustique"
+  },
+  "European Pied Flycatcher": {
+   "name": "Gobemouche noir"
+  },
+  "Black-headed Gull": {
+   "name": "Mouette rieuse"
+  },
+  "Goldcrest": {
+   "name": "Roitelet huppé"
+  },
+  "Scots Pine": {
+   "name": "Pin sylvestre"
+  },
+  "European Starling": {
+   "name": "Étourneau sansonnet"
+  },
+  "Sedge Warbler": {
+   "name": "Phragmite des joncs"
+  },
+  "Rowan": {
+   "name": "Sorbier des oiseleurs"
+  },
+  "Common Coral Slime": {
+   "name": "Buisson cireux"
+  },
+  "Bladder Wrack": {
+   "name": "Varech vésiculeux"
+  },
+  "Tinder Bracket": {
+   "name": "Amadouvier"
+  },
+  "Herring Gull": {
+   "name": "Goéland argenté"
+  }
+ },
+ "es": {
+  "Stag Beetle": {
+   "name": "Ciervo volante",
+   "category": "Caballero del robledal",
+   "size": "~7 cm",
+   "entry": "El escarabajo más grande de Europa. Los machos lucen mandíbulas como astas y luchan entre sí en robles viejos las tardes cálidas de verano.\n\n• Las grandes mandíbulas sirven para luchar, no para morder\n• Las larvas pasan años comiendo madera muerta bajo tierra\n• El adulto vive solo unas semanas y bebe savia"
+  },
+  "European Garden Spider": {
+   "name": "Araña de la cruz"
+  },
+  "Peacock Butterfly": {
+   "name": "Mariposa pavo real"
+  },
+  "Fly Agaric": {
+   "name": "Matamoscas"
+  },
+  "European Hornet": {
+   "name": "Avispón europeo"
+  },
+  "European Robin": {
+   "name": "Petirrojo europeo"
+  },
+  "Seven-spot Ladybird": {
+   "name": "Mariquita de siete puntos"
+  },
+  "Brown Marmorated Stink Bug": {
+   "name": "Chinche asiática"
+  },
+  "Red Fox": {
+   "name": "Zorro rojo"
+  },
+  "Golden Eagle": {
+   "name": "Águila real"
+  },
+  "Grey Heron": {
+   "name": "Garza real"
+  },
+  "Great Tit": {
+   "name": "Carbonero común"
+  },
+  "Eurasian Blue Tit": {
+   "name": "Herrerillo común"
+  },
+  "Wood Anemone": {
+   "name": "Anémona de bosque"
+  },
+  "Lily-of-the-valley": {
+   "name": "Lirio de los valles"
+  },
+  "Common Brimstone": {
+   "name": "Limonera"
+  },
+  "Emperor Dragonfly": {
+   "name": "Emperador azul"
+  },
+  "Colt's-foot": {
+   "name": "Tusílago"
+  },
+  "Red Belted Conk": {
+   "name": "Yesquero anillado"
+  },
+  "Willow Warbler": {
+   "name": "Mosquitero musical"
+  },
+  "Norway Spruce": {
+   "name": "Abeto rojo"
+  },
+  "Common Chaffinch": {
+   "name": "Pinzón vulgar"
+  },
+  "Bilberry": {
+   "name": "Arándano"
+  },
+  "Barn Swallow": {
+   "name": "Golondrina común"
+  },
+  "European Pied Flycatcher": {
+   "name": "Papamoscas cerrojillo"
+  },
+  "Black-headed Gull": {
+   "name": "Gaviota reidora"
+  },
+  "Goldcrest": {
+   "name": "Reyezuelo sencillo"
+  },
+  "Scots Pine": {
+   "name": "Pino silvestre"
+  },
+  "European Starling": {
+   "name": "Estornino pinto"
+  },
+  "Sedge Warbler": {
+   "name": "Carricerín común"
+  },
+  "Rowan": {
+   "name": "Serbal de los cazadores"
+  },
+  "Common Coral Slime": {
+   "name": "Limo coralino común"
+  },
+  "Bladder Wrack": {
+   "name": "Fuco vejigoso"
+  },
+  "Tinder Bracket": {
+   "name": "Hongo yesquero"
+  },
+  "Herring Gull": {
+   "name": "Gaviota argéntea"
+  }
+ },
+ "it": {
+  "Stag Beetle": {
+   "name": "Cervo volante",
+   "category": "Cavaliere del querceto",
+   "size": "~7 cm",
+   "entry": "Il coleottero più grande d'Europa. I maschi hanno mandibole simili a corna di cervo e lottano sulle vecchie querce nelle calde sere d'estate.\n\n• Le grandi mandibole servono per lottare, non per mordere\n• Le larve si nutrono per anni di legno morto sottoterra\n• L'adulto vive solo poche settimane e beve la linfa degli alberi"
+  },
+  "European Garden Spider": {
+   "name": "Ragno crociato"
+  },
+  "Peacock Butterfly": {
+   "name": "Occhio di pavone"
+  },
+  "Fly Agaric": {
+   "name": "Ovolaccio"
+  },
+  "European Hornet": {
+   "name": "Calabrone"
+  },
+  "European Robin": {
+   "name": "Pettirosso"
+  },
+  "Seven-spot Ladybird": {
+   "name": "Coccinella dai sette punti"
+  },
+  "Brown Marmorated Stink Bug": {
+   "name": "Cimice asiatica"
+  },
+  "Red Fox": {
+   "name": "Volpe rossa"
+  },
+  "Golden Eagle": {
+   "name": "Aquila reale"
+  },
+  "Grey Heron": {
+   "name": "Airone cenerino"
+  },
+  "Great Tit": {
+   "name": "Cinciallegra"
+  },
+  "Eurasian Blue Tit": {
+   "name": "Cinciarella"
+  },
+  "Wood Anemone": {
+   "name": "Anemone dei boschi"
+  },
+  "Lily-of-the-valley": {
+   "name": "Mughetto"
+  },
+  "Common Brimstone": {
+   "name": "Cedronella"
+  },
+  "Emperor Dragonfly": {
+   "name": "Imperatore comune"
+  },
+  "Colt's-foot": {
+   "name": "Tussilagine"
+  },
+  "Red Belted Conk": {
+   "name": "Poliporo marginato"
+  },
+  "Willow Warbler": {
+   "name": "Luì grosso"
+  },
+  "Norway Spruce": {
+   "name": "Abete rosso"
+  },
+  "Common Chaffinch": {
+   "name": "Fringuello"
+  },
+  "Bilberry": {
+   "name": "Mirtillo nero"
+  },
+  "Barn Swallow": {
+   "name": "Rondine"
+  },
+  "European Pied Flycatcher": {
+   "name": "Balia nera"
+  },
+  "Black-headed Gull": {
+   "name": "Gabbiano comune"
+  },
+  "Goldcrest": {
+   "name": "Regolo"
+  },
+  "Scots Pine": {
+   "name": "Pino silvestre"
+  },
+  "European Starling": {
+   "name": "Storno"
+  },
+  "Sedge Warbler": {
+   "name": "Forapaglie comune"
+  },
+  "Rowan": {
+   "name": "Sorbo degli uccellatori"
+  },
+  "Common Coral Slime": {
+   "name": "Ceratiomyxa fruticulosa"
+  },
+  "Bladder Wrack": {
+   "name": "Quercia marina"
+  },
+  "Tinder Bracket": {
+   "name": "Fungo dell'esca"
+  },
+  "Herring Gull": {
+   "name": "Gabbiano reale nordico"
+  }
+ },
+ "pl": {
+  "Stag Beetle": {
+   "name": "Jelonek rogacz",
+   "category": "Rycerz dębowego lasu",
+   "size": "ok. 7 cm",
+   "entry": "Największy chrząszcz Europy. Samce mają żuwaczki jak poroże jelenia i w ciepłe letnie wieczory siłują się na starych dębach.\n\n• Wielkie żuwaczki służą do walki, nie do gryzienia\n• Larwy przez lata żerują w martwym drewnie pod ziemią\n• Dorosłe żyją tylko kilka tygodni i spijają sok drzew"
+  },
+  "European Garden Spider": {
+   "name": "Krzyżak ogrodowy"
+  },
+  "Peacock Butterfly": {
+   "name": "Rusałka pawik"
+  },
+  "Fly Agaric": {
+   "name": "Muchomor czerwony"
+  },
+  "European Hornet": {
+   "name": "Szerszeń europejski"
+  },
+  "European Robin": {
+   "name": "Rudzik"
+  },
+  "Seven-spot Ladybird": {
+   "name": "Biedronka siedmiokropka"
+  },
+  "Brown Marmorated Stink Bug": {
+   "name": "Tarczówka marmurkowata"
+  },
+  "Red Fox": {
+   "name": "Lis rudy"
+  },
+  "Golden Eagle": {
+   "name": "Orzeł przedni"
+  },
+  "Grey Heron": {
+   "name": "Czapla siwa"
+  },
+  "Great Tit": {
+   "name": "Bogatka"
+  },
+  "Eurasian Blue Tit": {
+   "name": "Modraszka"
+  },
+  "Wood Anemone": {
+   "name": "Zawilec gajowy"
+  },
+  "Lily-of-the-valley": {
+   "name": "Konwalia majowa"
+  },
+  "Common Brimstone": {
+   "name": "Listkowiec cytrynek"
+  },
+  "Emperor Dragonfly": {
+   "name": "Husarz władca"
+  },
+  "Colt's-foot": {
+   "name": "Podbiał pospolity"
+  },
+  "Red Belted Conk": {
+   "name": "Pniarek obrzeżony"
+  },
+  "Willow Warbler": {
+   "name": "Piecuszek"
+  },
+  "Norway Spruce": {
+   "name": "Świerk pospolity"
+  },
+  "Common Chaffinch": {
+   "name": "Zięba zwyczajna"
+  },
+  "Bilberry": {
+   "name": "Borówka czarna"
+  },
+  "Barn Swallow": {
+   "name": "Dymówka"
+  },
+  "European Pied Flycatcher": {
+   "name": "Muchołówka żałobna"
+  },
+  "Black-headed Gull": {
+   "name": "Mewa śmieszka"
+  },
+  "Goldcrest": {
+   "name": "Mysikrólik zwyczajny"
+  },
+  "Scots Pine": {
+   "name": "Sosna zwyczajna"
+  },
+  "European Starling": {
+   "name": "Szpak zwyczajny"
+  },
+  "Sedge Warbler": {
+   "name": "Rokitniczka"
+  },
+  "Rowan": {
+   "name": "Jarząb pospolity"
+  },
+  "Common Coral Slime": {
+   "name": "Śluzek krzaczkowaty"
+  },
+  "Bladder Wrack": {
+   "name": "Morszczyn pęcherzykowaty"
+  },
+  "Tinder Bracket": {
+   "name": "Hubiak pospolity"
+  },
+  "Herring Gull": {
+   "name": "Mewa srebrzysta"
+  }
+ },
+ "pt-BR": {
+  "Stag Beetle": {
+   "name": "Besouro-veado",
+   "category": "Cavaleiro do carvalhal",
+   "size": "~7 cm",
+   "entry": "O maior besouro da Europa. Os machos têm mandíbulas que lembram chifres de veado e lutam entre si em carvalhos antigos nas noites quentes de verão.\n\n• As mandíbulas grandes servem para lutar, não para morder\n• As larvas passam anos comendo madeira morta debaixo da terra\n• O adulto vive só algumas semanas e bebe seiva"
+  },
+  "European Garden Spider": {
+   "name": "Aranha-cruz"
+  },
+  "Peacock Butterfly": {
+   "name": "Borboleta-pavão"
+  },
+  "Fly Agaric": {
+   "name": "Agário-das-moscas"
+  },
+  "European Hornet": {
+   "name": "Vespão-europeu"
+  },
+  "European Robin": {
+   "name": "Pisco-de-peito-ruivo"
+  },
+  "Seven-spot Ladybird": {
+   "name": "Joaninha-de-sete-pintas"
+  },
+  "Brown Marmorated Stink Bug": {
+   "name": "Percevejo-asiático"
+  },
+  "Red Fox": {
+   "name": "Raposa-vermelha"
+  },
+  "Golden Eagle": {
+   "name": "Águia-real"
+  },
+  "Grey Heron": {
+   "name": "Garça-real"
+  },
+  "Great Tit": {
+   "name": "Chapim-real"
+  },
+  "Eurasian Blue Tit": {
+   "name": "Chapim-azul"
+  },
+  "Wood Anemone": {
+   "name": "Anêmona-dos-bosques"
+  },
+  "Lily-of-the-valley": {
+   "name": "Lírio-do-vale"
+  },
+  "Common Brimstone": {
+   "name": "Borboleta-limão"
+  },
+  "Emperor Dragonfly": {
+   "name": "Libélula-imperador"
+  },
+  "Colt's-foot": {
+   "name": "Tussilagem"
+  },
+  "Red Belted Conk": {
+   "name": "Fomitopsis pinicola"
+  },
+  "Willow Warbler": {
+   "name": "Felosa-musical"
+  },
+  "Norway Spruce": {
+   "name": "Abeto-alemão"
+  },
+  "Common Chaffinch": {
+   "name": "Tentilhão-comum"
+  },
+  "Bilberry": {
+   "name": "Arando"
+  },
+  "Barn Swallow": {
+   "name": "Andorinha-das-chaminés"
+  },
+  "European Pied Flycatcher": {
+   "name": "Papa-moscas-preto"
+  },
+  "Black-headed Gull": {
+   "name": "Guincho-comum"
+  },
+  "Goldcrest": {
+   "name": "Estrelinha-de-poupa"
+  },
+  "Scots Pine": {
+   "name": "Pinheiro-da-escócia"
+  },
+  "European Starling": {
+   "name": "Estorninho-comum"
+  },
+  "Sedge Warbler": {
+   "name": "Felosa-dos-juncos"
+  },
+  "Rowan": {
+   "name": "Sorveira"
+  },
+  "Common Coral Slime": {
+   "name": "Ceratiomyxa fruticulosa"
+  },
+  "Bladder Wrack": {
+   "name": "Bodelha"
+  },
+  "Tinder Bracket": {
+   "name": "Fungo-isqueiro"
+  },
+  "Herring Gull": {
+   "name": "Gaivota-prateada"
+  }
+ },
+ "ja": {
+  "Stag Beetle": {
+   "name": "ヨーロッパミヤマクワガタ",
+   "category": "ナラの森の騎士",
+   "size": "約7 cm",
+   "entry": "ヨーロッパ最大の甲虫。オスはシカの角のような大あごを持ち、暖かい夏の夕方、ナラの古木で組み合って争います。\n\n• 大あごは噛むためではなく、組み合うためのもの\n• 幼虫は地中の朽ち木を食べて何年も過ごす\n• 成虫の寿命は数週間で、樹液をなめる"
+  },
+  "European Garden Spider": {
+   "name": "ニワオニグモ"
+  },
+  "Peacock Butterfly": {
+   "name": "クジャクチョウ"
+  },
+  "Fly Agaric": {
+   "name": "ベニテングタケ"
+  },
+  "European Hornet": {
+   "name": "モンスズメバチ"
+  },
+  "European Robin": {
+   "name": "ヨーロッパコマドリ"
+  },
+  "Seven-spot Ladybird": {
+   "name": "ナナホシテントウ"
+  },
+  "Brown Marmorated Stink Bug": {
+   "name": "クサギカメムシ"
+  },
+  "Red Fox": {
+   "name": "アカギツネ"
+  },
+  "Golden Eagle": {
+   "name": "イヌワシ"
+  },
+  "Grey Heron": {
+   "name": "アオサギ"
+  },
+  "Great Tit": {
+   "name": "ヨーロッパシジュウカラ"
+  },
+  "Eurasian Blue Tit": {
+   "name": "アオガラ"
+  },
+  "Wood Anemone": {
+   "name": "ヤブイチゲ"
+  },
+  "Lily-of-the-valley": {
+   "name": "スズラン"
+  },
+  "Common Brimstone": {
+   "name": "ヤマキチョウ"
+  },
+  "Emperor Dragonfly": {
+   "name": "コウテイギンヤンマ"
+  },
+  "Colt's-foot": {
+   "name": "フキタンポポ"
+  },
+  "Red Belted Conk": {
+   "name": "ツガサルノコシカケ"
+  },
+  "Willow Warbler": {
+   "name": "キタヤナギムシクイ"
+  },
+  "Norway Spruce": {
+   "name": "オウシュウトウヒ"
+  },
+  "Common Chaffinch": {
+   "name": "ズアオアトリ"
+  },
+  "Bilberry": {
+   "name": "セイヨウスノキ"
+  },
+  "Barn Swallow": {
+   "name": "ツバメ"
+  },
+  "European Pied Flycatcher": {
+   "name": "マダラヒタキ"
+  },
+  "Black-headed Gull": {
+   "name": "ユリカモメ"
+  },
+  "Goldcrest": {
+   "name": "キクイタダキ"
+  },
+  "Scots Pine": {
+   "name": "ヨーロッパアカマツ"
+  },
+  "European Starling": {
+   "name": "ホシムクドリ"
+  },
+  "Sedge Warbler": {
+   "name": "スゲヨシキリ"
+  },
+  "Rowan": {
+   "name": "セイヨウナナカマド"
+  },
+  "Common Coral Slime": {
+   "name": "ツノホコリ"
+  },
+  "Bladder Wrack": {
+   "name": "ヒバマタ"
+  },
+  "Tinder Bracket": {
+   "name": "ツリガネタケ"
+  },
+  "Herring Gull": {
+   "name": "セグロカモメ"
+  }
+ },
+ "ko": {
+  "Stag Beetle": {
+   "name": "유럽사슴벌레",
+   "category": "참나무 숲의 기사",
+   "size": "약 7 cm",
+   "entry": "유럽에서 가장 큰 딱정벌레. 수컷은 사슴뿔 같은 큰턱을 지녔고, 따뜻한 여름 저녁 오래된 참나무에서 힘겨루기를 합니다.\n\n• 큰턱은 물기보다 힘겨루기에 쓰입니다\n• 애벌레는 땅속의 썩은 나무를 먹으며 몇 년을 보냅니다\n• 성충은 몇 주만 살며 나무 수액을 먹습니다"
+  },
+  "European Garden Spider": {
+   "name": "유럽정원거미"
+  },
+  "Peacock Butterfly": {
+   "name": "공작나비"
+  },
+  "Fly Agaric": {
+   "name": "광대버섯"
+  },
+  "European Hornet": {
+   "name": "말벌"
+  },
+  "European Robin": {
+   "name": "유럽울새"
+  },
+  "Seven-spot Ladybird": {
+   "name": "칠성무당벌레"
+  },
+  "Brown Marmorated Stink Bug": {
+   "name": "썩덩나무노린재"
+  },
+  "Red Fox": {
+   "name": "붉은여우"
+  },
+  "Golden Eagle": {
+   "name": "검독수리"
+  },
+  "Grey Heron": {
+   "name": "왜가리"
+  },
+  "Great Tit": {
+   "name": "노랑배박새"
+  },
+  "Eurasian Blue Tit": {
+   "name": "푸른박새"
+  },
+  "Wood Anemone": {
+   "name": "유럽바람꽃"
+  },
+  "Lily-of-the-valley": {
+   "name": "은방울꽃"
+  },
+  "Common Brimstone": {
+   "name": "멧노랑나비"
+  },
+  "Emperor Dragonfly": {
+   "name": "왕잠자리"
+  },
+  "Colt's-foot": {
+   "name": "관동"
+  },
+  "Red Belted Conk": {
+   "name": "소나무잔나비버섯"
+  },
+  "Willow Warbler": {
+   "name": "연노랑눈솔새"
+  },
+  "Norway Spruce": {
+   "name": "독일가문비나무"
+  },
+  "Common Chaffinch": {
+   "name": "푸른머리되새"
+  },
+  "Bilberry": {
+   "name": "유럽블루베리"
+  },
+  "Barn Swallow": {
+   "name": "제비"
+  },
+  "European Pied Flycatcher": {
+   "name": "알락딱새"
+  },
+  "Black-headed Gull": {
+   "name": "붉은부리갈매기"
+  },
+  "Goldcrest": {
+   "name": "상모솔새"
+  },
+  "Scots Pine": {
+   "name": "구주소나무"
+  },
+  "European Starling": {
+   "name": "유럽찌르레기"
+  },
+  "Sedge Warbler": {
+   "name": "풀쇠개개비"
+  },
+  "Rowan": {
+   "name": "유럽팥배나무"
+  },
+  "Common Coral Slime": {
+   "name": "산호점균"
+  },
+  "Bladder Wrack": {
+   "name": "블래더랙"
+  },
+  "Tinder Bracket": {
+   "name": "말굽버섯"
+  },
+  "Herring Gull": {
+   "name": "유럽재갈매기"
+  }
+ },
+ "zh-Hans": {
+  "Stag Beetle": {
+   "name": "鹿角锹甲",
+   "category": "橡树林骑士",
+   "size": "约 7 厘米",
+   "entry": "欧洲最大的甲虫。雄虫长着鹿角般的大颚，在温暖的夏日傍晚于老橡树上相互角力。\n\n• 大颚用来角力，而不是咬人\n• 幼虫在地下以朽木为食，长达数年\n• 成虫只活几周，吸食树液"
+  },
+  "European Garden Spider": {
+   "name": "十字园蛛"
+  },
+  "Peacock Butterfly": {
+   "name": "孔雀蛱蝶"
+  },
+  "Fly Agaric": {
+   "name": "毒蝇伞"
+  },
+  "European Hornet": {
+   "name": "黄边胡蜂"
+  },
+  "European Robin": {
+   "name": "欧亚鸲"
+  },
+  "Seven-spot Ladybird": {
+   "name": "七星瓢虫"
+  },
+  "Brown Marmorated Stink Bug": {
+   "name": "茶翅蝽"
+  },
+  "Red Fox": {
+   "name": "赤狐"
+  },
+  "Golden Eagle": {
+   "name": "金雕"
+  },
+  "Grey Heron": {
+   "name": "苍鹭"
+  },
+  "Great Tit": {
+   "name": "大山雀"
+  },
+  "Eurasian Blue Tit": {
+   "name": "蓝山雀"
+  },
+  "Wood Anemone": {
+   "name": "林地银莲花"
+  },
+  "Lily-of-the-valley": {
+   "name": "铃兰"
+  },
+  "Common Brimstone": {
+   "name": "圆翅钩粉蝶"
+  },
+  "Emperor Dragonfly": {
+   "name": "帝王伟蜓"
+  },
+  "Colt's-foot": {
+   "name": "款冬"
+  },
+  "Red Belted Conk": {
+   "name": "松生拟层孔菌"
+  },
+  "Willow Warbler": {
+   "name": "欧柳莺"
+  },
+  "Norway Spruce": {
+   "name": "欧洲云杉"
+  },
+  "Common Chaffinch": {
+   "name": "苍头燕雀"
+  },
+  "Bilberry": {
+   "name": "黑果越橘"
+  },
+  "Barn Swallow": {
+   "name": "家燕"
+  },
+  "European Pied Flycatcher": {
+   "name": "斑姬鹟"
+  },
+  "Black-headed Gull": {
+   "name": "红嘴鸥"
+  },
+  "Goldcrest": {
+   "name": "戴菊"
+  },
+  "Scots Pine": {
+   "name": "欧洲赤松"
+  },
+  "European Starling": {
+   "name": "紫翅椋鸟"
+  },
+  "Sedge Warbler": {
+   "name": "蒲苇莺"
+  },
+  "Rowan": {
+   "name": "欧洲花楸"
+  },
+  "Common Coral Slime": {
+   "name": "鹅绒菌"
+  },
+  "Bladder Wrack": {
+   "name": "墨角藻"
+  },
+  "Tinder Bracket": {
+   "name": "木蹄层孔菌"
+  },
+  "Herring Gull": {
+   "name": "银鸥"
+  }
+ },
+ "zh-Hant": {
+  "Stag Beetle": {
+   "name": "歐洲深山鍬形蟲",
+   "category": "橡樹林騎士",
+   "size": "約 7 公分",
+   "entry": "歐洲最大的甲蟲。雄蟲長著鹿角般的大顎，在溫暖的夏日傍晚於老橡樹上互相角力。\n\n• 大顎用來角力，而不是咬人\n• 幼蟲在地下以朽木為食，長達數年\n• 成蟲只活幾週，吸食樹液"
+  },
+  "European Garden Spider": {
+   "name": "十字園蛛"
+  },
+  "Peacock Butterfly": {
+   "name": "孔雀蛺蝶"
+  },
+  "Fly Agaric": {
+   "name": "毒蠅傘"
+  },
+  "European Hornet": {
+   "name": "黃邊胡蜂"
+  },
+  "European Robin": {
+   "name": "歐亞鴝"
+  },
+  "Seven-spot Ladybird": {
+   "name": "七星瓢蟲"
+  },
+  "Brown Marmorated Stink Bug": {
+   "name": "茶翅蝽"
+  },
+  "Red Fox": {
+   "name": "赤狐"
+  },
+  "Golden Eagle": {
+   "name": "金雕"
+  },
+  "Grey Heron": {
+   "name": "蒼鷺"
+  },
+  "Great Tit": {
+   "name": "大山雀"
+  },
+  "Eurasian Blue Tit": {
+   "name": "藍山雀"
+  },
+  "Wood Anemone": {
+   "name": "林地銀蓮花"
+  },
+  "Lily-of-the-valley": {
+   "name": "鈴蘭"
+  },
+  "Common Brimstone": {
+   "name": "圓翅鉤粉蝶"
+  },
+  "Emperor Dragonfly": {
+   "name": "帝王偉蜓"
+  },
+  "Colt's-foot": {
+   "name": "款冬"
+  },
+  "Red Belted Conk": {
+   "name": "松生擬層孔菌"
+  },
+  "Willow Warbler": {
+   "name": "歐亞柳鶯"
+  },
+  "Norway Spruce": {
+   "name": "歐洲雲杉"
+  },
+  "Common Chaffinch": {
+   "name": "蒼頭燕雀"
+  },
+  "Bilberry": {
+   "name": "黑果越橘"
+  },
+  "Barn Swallow": {
+   "name": "家燕"
+  },
+  "European Pied Flycatcher": {
+   "name": "斑姬鹟"
+  },
+  "Black-headed Gull": {
+   "name": "紅嘴鷗"
+  },
+  "Goldcrest": {
+   "name": "戴菊鶯"
+  },
+  "Scots Pine": {
+   "name": "歐洲赤松"
+  },
+  "European Starling": {
+   "name": "紫翅椋鳥"
+  },
+  "Sedge Warbler": {
+   "name": "蒲葦鶯"
+  },
+  "Rowan": {
+   "name": "歐洲花楸"
+  },
+  "Common Coral Slime": {
+   "name": "鵝絨菌"
+  },
+  "Bladder Wrack": {
+   "name": "墨角藻"
+  },
+  "Tinder Bracket": {
+   "name": "木蹄層孔菌"
+  },
+  "Herring Gull": {
+   "name": "銀鷗"
+  }
+ },
+ "sv": {
+  "Stag Beetle": {
+   "name": "Ekoxe",
+   "category": "Ekskogens riddare",
+   "size": "ca 7 cm",
+   "entry": "Europas största skalbagge. Hanarna har käkar som liknar horn och brottas på gamla ekar under varma sommarkvällar.\n\n• De stora käkarna är till för att brottas, inte för att bitas\n• Larverna äter murken ved under jord i flera år\n• De vuxna lever bara några veckor och dricker trädsav"
+  },
+  "European Garden Spider": {
+   "name": "Korsspindel"
+  },
+  "Peacock Butterfly": {
+   "name": "Påfågelöga"
+  },
+  "Fly Agaric": {
+   "name": "Röd flugsvamp"
+  },
+  "European Hornet": {
+   "name": "Bålgeting"
+  },
+  "European Robin": {
+   "name": "Rödhake"
+  },
+  "Seven-spot Ladybird": {
+   "name": "Sjuprickig nyckelpiga"
+  },
+  "Brown Marmorated Stink Bug": {
+   "name": "Brunmarmorerad bärfis"
+  },
+  "Red Fox": {
+   "name": "Rödräv"
+  },
+  "Golden Eagle": {
+   "name": "Kungsörn"
+  },
+  "Grey Heron": {
+   "name": "Gråhäger"
+  },
+  "Great Tit": {
+   "name": "Talgoxe"
+  },
+  "Eurasian Blue Tit": {
+   "name": "Blåmes"
+  },
+  "Wood Anemone": {
+   "name": "Vitsippa"
+  },
+  "Lily-of-the-valley": {
+   "name": "Liljekonvalj"
+  },
+  "Common Brimstone": {
+   "name": "Citronfjäril"
+  },
+  "Emperor Dragonfly": {
+   "name": "Kejsartrollslända"
+  },
+  "Colt's-foot": {
+   "name": "Hästhov"
+  },
+  "Red Belted Conk": {
+   "name": "Klibbticka"
+  },
+  "Willow Warbler": {
+   "name": "Lövsångare"
+  },
+  "Norway Spruce": {
+   "name": "Gran"
+  },
+  "Common Chaffinch": {
+   "name": "Bofink"
+  },
+  "Bilberry": {
+   "name": "Blåbär"
+  },
+  "Barn Swallow": {
+   "name": "Ladusvala"
+  },
+  "European Pied Flycatcher": {
+   "name": "Svartvit flugsnappare"
+  },
+  "Black-headed Gull": {
+   "name": "Skrattmås"
+  },
+  "Goldcrest": {
+   "name": "Kungsfågel"
+  },
+  "Scots Pine": {
+   "name": "Tall"
+  },
+  "European Starling": {
+   "name": "Stare"
+  },
+  "Sedge Warbler": {
+   "name": "Sävsångare"
+  },
+  "Rowan": {
+   "name": "Rönn"
+  },
+  "Common Coral Slime": {
+   "name": "Slemhorn"
+  },
+  "Bladder Wrack": {
+   "name": "Blåstång"
+  },
+  "Tinder Bracket": {
+   "name": "Fnöskticka"
+  },
+  "Herring Gull": {
+   "name": "Gråtrut"
+  }
+ },
+ "da": {
+  "Stag Beetle": {
+   "name": "Eghjort",
+   "category": "Egeskovens ridder",
+   "size": "ca. 7 cm",
+   "entry": "Europas største bille. Hannerne har kæber, der ligner gevirer, og brydes på gamle ege på varme sommeraftener.\n\n• De store kæber er til at brydes med, ikke til at bide\n• Larverne æder dødt træ under jorden i årevis\n• De voksne lever kun nogle få uger og drikker træsaft"
+  },
+  "European Garden Spider": {
+   "name": "Korsedderkop"
+  },
+  "Peacock Butterfly": {
+   "name": "Dagpåfugleøje"
+  },
+  "Fly Agaric": {
+   "name": "Rød fluesvamp"
+  },
+  "European Hornet": {
+   "name": "Stor gedehams"
+  },
+  "European Robin": {
+   "name": "Rødhals"
+  },
+  "Seven-spot Ladybird": {
+   "name": "Syvplettet mariehøne"
+  },
+  "Brown Marmorated Stink Bug": {
+   "name": "Marmoreret bredtæge"
+  },
+  "Red Fox": {
+   "name": "Rød ræv"
+  },
+  "Golden Eagle": {
+   "name": "Kongeørn"
+  },
+  "Grey Heron": {
+   "name": "Fiskehejre"
+  },
+  "Great Tit": {
+   "name": "Musvit"
+  },
+  "Eurasian Blue Tit": {
+   "name": "Blåmejse"
+  },
+  "Wood Anemone": {
+   "name": "Hvid anemone"
+  },
+  "Lily-of-the-valley": {
+   "name": "Liljekonval"
+  },
+  "Common Brimstone": {
+   "name": "Citronsommerfugl"
+  },
+  "Emperor Dragonfly": {
+   "name": "Stor kejserguldsmed"
+  },
+  "Colt's-foot": {
+   "name": "Almindelig følfod"
+  },
+  "Red Belted Conk": {
+   "name": "Randbæltet hovporesvamp"
+  },
+  "Willow Warbler": {
+   "name": "Løvsanger"
+  },
+  "Norway Spruce": {
+   "name": "Rødgran"
+  },
+  "Common Chaffinch": {
+   "name": "Bogfinke"
+  },
+  "Bilberry": {
+   "name": "Almindelig blåbær"
+  },
+  "Barn Swallow": {
+   "name": "Landsvale"
+  },
+  "European Pied Flycatcher": {
+   "name": "Broget fluesnapper"
+  },
+  "Black-headed Gull": {
+   "name": "Hættemåge"
+  },
+  "Goldcrest": {
+   "name": "Fuglekonge"
+  },
+  "Scots Pine": {
+   "name": "Skovfyr"
+  },
+  "European Starling": {
+   "name": "Stær"
+  },
+  "Sedge Warbler": {
+   "name": "Sivsanger"
+  },
+  "Rowan": {
+   "name": "Almindelig røn"
+  },
+  "Common Coral Slime": {
+   "name": "Isfinger"
+  },
+  "Bladder Wrack": {
+   "name": "Blæretang"
+  },
+  "Tinder Bracket": {
+   "name": "Tøndersvamp"
+  },
+  "Herring Gull": {
+   "name": "Sølvmåge"
+  }
+ },
+ "nb": {
+  "Stag Beetle": {
+   "name": "Eikehjort",
+   "category": "Eikeskogens ridder",
+   "size": "ca. 7 cm",
+   "entry": "Europas største bille. Hannene har kjever som ligner gevir, og bryter på gamle eiker på varme sommerkvelder.\n\n• De store kjevene er til bryting, ikke til biting\n• Larvene spiser død ved under jorda i årevis\n• De voksne lever bare noen uker og drikker tresaft"
+  },
+  "European Garden Spider": {
+   "name": "Korsedderkopp"
+  },
+  "Peacock Butterfly": {
+   "name": "Dagpåfugløye"
+  },
+  "Fly Agaric": {
+   "name": "Rød fluesopp"
+  },
+  "European Hornet": {
+   "name": "Geithams"
+  },
+  "European Robin": {
+   "name": "Rødstrupe"
+  },
+  "Seven-spot Ladybird": {
+   "name": "Sjuprikket marihøne"
+  },
+  "Brown Marmorated Stink Bug": {
+   "name": "Brunmarmorert breitege"
+  },
+  "Red Fox": {
+   "name": "Rødrev"
+  },
+  "Golden Eagle": {
+   "name": "Kongeørn"
+  },
+  "Grey Heron": {
+   "name": "Gråhegre"
+  },
+  "Great Tit": {
+   "name": "Kjøttmeis"
+  },
+  "Eurasian Blue Tit": {
+   "name": "Blåmeis"
+  },
+  "Wood Anemone": {
+   "name": "Hvitveis"
+  },
+  "Lily-of-the-valley": {
+   "name": "Liljekonvall"
+  },
+  "Common Brimstone": {
+   "name": "Sitronsommerfugl"
+  },
+  "Emperor Dragonfly": {
+   "name": "Storkeiserlibelle"
+  },
+  "Colt's-foot": {
+   "name": "Hestehov"
+  },
+  "Red Belted Conk": {
+   "name": "Rødrandkjuke"
+  },
+  "Willow Warbler": {
+   "name": "Løvsanger"
+  },
+  "Norway Spruce": {
+   "name": "Gran"
+  },
+  "Common Chaffinch": {
+   "name": "Bokfink"
+  },
+  "Bilberry": {
+   "name": "Blåbær"
+  },
+  "Barn Swallow": {
+   "name": "Låvesvale"
+  },
+  "European Pied Flycatcher": {
+   "name": "Svarthvit fluesnapper"
+  },
+  "Black-headed Gull": {
+   "name": "Hettemåke"
+  },
+  "Goldcrest": {
+   "name": "Fuglekonge"
+  },
+  "Scots Pine": {
+   "name": "Furu"
+  },
+  "European Starling": {
+   "name": "Stær"
+  },
+  "Sedge Warbler": {
+   "name": "Sivsanger"
+  },
+  "Rowan": {
+   "name": "Rogn"
+  },
+  "Common Coral Slime": {
+   "name": "Slimhorn"
+  },
+  "Bladder Wrack": {
+   "name": "Blæretang"
+  },
+  "Tinder Bracket": {
+   "name": "Knuskkjuke"
+  },
+  "Herring Gull": {
+   "name": "Gråmåke"
+  }
+ },
+ "fi": {
+  "Stag Beetle": {
+   "name": "Tamminkainen",
+   "category": "Tammimetsän ritari",
+   "size": "noin 7 cm",
+   "entry": "Euroopan suurin kovakuoriainen. Koirailla on sarvia muistuttavat leuat, ja ne painivat vanhoissa tammissa lämpiminä kesäiltoina.\n\n• Suuret leuat on tehty painimiseen, ei puremiseen\n• Toukat syövät lahopuuta maan alla vuosikausia\n• Aikuinen elää vain muutaman viikon ja juo puun mahlaa"
+  },
+  "European Garden Spider": {
+   "name": "Ristihämähäkki"
+  },
+  "Peacock Butterfly": {
+   "name": "Neitoperhonen"
+  },
+  "Fly Agaric": {
+   "name": "Punakärpässieni"
+  },
+  "European Hornet": {
+   "name": "Herhiläinen"
+  },
+  "European Robin": {
+   "name": "Punarinta"
+  },
+  "Seven-spot Ladybird": {
+   "name": "Seitsenpistepirkko"
+  },
+  "Brown Marmorated Stink Bug": {
+   "name": "Aasianrasterilude"
+  },
+  "Red Fox": {
+   "name": "Kettu"
+  },
+  "Golden Eagle": {
+   "name": "Maakotka"
+  },
+  "Grey Heron": {
+   "name": "Harmaahaikara"
+  },
+  "Great Tit": {
+   "name": "Talitiainen"
+  },
+  "Eurasian Blue Tit": {
+   "name": "Sinitiainen"
+  },
+  "Wood Anemone": {
+   "name": "Valkovuokko"
+  },
+  "Lily-of-the-valley": {
+   "name": "Kielo"
+  },
+  "Common Brimstone": {
+   "name": "Sitruunaperhonen"
+  },
+  "Emperor Dragonfly": {
+   "name": "Keisarikorento"
+  },
+  "Colt's-foot": {
+   "name": "Leskenlehti"
+  },
+  "Red Belted Conk": {
+   "name": "Kantokääpä"
+  },
+  "Willow Warbler": {
+   "name": "Pajulintu"
+  },
+  "Norway Spruce": {
+   "name": "Metsäkuusi"
+  },
+  "Common Chaffinch": {
+   "name": "Peippo"
+  },
+  "Bilberry": {
+   "name": "Mustikka"
+  },
+  "Barn Swallow": {
+   "name": "Haarapääsky"
+  },
+  "European Pied Flycatcher": {
+   "name": "Kirjosieppo"
+  },
+  "Black-headed Gull": {
+   "name": "Naurulokki"
+  },
+  "Goldcrest": {
+   "name": "Hippiäinen"
+  },
+  "Scots Pine": {
+   "name": "Mänty"
+  },
+  "European Starling": {
+   "name": "Kottarainen"
+  },
+  "Sedge Warbler": {
+   "name": "Ruokokerttunen"
+  },
+  "Rowan": {
+   "name": "Kotipihlaja"
+  },
+  "Common Coral Slime": {
+   "name": "Nukkanen"
+  },
+  "Bladder Wrack": {
+   "name": "Rakkohauru"
+  },
+  "Tinder Bracket": {
+   "name": "Taulakääpä"
+  },
+  "Herring Gull": {
+   "name": "Harmaalokki"
+  }
+ }
+}

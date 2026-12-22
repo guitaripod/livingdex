@@ -25,6 +25,8 @@ final class CardRevealViewController: UIViewController {
     private static let stackedCardWidth: CGFloat = 520
     private static let sideBySideCardWidth: CGFloat = 800
     private static let bannerClearance: CGFloat = 36
+    /// Bright enough to read on the strongest rarity glow, where the system's secondary grey fades out.
+    private static let supportingText = UIColor.white.withAlphaComponent(0.85)
     private let textStack = UIStackView()
     private var sparkleLayer: CAEmitterLayer?
     private var dismissAnimator: UIViewPropertyAnimator?
@@ -205,10 +207,10 @@ final class CardRevealViewController: UIViewController {
 
         let common = scalingLabel(sighting.commonName, style: .title1, weight: .heavy, color: .white)
         common.numberOfLines = 2
-        let scientific = scalingLabel(sighting.scientificName, style: .subheadline, italic: true, color: .secondaryLabel)
+        let scientific = scalingLabel(sighting.scientificName, style: .subheadline, italic: true, color: Self.supportingText)
         let meta = scalingLabel(
             String(localized: "\(RealmArt.displayName(sighting.realm)) · \(ConfidenceLevel(sighting.confidence).label) (\(Int(sighting.confidence * 100))%)"),
-            style: .footnote, weight: .medium, color: .tertiaryLabel)
+            style: .footnote, weight: .medium, color: Self.supportingText)
 
         let stack = textStack
         [badges, common, scientific, meta].forEach(stack.addArrangedSubview)
@@ -267,22 +269,28 @@ final class CardRevealViewController: UIViewController {
         ])
 
         applyArrangement(.stacked)
-        addShareButton()
+        addShareButton(on: photo)
         if isNewDexEntry { addNewBanner() }
     }
 
-    private func addShareButton() {
-        var config = UIButton.Configuration.plain()
+    /// Share sits inside the photo's corner on its own dark disc, so it stays readable over any catch.
+    private func addShareButton(on photo: UIView) {
+        var config = UIButton.Configuration.filled()
         config.image = UIImage(systemName: "square.and.arrow.up")
+        config.preferredSymbolConfigurationForImage = UIImage.SymbolConfiguration(pointSize: 15, weight: .semibold)
         config.baseForegroundColor = .white
+        config.baseBackgroundColor = UIColor.black.withAlphaComponent(0.5)
+        config.cornerStyle = .capsule
         let button = UIButton(configuration: config)
         button.translatesAutoresizingMaskIntoConstraints = false
         button.accessibilityLabel = String(localized: "Share")
         button.addAction(UIAction { [weak self] _ in self?.shareCatch() }, for: .touchUpInside)
         card.contentView.addSubview(button)
         NSLayoutConstraint.activate([
-            button.topAnchor.constraint(equalTo: card.contentView.topAnchor, constant: DesignSystem.Spacing.s),
-            button.leadingAnchor.constraint(equalTo: card.contentView.leadingAnchor, constant: DesignSystem.Spacing.s),
+            button.topAnchor.constraint(equalTo: photo.topAnchor, constant: DesignSystem.Spacing.s),
+            button.leadingAnchor.constraint(equalTo: photo.leadingAnchor, constant: DesignSystem.Spacing.s),
+            button.widthAnchor.constraint(equalToConstant: 44),
+            button.heightAnchor.constraint(equalToConstant: 44),
         ])
         shareButton = button
     }

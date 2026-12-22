@@ -12,7 +12,7 @@ extension AccountDeletionError: LocalizedError {
     var errorDescription: String? {
         switch self {
         case .offline: return String(localized: "You appear to be offline. Nothing was deleted, so reconnect and try again.")
-        case .server: return String(localized: "Something went wrong on our side. Nothing was deleted, so try again in a moment.")
+        case .server: return String(localized: "Something went wrong on the server. Nothing was deleted, so try again in a moment.")
         case .localCleanup: return String(localized: "Some data couldn't be removed from this device. Deleting the app removes the rest.")
         }
     }
