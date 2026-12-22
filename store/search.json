@@ -1,0 +1,29 @@
+{
+  "ground": [
+    "#0C2A20",
+    "#1E6B4E",
+    "#0A2219"
+  ],
+  "glow": "#3FBF86",
+  "ink": "#FFFFFF",
+  "weight": "heavy",
+  "picture": "store/shots/iphone/{locale}/02-reveal.png",
+  "headlines": {
+    "en-US": "What’s that bug?",
+    "da": "Hvad er det for et insekt?",
+    "de-DE": "Welches Insekt ist das?",
+    "es-ES": "¿Qué insecto es este?",
+    "es-MX": "¿Qué insecto es este?",
+    "fi": "Mikä ötökkä tämä on?",
+    "fr-FR": "C’est quoi, cet insecte ?",
+    "it": "Che insetto è questo?",
+    "ja": "この虫、\nなんて\n名前？",
+    "ko": "이 벌레, 이름이 뭘까?",
+    "no": "Hva slags insekt er det?",
+    "pl": "Co to za owad?",
+    "pt-BR": "Que inseto é esse?",
+    "sv": "Vad är det för insekt?",
+    "zh-Hans": "这是\n什么虫子？",
+    "zh-Hant": "這是\n什麼蟲？"
+  }
+}
