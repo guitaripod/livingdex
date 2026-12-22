@@ -27,6 +27,7 @@ Run from the monorepo as `apps/living-dex`; the mirror is `guitaripod/livingdex`
 - **Logging.** `MidgarLog` writes `Library/Logs/livingdex.log` (the name `ios-device-logs` pulls). Categories are in `App/Logging`. Never log photos, prompts, model output, coordinates or tokens.
 - **Settings.** `SettingsViewController` hosts MidgarUI's `MidgarSettingsViewController` with the portal card (`LivingDexMidgar.portalConfig`) in `MidgarTheme.livingDex`.
 - **Reviews.** `ReviewPrompt` asks through MidgarKit's shared `MidgarReviewPrompter` (`docs/review-moments.md` in the monorepo) once a catch's reveal is dismissed: a new Dex entry is the peak; a level reached on the catch or a catch shared is good; any other saved catch adds momentum, and a sample photo carries nothing. Settings has a Rate row (`MidgarSettingsRow.rate`).
+- **Report a Problem.** MidgarKit's Bug Board, installed in `LivingDexMidgar` with the `.problem` wording because a bug is a creature here, opened from Settings, the Home Screen quick action and the banner after a screenshot (see `docs/bug-board.md` in the monorepo).
 - **Legal.** Policy and terms live at `https://midgarcorp.cc/legal/living-dex/{privacy,terms}/` (`LegalLinks`); the source is `web/midgarcorp/src/content/legal/living-dex/`. Keep `Resources/PrivacyInfo.xcprivacy`, `store/privacy-label.md` and the policy in step.
 - **Worker** (`services/living-dex`, `livingdex-worker`): GBIF rarity, Regional Dex and species call. Deploy it and the gateway before an app release that depends on a route.
 

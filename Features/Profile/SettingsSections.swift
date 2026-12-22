@@ -1,3 +1,4 @@
+import MidgarBoardUI
 import MidgarUI
 import UIKit
 
@@ -64,6 +65,7 @@ extension SettingsViewController {
                 },
                 .privacyPolicy(url: LegalLinks.privacy),
                 .termsOfUse(url: LegalLinks.terms),
+                MidgarBugBoard.settingsRow(),
                 .support(),
                 .rate(appStoreID: LegalLinks.appStoreID),
                 .custom(id: "credits", title: String(localized: "Credits"), systemImage: "heart.text.square.fill") { [weak self] in

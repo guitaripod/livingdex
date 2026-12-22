@@ -1,3 +1,4 @@
+import MidgarBoardUI
 import MidgarCore
 import MidgarUI
 import UIKit
@@ -37,7 +38,15 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         _ = ProAccess.shared
         // Game Center auth is deferred to the first non-Field tab (see
         // RootViewController) so its foreground-steal never freezes the camera at launch.
+        MidgarBugBoard.handle(connectionOptions)
         MidgarLog.info("scene connected", category: .app)
+    }
+
+    /// The one quick action on the app's Home Screen icon opens the bug board.
+    func windowScene(
+        _ windowScene: UIWindowScene, performActionFor shortcutItem: UIApplicationShortcutItem, completionHandler: @escaping (Bool) -> Void
+    ) {
+        completionHandler(MidgarBugBoard.handle(shortcutItem))
     }
 
     func sceneWillEnterForeground(_ scene: UIScene) {

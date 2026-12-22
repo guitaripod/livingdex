@@ -1,5 +1,6 @@
 import MidgarCore
 import MidgarStage
+import MidgarUI
 import UIKit
 
 @main
@@ -9,6 +10,7 @@ final class AppDelegate: UIResponder, UIApplicationDelegate {
         didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil
     ) -> Bool {
         LivingDexMidgar.configureLogging()
+        MidgarTheme.install(.livingDex)
         LivingDexMidgar.shared.start()
         MidgarHeroRenderer.prepare()
         ReviewPrompt.start()
