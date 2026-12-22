@@ -2,24 +2,24 @@
   "en-US": {
     "field": {
       "headline": [
-        "Point at",
-        "anything alive"
+        "What's that",
+        "bug?"
       ],
-      "sub": "Birds, plants, bugs and fungi, named in seconds"
-    },
-    "starter": {
-      "headline": [
-        "Nothing nearby?",
-        "Pick a starter"
-      ],
-      "sub": "Every Dex begins with one real species"
+      "sub": "Point your camera and find out"
     },
     "reveal": {
       "headline": [
-        "Every catch",
-        "is a card"
+        "Named in",
+        "seconds"
       ],
-      "sub": "A real rarity, from Common to Legendary"
+      "sub": "Insects, spiders, birds, plants and mushrooms"
+    },
+    "card": {
+      "headline": [
+        "Learn what",
+        "you found"
+      ],
+      "sub": "Field entries, calls and conservation status"
     },
     "caught": {
       "headline": [
@@ -35,26 +35,12 @@
       ],
       "sub": "Locked slots show what to hunt next"
     },
-    "guide": {
-      "headline": [
-        "Meet the realms",
-        "of life"
-      ],
-      "sub": "An illustrated Field Guide, free to read"
-    },
-    "card": {
-      "headline": [
-        "Learn what",
-        "you found"
-      ],
-      "sub": "Field entries, calls and conservation status"
-    },
     "cards": {
       "headline": [
-        "Share a",
-        "collectible"
+        "Every catch",
+        "is a card"
       ],
-      "sub": "Trading cards worth showing off"
+      "sub": "A real rarity, from Common to Legendary"
     },
     "profile": {
       "headline": [
@@ -62,29 +48,36 @@
         "outdoors"
       ],
       "sub": "Streaks, XP and a collection that grows with you"
+    },
+    "starter": {
+      "headline": [
+        "Nothing nearby?",
+        "Pick a starter"
+      ],
+      "sub": "Every Dex begins with one real species"
     }
   },
   "de-DE": {
     "field": {
       "headline": [
-        "Richte auf",
-        "alles Lebende"
+        "Welches Insekt",
+        "ist das?"
       ],
-      "sub": "Vögel, Pflanzen, Käfer, Pilze: in Sekunden benannt"
-    },
-    "starter": {
-      "headline": [
-        "Nichts in Sicht?",
-        "Starter wählen"
-      ],
-      "sub": "Jede Dex beginnt mit einer echten Art"
+      "sub": "Einfach die Kamera draufhalten"
     },
     "reveal": {
       "headline": [
-        "Jeder Fang",
-        "wird zur Karte"
+        "In Sekunden",
+        "erkannt"
       ],
-      "sub": "Echte Seltenheit, von Häufig bis Legendär"
+      "sub": "Insekten, Spinnen, Vögel, Pflanzen und Pilze"
+    },
+    "card": {
+      "headline": [
+        "Erfahre, was",
+        "du entdeckt hast"
+      ],
+      "sub": "Steckbriefe, Rufe und Schutzstatus"
     },
     "caught": {
       "headline": [
@@ -100,26 +93,12 @@
       ],
       "sub": "Gesperrte Felder zeigen dein nächstes Ziel"
     },
-    "guide": {
-      "headline": [
-        "Lerne die",
-        "Reiche kennen"
-      ],
-      "sub": "Illustrierter Feldführer, im Paket enthalten"
-    },
-    "card": {
-      "headline": [
-        "Erfahre, was",
-        "du entdeckt hast"
-      ],
-      "sub": "Steckbriefe, Rufe und Schutzstatus"
-    },
     "cards": {
       "headline": [
-        "Sammeln und",
-        "angeben"
+        "Jeder Fang",
+        "wird zur Karte"
       ],
-      "sub": "Handelskarten, mit denen man gern angibt"
+      "sub": "Echte Seltenheit, von Häufig bis Legendär"
     },
     "profile": {
       "headline": [
@@ -127,29 +106,36 @@
         "in der Natur"
       ],
       "sub": "Serien, XP und eine Sammlung, die mit dir wächst"
+    },
+    "starter": {
+      "headline": [
+        "Nichts in Sicht?",
+        "Starter wählen"
+      ],
+      "sub": "Jede Dex beginnt mit einer echten Art"
     }
   },
   "es-ES": {
     "field": {
       "headline": [
-        "Apunta a",
-        "todo lo vivo"
+        "¿Qué insecto",
+        "es este?"
       ],
-      "sub": "Aves, plantas, insectos y hongos, al instante"
-    },
-    "starter": {
-      "headline": [
-        "¿Nada cerca?",
-        "Elige un inicial"
-      ],
-      "sub": "Cada Dex empieza con una especie real"
+      "sub": "Apunta con la cámara y descúbrelo"
     },
     "reveal": {
       "headline": [
-        "Cada captura",
-        "es una carta"
+        "Su nombre,",
+        "en segundos"
       ],
-      "sub": "Rareza real, de Común a Legendario"
+      "sub": "Insectos, arañas, aves, plantas y setas"
+    },
+    "card": {
+      "headline": [
+        "Aprende qué",
+        "encontraste"
+      ],
+      "sub": "Fichas, cantos y estado de conservación"
     },
     "caught": {
       "headline": [
@@ -165,12 +151,42 @@
       ],
       "sub": "Las casillas bloqueadas muestran qué buscar después"
     },
-    "guide": {
+    "cards": {
       "headline": [
-        "Conoce los",
-        "reinos de la vida"
+        "Cada captura",
+        "es una carta"
       ],
-      "sub": "Guía de campo ilustrada, incluida"
+      "sub": "Rareza real, de Común a Legendario"
+    },
+    "profile": {
+      "headline": [
+        "Sube de nivel",
+        "al aire libre"
+      ],
+      "sub": "Rachas, XP y una colección que crece contigo"
+    },
+    "starter": {
+      "headline": [
+        "¿Nada cerca?",
+        "Elige un inicial"
+      ],
+      "sub": "Cada Dex empieza con una especie real"
+    }
+  },
+  "es-MX": {
+    "field": {
+      "headline": [
+        "¿Qué insecto",
+        "es este?"
+      ],
+      "sub": "Apunta con la cámara y descúbrelo"
+    },
+    "reveal": {
+      "headline": [
+        "Su nombre,",
+        "en segundos"
+      ],
+      "sub": "Insectos, arañas, aves, plantas y hongos"
     },
     "card": {
       "headline": [
@@ -179,12 +195,26 @@
       ],
       "sub": "Fichas, cantos y estado de conservación"
     },
+    "caught": {
+      "headline": [
+        "Completa tu",
+        "Dex"
+      ],
+      "sub": "Ordena tus hallazgos por los reinos de la vida"
+    },
+    "nearby": {
+      "headline": [
+        "Descubre qué vive",
+        "cerca de ti"
+      ],
+      "sub": "Las casillas bloqueadas muestran qué buscar después"
+    },
     "cards": {
       "headline": [
-        "Presume de",
-        "tu coleccionable"
+        "Cada captura",
+        "es una carta"
       ],
-      "sub": "Cartas de colección dignas de presumir"
+      "sub": "Rareza real, de Común a Legendario"
     },
     "profile": {
       "headline": [
@@ -192,29 +222,36 @@
         "al aire libre"
       ],
       "sub": "Rachas, XP y una colección que crece contigo"
+    },
+    "starter": {
+      "headline": [
+        "¿Nada cerca?",
+        "Elige un inicial"
+      ],
+      "sub": "Cada Dex empieza con una especie real"
     }
   },
   "fr-FR": {
     "field": {
       "headline": [
-        "Pointez sur",
-        "tout ce qui vit"
+        "C'est quoi,",
+        "cet insecte ?"
       ],
-      "sub": "Oiseaux, plantes, insectes, champignons, identifiés"
-    },
-    "starter": {
-      "headline": [
-        "Rien autour ?",
-        "Choisis un starter"
-      ],
-      "sub": "Chaque Dex commence par une vraie espèce"
+      "sub": "Vise-le avec ton appareil photo"
     },
     "reveal": {
       "headline": [
-        "Chaque capture",
-        "devient une carte"
+        "Identifié en",
+        "quelques secondes"
       ],
-      "sub": "Une vraie rareté, de Commune à Légendaire"
+      "sub": "Insectes, araignées, oiseaux, plantes et champignons"
+    },
+    "card": {
+      "headline": [
+        "Apprends ce que",
+        "tu as trouvé"
+      ],
+      "sub": "Fiches, chants et statut de conservation"
     },
     "caught": {
       "headline": [
@@ -230,26 +267,12 @@
       ],
       "sub": "Les cases verrouillées indiquent la prochaine cible"
     },
-    "guide": {
-      "headline": [
-        "Découvre les",
-        "règnes du vivant"
-      ],
-      "sub": "Guide de terrain illustré, inclus"
-    },
-    "card": {
-      "headline": [
-        "Apprends ce que",
-        "tu as trouvé"
-      ],
-      "sub": "Fiches, chants et statut de conservation"
-    },
     "cards": {
       "headline": [
-        "Collectionne",
-        "et partage"
+        "Chaque capture",
+        "devient une carte"
       ],
-      "sub": "Des cartes à collectionner qui valent le détour"
+      "sub": "Une vraie rareté, de Commune à Légendaire"
     },
     "profile": {
       "headline": [
@@ -257,29 +280,36 @@
         "dehors"
       ],
       "sub": "Séries, XP et une collection qui grandit avec toi"
+    },
+    "starter": {
+      "headline": [
+        "Rien autour ?",
+        "Choisis un starter"
+      ],
+      "sub": "Chaque Dex commence par une vraie espèce"
     }
   },
   "it": {
     "field": {
       "headline": [
-        "Punta su",
-        "tutto ciò che vive"
+        "Che insetto",
+        "è questo?"
       ],
-      "sub": "Uccelli, piante, insetti, funghi: nomi in un attimo"
-    },
-    "starter": {
-      "headline": [
-        "Niente intorno?",
-        "Scegli uno starter"
-      ],
-      "sub": "Ogni Dex inizia con una specie vera"
+      "sub": "Inquadralo con la fotocamera e scoprilo"
     },
     "reveal": {
       "headline": [
-        "Ogni cattura",
-        "diventa una carta"
+        "Il suo nome",
+        "in pochi secondi"
       ],
-      "sub": "Rarità vera, da Comune a Leggendaria"
+      "sub": "Insetti, ragni, uccelli, piante e funghi"
+    },
+    "card": {
+      "headline": [
+        "Scopri cosa",
+        "hai trovato"
+      ],
+      "sub": "Schede, versi e stato di conservazione"
     },
     "caught": {
       "headline": [
@@ -295,26 +325,12 @@
       ],
       "sub": "Gli slot bloccati mostrano la prossima caccia"
     },
-    "guide": {
-      "headline": [
-        "Conosci i",
-        "regni della vita"
-      ],
-      "sub": "Guida sul campo illustrata, inclusa"
-    },
-    "card": {
-      "headline": [
-        "Scopri cosa",
-        "hai trovato"
-      ],
-      "sub": "Schede, versi e stato di conservazione"
-    },
     "cards": {
       "headline": [
-        "Collezionabili",
-        "da sfoggiare"
+        "Ogni cattura",
+        "diventa una carta"
       ],
-      "sub": "Carte da collezione che vale la pena mostrare"
+      "sub": "Rarità vera, da Comune a Leggendaria"
     },
     "profile": {
       "headline": [
@@ -322,29 +338,36 @@
         "all'aperto"
       ],
       "sub": "Serie, XP e una collezione che cresce con te"
+    },
+    "starter": {
+      "headline": [
+        "Niente intorno?",
+        "Scegli uno starter"
+      ],
+      "sub": "Ogni Dex inizia con una specie vera"
     }
   },
   "ja": {
     "field": {
       "headline": [
-        "生きものに",
-        "向けるだけ"
+        "この虫、",
+        "なんて名前？"
       ],
-      "sub": "鳥、植物、虫、きのこを数秒で判定"
-    },
-    "starter": {
-      "headline": [
-        "近くに何も？",
-        "スターターを選ぼう"
-      ],
-      "sub": "すべてのDexは本物の一種から始まる"
+      "sub": "カメラを向けるだけ"
     },
     "reveal": {
       "headline": [
-        "捕まえるたび",
-        "カードになる"
+        "数秒で",
+        "名前がわかる"
       ],
-      "sub": "本物のレア度、コモンからレジェンダリーまで"
+      "sub": "昆虫、クモ、鳥、植物、きのこ"
+    },
+    "card": {
+      "headline": [
+        "見つけたものを",
+        "知ろう"
+      ],
+      "sub": "図鑑解説、鳴き声、保全状況"
     },
     "caught": {
       "headline": [
@@ -360,26 +383,12 @@
       ],
       "sub": "空いた枠が次に狙う目標を教えてくれる"
     },
-    "guide": {
-      "headline": [
-        "生命の界を",
-        "学ぼう"
-      ],
-      "sub": "イラスト付きのフィールドガイドも付属"
-    },
-    "card": {
-      "headline": [
-        "見つけたものを",
-        "知ろう"
-      ],
-      "sub": "図鑑解説、鳴き声、保全状況"
-    },
     "cards": {
       "headline": [
-        "集めて",
-        "自慢しよう"
+        "捕まえるたび",
+        "カードになる"
       ],
-      "sub": "見せびらかしたくなるトレーディングカード"
+      "sub": "本物のレア度、コモンからレジェンダリーまで"
     },
     "profile": {
       "headline": [
@@ -387,29 +396,36 @@
         "レベルアップ"
       ],
       "sub": "連続記録、XP、育っていくコレクション"
+    },
+    "starter": {
+      "headline": [
+        "近くに何もいない？",
+        "スターターを選ぼう"
+      ],
+      "sub": "すべてのDexは本物の一種から始まる"
     }
   },
   "ko": {
     "field": {
       "headline": [
-        "살아 있는 것을",
-        "겨눠 보세요"
+        "이 벌레,",
+        "이름이 뭘까?"
       ],
-      "sub": "새, 식물, 벌레, 버섯을 몇 초 만에 알아봐요"
-    },
-    "starter": {
-      "headline": [
-        "근처에 아무것도?",
-        "스타터를 고르세요"
-      ],
-      "sub": "모든 Dex는 실제 종 하나에서 시작해요"
+      "sub": "카메라로 비춰 보세요"
     },
     "reveal": {
       "headline": [
-        "잡을 때마다",
-        "카드가 돼요"
+        "몇 초 만에",
+        "이름을 알려줘요"
       ],
-      "sub": "진짜 희귀도, 커먼에서 레전더리까지"
+      "sub": "곤충, 거미, 새, 식물, 버섯까지"
+    },
+    "card": {
+      "headline": [
+        "발견한 것을",
+        "알아보세요"
+      ],
+      "sub": "도감 설명, 울음소리, 보전 상태"
     },
     "caught": {
       "headline": [
@@ -425,26 +441,12 @@
       ],
       "sub": "잠긴 칸이 다음 사냥감을 알려줘요"
     },
-    "guide": {
-      "headline": [
-        "생명의 영역을",
-        "알아보세요"
-      ],
-      "sub": "일러스트 야외 도감도 함께 제공돼요"
-    },
-    "card": {
-      "headline": [
-        "발견한 것을",
-        "알아보세요"
-      ],
-      "sub": "도감 설명, 울음소리, 보전 상태"
-    },
     "cards": {
       "headline": [
-        "수집하고",
-        "자랑하세요"
+        "잡을 때마다",
+        "카드가 돼요"
       ],
-      "sub": "자랑할 만한 수집용 트레이딩 카드"
+      "sub": "진짜 희귀도, 커먼에서 레전더리까지"
     },
     "profile": {
       "headline": [
@@ -452,29 +454,36 @@
         "레벨 업"
       ],
       "sub": "연속 기록, XP, 함께 자라는 컬렉션"
+    },
+    "starter": {
+      "headline": [
+        "근처에 아무것도 없나요?",
+        "스타터를 고르세요"
+      ],
+      "sub": "모든 Dex는 실제 종 하나에서 시작해요"
     }
   },
   "pl": {
     "field": {
       "headline": [
-        "Celuj w",
-        "wszystko, co żyje"
+        "Co to za",
+        "owad?"
       ],
-      "sub": "Ptaki, rośliny, owady i grzyby, nazwane w sekundy"
-    },
-    "starter": {
-      "headline": [
-        "Nic w pobliżu?",
-        "Wybierz startera"
-      ],
-      "sub": "Każde Dex zaczyna się od prawdziwego gatunku"
+      "sub": "Skieruj na niego aparat i sprawdź"
     },
     "reveal": {
       "headline": [
-        "Każde złowienie",
-        "to karta"
+        "Nazwa w kilka",
+        "sekund"
       ],
-      "sub": "Prawdziwa rzadkość, od Pospolitego po Legendarny"
+      "sub": "Owady, pająki, ptaki, rośliny i grzyby"
+    },
+    "card": {
+      "headline": [
+        "Poznaj swoje",
+        "znalezisko"
+      ],
+      "sub": "Opisy, głosy i status ochrony gatunku"
     },
     "caught": {
       "headline": [
@@ -490,26 +499,12 @@
       ],
       "sub": "Zablokowane miejsca pokazują, na co polować"
     },
-    "guide": {
-      "headline": [
-        "Poznaj królestwa",
-        "życia"
-      ],
-      "sub": "Ilustrowany przewodnik terenowy w zestawie"
-    },
-    "card": {
-      "headline": [
-        "Dowiedz się",
-        "co znalazłeś"
-      ],
-      "sub": "Opisy, głosy i status ochrony gatunku"
-    },
     "cards": {
       "headline": [
-        "Zbieraj karty",
-        "i chwal się"
+        "Każdy okaz",
+        "to karta"
       ],
-      "sub": "Karty kolekcjonerskie warte pokazania"
+      "sub": "Prawdziwa rzadkość, od Pospolitego po Legendarny"
     },
     "profile": {
       "headline": [
@@ -517,29 +512,36 @@
         "w terenie"
       ],
       "sub": "Serie, XP i kolekcja, która rośnie z tobą"
+    },
+    "starter": {
+      "headline": [
+        "Nic w pobliżu?",
+        "Wybierz startera"
+      ],
+      "sub": "Każde Dex zaczyna się od prawdziwego gatunku"
     }
   },
   "pt-BR": {
     "field": {
       "headline": [
-        "Aponte para",
-        "tudo que vive"
+        "Que inseto",
+        "é esse?"
       ],
-      "sub": "Pássaros, plantas, insetos e fungos, em segundos"
-    },
-    "starter": {
-      "headline": [
-        "Nada por perto?",
-        "Escolha um inicial"
-      ],
-      "sub": "Cada Dex começa com uma espécie real"
+      "sub": "Aponte a câmera e descubra"
     },
     "reveal": {
       "headline": [
-        "Cada captura",
-        "vira uma carta"
+        "O nome dele",
+        "em segundos"
       ],
-      "sub": "Raridade real, de Comum a Lendário"
+      "sub": "Insetos, aranhas, aves, plantas e cogumelos"
+    },
+    "card": {
+      "headline": [
+        "Saiba o que",
+        "você encontrou"
+      ],
+      "sub": "Fichas, cantos e status de conservação"
     },
     "caught": {
       "headline": [
@@ -555,26 +557,12 @@
       ],
       "sub": "Slots trancados mostram o que procurar a seguir"
     },
-    "guide": {
-      "headline": [
-        "Conheça os",
-        "reinos da vida"
-      ],
-      "sub": "Guia de campo ilustrado, já incluso"
-    },
-    "card": {
-      "headline": [
-        "Saiba o que",
-        "você encontrou"
-      ],
-      "sub": "Fichas, cantos e status de conservação"
-    },
     "cards": {
       "headline": [
-        "Colecione e",
-        "exiba suas cartas"
+        "Cada captura",
+        "vira uma carta"
       ],
-      "sub": "Cartas colecionáveis que dão orgulho de mostrar"
+      "sub": "Raridade real, de Comum a Lendário"
     },
     "profile": {
       "headline": [
@@ -582,29 +570,36 @@
         "lá fora"
       ],
       "sub": "Sequências, XP e uma coleção que cresce com você"
+    },
+    "starter": {
+      "headline": [
+        "Nada por perto?",
+        "Escolha um inicial"
+      ],
+      "sub": "Cada Dex começa com uma espécie real"
     }
   },
   "zh-Hans": {
     "field": {
       "headline": [
-        "对准身边",
-        "一切生灵"
+        "这是",
+        "什么虫子？"
       ],
-      "sub": "鸟类、植物、昆虫与菌类，数秒即可识别"
-    },
-    "starter": {
-      "headline": [
-        "附近没有？",
-        "选一个起始物种"
-      ],
-      "sub": "每个图鉴都从一个真实物种开始"
+      "sub": "打开镜头，对准就行"
     },
     "reveal": {
       "headline": [
-        "每次捕获",
-        "都是一张卡"
+        "几秒",
+        "认出名字"
       ],
-      "sub": "真实稀有度，从普通到传说"
+      "sub": "昆虫、蜘蛛、鸟类、植物和蘑菇"
+    },
+    "card": {
+      "headline": [
+        "了解你的",
+        "每项发现"
+      ],
+      "sub": "图鉴详情、叫声与保护状态"
     },
     "caught": {
       "headline": [
@@ -620,26 +615,12 @@
       ],
       "sub": "未解锁的格子提示下一个目标"
     },
-    "guide": {
-      "headline": [
-        "认识生命",
-        "的各大王国"
-      ],
-      "sub": "图文并茂的野外图鉴，已包含在内"
-    },
-    "card": {
-      "headline": [
-        "了解你的",
-        "每项发现"
-      ],
-      "sub": "图鉴详情、叫声与保护状态"
-    },
     "cards": {
       "headline": [
-        "收藏卡牌",
-        "炫耀分享"
+        "每次捕获",
+        "都是一张卡"
       ],
-      "sub": "值得炫耀的收藏卡牌"
+      "sub": "真实稀有度，从普通到传说"
     },
     "profile": {
       "headline": [
@@ -647,29 +628,36 @@
         "升级成长"
       ],
       "sub": "连续记录、经验值与日益丰富的收藏"
+    },
+    "starter": {
+      "headline": [
+        "附近没有？",
+        "选一个起始物种"
+      ],
+      "sub": "每个图鉴都从一个真实物种开始"
     }
   },
   "zh-Hant": {
     "field": {
       "headline": [
-        "對準身邊",
-        "所有生命"
+        "這是",
+        "什麼蟲？"
       ],
-      "sub": "鳥類、植物、昆蟲與菌類，數秒內辨識"
-    },
-    "starter": {
-      "headline": [
-        "附近沒有？",
-        "選一個起始物種"
-      ],
-      "sub": "每本圖鑑都從一個真實物種開始"
+      "sub": "打開鏡頭，對準就行"
     },
     "reveal": {
       "headline": [
-        "每次捕獲",
-        "都是一張卡"
+        "幾秒",
+        "認出名字"
       ],
-      "sub": "真實稀有度，從普通到傳說"
+      "sub": "昆蟲、蜘蛛、鳥類、植物與菇類"
+    },
+    "card": {
+      "headline": [
+        "了解你的",
+        "每項發現"
+      ],
+      "sub": "圖鑑說明、叫聲與保育狀態"
     },
     "caught": {
       "headline": [
@@ -685,26 +673,12 @@
       ],
       "sub": "未解鎖的格子，提示下一個目標"
     },
-    "guide": {
-      "headline": [
-        "認識生命",
-        "的各大界"
-      ],
-      "sub": "圖文並茂的野外圖鑑，已含在內"
-    },
-    "card": {
-      "headline": [
-        "了解你的",
-        "每項發現"
-      ],
-      "sub": "圖鑑說明、叫聲與保育狀態"
-    },
     "cards": {
       "headline": [
-        "收藏卡牌",
-        "炫耀分享"
+        "每次捕獲",
+        "都是一張卡"
       ],
-      "sub": "值得炫耀的收藏卡牌"
+      "sub": "真實稀有度，從普通到傳說"
     },
     "profile": {
       "headline": [
@@ -712,29 +686,36 @@
         "升級成長"
       ],
       "sub": "連續紀錄、經驗值與日益豐富的收藏"
+    },
+    "starter": {
+      "headline": [
+        "附近沒有？",
+        "選一個起始物種"
+      ],
+      "sub": "每本圖鑑都從一個真實物種開始"
     }
   },
   "sv": {
     "field": {
       "headline": [
-        "Rikta mot",
-        "allt som lever"
+        "Vad är det",
+        "för insekt?"
       ],
-      "sub": "Fåglar, växter, insekter och svampar, namngivna på sekunder"
-    },
-    "starter": {
-      "headline": [
-        "Inget i närheten?",
-        "Välj en startart"
-      ],
-      "sub": "Varje Dex börjar med en riktig art"
+      "sub": "Rikta kameran och få veta"
     },
     "reveal": {
       "headline": [
-        "Varje fångst",
-        "blir ett kort"
+        "Namnet på",
+        "några sekunder"
       ],
-      "sub": "Äkta sällsynthet, från Vanlig till Legendarisk"
+      "sub": "Insekter, spindlar, fåglar, växter och svampar"
+    },
+    "card": {
+      "headline": [
+        "Lär dig om",
+        "det du hittat"
+      ],
+      "sub": "Fältposter, läten och hotstatus"
     },
     "caught": {
       "headline": [
@@ -750,26 +731,12 @@
       ],
       "sub": "Låsta platser visar vad du ska jaga härnäst"
     },
-    "guide": {
-      "headline": [
-        "Möt livets",
-        "riken"
-      ],
-      "sub": "En illustrerad fälthandbok som ingår"
-    },
-    "card": {
-      "headline": [
-        "Lär dig om",
-        "det du hittat"
-      ],
-      "sub": "Fältposter, läten och hotstatus"
-    },
     "cards": {
       "headline": [
-        "Dela ett",
-        "samlarkort"
+        "Varje fångst",
+        "blir ett kort"
       ],
-      "sub": "Samlarkort värda att visa upp"
+      "sub": "Äkta sällsynthet, från Vanlig till Legendarisk"
     },
     "profile": {
       "headline": [
@@ -777,29 +744,36 @@
         "utomhus"
       ],
       "sub": "Serier, XP och en samling som växer med dig"
+    },
+    "starter": {
+      "headline": [
+        "Inget i närheten?",
+        "Välj en startart"
+      ],
+      "sub": "Varje Dex börjar med en riktig art"
     }
   },
   "da": {
     "field": {
       "headline": [
-        "Peg på",
-        "alt levende"
+        "Hvad er det",
+        "for et insekt?"
       ],
-      "sub": "Fugle, planter, insekter og svampe, navngivet på sekunder"
-    },
-    "starter": {
-      "headline": [
-        "Intet i nærheden?",
-        "Vælg en startart"
-      ],
-      "sub": "Hvert Dex begynder med en ægte art"
+      "sub": "Ret kameraet mod det og find ud af det"
     },
     "reveal": {
       "headline": [
-        "Hver fangst",
-        "bliver et kort"
+        "Navnet på",
+        "få sekunder"
       ],
-      "sub": "Ægte sjældenhed, fra Almindelig til Legendarisk"
+      "sub": "Insekter, edderkopper, fugle, planter og svampe"
+    },
+    "card": {
+      "headline": [
+        "Lær om det,",
+        "du fandt"
+      ],
+      "sub": "Feltposter, lyde og bevaringsstatus"
     },
     "caught": {
       "headline": [
@@ -815,26 +789,12 @@
       ],
       "sub": "Låste pladser viser, hvad du skal jage næste gang"
     },
-    "guide": {
-      "headline": [
-        "Mød livets",
-        "riger"
-      ],
-      "sub": "En illustreret feltguide, der er inkluderet"
-    },
-    "card": {
-      "headline": [
-        "Lær om det,",
-        "du fandt"
-      ],
-      "sub": "Feltposter, lyde og bevaringsstatus"
-    },
     "cards": {
       "headline": [
-        "Del et",
-        "samlerkort"
+        "Hver fangst",
+        "bliver et kort"
       ],
-      "sub": "Samlerkort, der er værd at vise frem"
+      "sub": "Ægte sjældenhed, fra Almindelig til Legendarisk"
     },
     "profile": {
       "headline": [
@@ -842,29 +802,36 @@
         "udendørs"
       ],
       "sub": "Rækker, XP og en samling, der vokser med dig"
+    },
+    "starter": {
+      "headline": [
+        "Intet i nærheden?",
+        "Vælg en startart"
+      ],
+      "sub": "Hvert Dex begynder med en ægte art"
     }
   },
   "no": {
     "field": {
       "headline": [
-        "Pek på",
-        "alt som lever"
+        "Hva slags",
+        "insekt er det?"
       ],
-      "sub": "Fugler, planter, insekter og sopp, navngitt på sekunder"
-    },
-    "starter": {
-      "headline": [
-        "Ingenting i nærheten?",
-        "Velg en startart"
-      ],
-      "sub": "Hver Dex begynner med en ekte art"
+      "sub": "Pek med kameraet og finn det ut"
     },
     "reveal": {
       "headline": [
-        "Hver fangst",
-        "blir et kort"
+        "Navnet på",
+        "få sekunder"
       ],
-      "sub": "Ekte sjeldenhet, fra Vanlig til Legendarisk"
+      "sub": "Insekter, edderkopper, fugler, planter og sopp"
+    },
+    "card": {
+      "headline": [
+        "Lær om det",
+        "du fant"
+      ],
+      "sub": "Feltposter, lyder og vernestatus"
     },
     "caught": {
       "headline": [
@@ -880,26 +847,12 @@
       ],
       "sub": "Låste plasser viser hva du skal jakte på neste gang"
     },
-    "guide": {
-      "headline": [
-        "Møt livets",
-        "riker"
-      ],
-      "sub": "En illustrert feltguide som er inkludert"
-    },
-    "card": {
-      "headline": [
-        "Lær om det",
-        "du fant"
-      ],
-      "sub": "Feltposter, lyder og vernestatus"
-    },
     "cards": {
       "headline": [
-        "Del et",
-        "samlekort"
+        "Hver fangst",
+        "blir et kort"
       ],
-      "sub": "Samlekort som er verdt å vise frem"
+      "sub": "Ekte sjeldenhet, fra Vanlig til Legendarisk"
     },
     "profile": {
       "headline": [
@@ -907,29 +860,36 @@
         "utendørs"
       ],
       "sub": "Rekker, XP og en samling som vokser med deg"
+    },
+    "starter": {
+      "headline": [
+        "Ingenting i nærheten?",
+        "Velg en startart"
+      ],
+      "sub": "Hver Dex begynner med en ekte art"
     }
   },
   "fi": {
     "field": {
       "headline": [
-        "Osoita mitä",
-        "tahansa elävää"
+        "Mikä ötökkä",
+        "tämä on?"
       ],
-      "sub": "Linnut, kasvit, hyönteiset ja sienet tunnistettuina sekunneissa"
-    },
-    "starter": {
-      "headline": [
-        "Ei mitään lähellä?",
-        "Valitse aloituslaji"
-      ],
-      "sub": "Jokainen Dex alkaa yhdestä oikeasta lajista"
+      "sub": "Osoita kameralla ja ota selvää"
     },
     "reveal": {
       "headline": [
-        "Jokainen saalis",
-        "on kortti"
+        "Nimi selviää",
+        "sekunneissa"
       ],
-      "sub": "Aito harvinaisuus, Yleisestä Legendaariseen"
+      "sub": "Hyönteiset, hämähäkit, linnut, kasvit ja sienet"
+    },
+    "card": {
+      "headline": [
+        "Opi, mitä",
+        "löysit"
+      ],
+      "sub": "Kenttämerkinnät, äänet ja uhanalaisuus"
     },
     "caught": {
       "headline": [
@@ -945,26 +905,12 @@
       ],
       "sub": "Lukitut paikat näyttävät, mitä etsiä seuraavaksi"
     },
-    "guide": {
-      "headline": [
-        "Tutustu elämän",
-        "valtakuntiin"
-      ],
-      "sub": "Kuvitettu kenttäopas kuuluu mukaan"
-    },
-    "card": {
-      "headline": [
-        "Opi, mitä",
-        "löysit"
-      ],
-      "sub": "Kenttämerkinnät, äänet ja uhanalaisuus"
-    },
     "cards": {
       "headline": [
-        "Jaa",
-        "keräilykortti"
+        "Jokainen saalis",
+        "on kortti"
       ],
-      "sub": "Keräilykortit, joita kehtaa esitellä"
+      "sub": "Aito harvinaisuus, Yleisestä Legendaariseen"
     },
     "profile": {
       "headline": [
@@ -972,6 +918,13 @@
         "ulkona"
       ],
       "sub": "Putket, XP ja kokoelma, joka kasvaa kanssasi"
+    },
+    "starter": {
+      "headline": [
+        "Ei mitään lähellä?",
+        "Valitse aloituslaji"
+      ],
+      "sub": "Jokainen Dex alkaa yhdestä oikeasta lajista"
     }
   }
 }

@@ -4,11 +4,12 @@ realm-illustration backdrop, headline, sub-caption and shadow.
 Usage: compose_screenshots.py RAW_DIR OUT_DIR [LOCALE]
 
 LOCALE is an App Store locale (default en-US); its captions come from marketing/captions.json and its
-typeface from FACES. RAW_DIR holds the phone captures (field, starter, reveal, caught, nearby, guide, card, profile .png at
+typeface from FACES. RAW_DIR holds the phone captures (field, reveal, card, caught, nearby, profile, starter .png at
 1320x2868, from scripts/capture-demo-screens.sh) and cards/<name>.png, the trading cards rendered
 by the `sharecards` demo route. The bezel always comes from the `frames` CLI; this script only
 adds the artwork background, captions and shadow around the framed result.
 """
+import glob
 import json
 import subprocess
 import sys
@@ -19,30 +20,29 @@ from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFo
 
 CANVAS = (1320, 2868)
 FONTS = Path("/System/Library/Fonts")
+LANTINGHEI = next(iter(sorted(glob.glob(
+    "/System/Library/AssetsV2/PreinstalledAssetsV2/InstallWithOs/*/*/AssetData/Lantinghei.ttc"))), None)
 FACES = {
     "default": {"heavy": (FONTS / "Avenir Next.ttc", 8), "medium": (FONTS / "Avenir Next.ttc", 5)},
     "ja": {"heavy": (FONTS / "ヒラギノ角ゴシック W8.ttc", 0), "medium": (FONTS / "ヒラギノ角ゴシック W5.ttc", 0)},
     "ko": {"heavy": (FONTS / "AppleSDGothicNeo.ttc", 14), "medium": (FONTS / "AppleSDGothicNeo.ttc", 2)},
-    "zh-Hans": {"heavy": (FONTS / "Hiragino Sans GB.ttc", 2), "medium": (FONTS / "Hiragino Sans GB.ttc", 0)},
-    "zh-Hant": {"heavy": (FONTS / "STHeiti Medium.ttc", 0), "medium": (FONTS / "STHeiti Light.ttc", 0)},
+    "zh-Hans": {"heavy": (LANTINGHEI or FONTS / "Hiragino Sans GB.ttc", 2), "medium": (FONTS / "Hiragino Sans GB.ttc", 0)},
+    "zh-Hant": {"heavy": (LANTINGHEI, 5) if LANTINGHEI else (FONTS / "STHeiti Medium.ttc", 0), "medium": (FONTS / "STHeiti Medium.ttc", 0)},
 }
 MARKETING = Path(__file__).resolve().parent
 ART_DIR = MARKETING.parent / "Resources/Assets.xcassets"
 
 PHONE_SHOTS = [
     ("field", "animals", (255, 176, 70)),
-    ("starter", "fungi", (60, 214, 170)),
-    ("reveal", "animals", (255, 140, 40)),
+    ("reveal", "animals", (200, 90, 235)),
+    ("card", "protists", (80, 190, 230)),
     ("caught", "plants", (110, 220, 120)),
     ("nearby", "fungi", (70, 200, 200)),
-    ("guide", "protists", (80, 190, 230)),
-    ("card", "animals", (230, 160, 70)),
+    ("starter", "fungi", (60, 214, 170)),
 ]
 CARD_SHOT = ("cards", "plants", (150, 120, 230))
 PROFILE_SHOT = ("profile", "protists", (60, 200, 150))
-ORDER = [
-    "field", "starter", "reveal", "caught", "nearby", "guide", "card", "cards", "profile",
-]
+ORDER = ["field", "reveal", "card", "caught", "nearby", "cards", "profile", "starter"]
 
 
 def font(face: tuple[Path, int], size: int) -> ImageFont.FreeTypeFont:
@@ -133,14 +133,14 @@ def rounded_card(path: Path, width: int, angle: float) -> Image.Image:
 
 
 def compose_cards(raw_dir: Path, spec: tuple, text: dict, faces: dict, out: Path) -> None:
-    """Three trading cards fanned like a hand, the legendary one in front."""
+    """Three trading cards fanned like a hand, the stag beetle the set opens with in front."""
     _, realm, tint = spec
     canvas = backdrop(realm, tint).convert("RGBA")
     bottom = caption(canvas, text, faces)
     centre = CANVAS[0] // 2
-    stack = [("fly-agaric", -9.0, 700, (centre - 185, bottom + 560)),
+    stack = [("peacock-butterfly", -9.0, 700, (centre - 185, bottom + 560)),
              ("european-robin", 8.0, 700, (centre + 185, bottom + 540)),
-             ("golden-eagle", -2.0, 960, (centre, CANVAS[1] - 760))]
+             ("stag-beetle", -2.0, 960, (centre, CANVAS[1] - 760))]
     for name, angle, width, (cx, cy) in stack:
         card = rounded_card(raw_dir / "cards" / f"{name}.png", width, angle)
         position = (cx - card.width // 2, cy - card.height // 2)
