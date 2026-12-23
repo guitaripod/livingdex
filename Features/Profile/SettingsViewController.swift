@@ -1,3 +1,4 @@
+import MidgarBoardUI
 import MidgarPortal
 import MidgarUI
 import UIKit
@@ -13,7 +14,7 @@ final class SettingsViewController: UIViewController {
     private lazy var list = MidgarSettingsViewController(
         title: String(localized: "Settings"),
         sections: makeSections(),
-        portalCardView: MidgarEntryView(config: LivingDexMidgar.shared.portalConfig),
+        portalCards: [MidgarEntryView(config: LivingDexMidgar.shared.portalConfig), MidgarBugBoardEntryView()],
         theme: .livingDex
     )
 
