@@ -1,6 +1,7 @@
 import CoreLocation
 import LivingDexCore
 import MidgarCore
+import MidgarOffersUI
 import UIKit
 
 /// The Dex — the heart of the game. Two modes:
@@ -81,6 +82,16 @@ final class DexViewController: UIViewController, UICollectionViewDelegate, UISea
         updateBarButtons()
         startObserving()
         locationManager.delegate = self
+        welcomeCampaigns()
+    }
+
+    /// Gives a campaign its ribbon over the Dex, never over the Field's camera, and only where Pro has something to
+    /// sell.
+    private func welcomeCampaigns() {
+        MidgarOfferRibbon.attach(to: self, isGoodMoment: { ModelFeatureVisibility.current.presentsPaywall }) { [weak self] _ in
+            guard let self else { return }
+            PaywallPresenter.present(from: self, placement: .ribbon)
+        }
     }
 
     override func viewDidAppear(_ animated: Bool) {

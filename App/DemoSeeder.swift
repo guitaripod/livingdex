@@ -1,6 +1,7 @@
 #if DEBUG
 import LivingDexCore
 import MidgarCore
+import MidgarOffersUI
 import UIKit
 
 /// DEBUG-only: seeds a populated collection of real, public-domain or CC0 species
@@ -185,14 +186,17 @@ enum DemoSeeder {
     static func presentPaywall(from presenter: UIViewController) {
         PaywallPresenter.present(
             from: presenter, access: ProAccess(store: nil, entitlementStore: ProEntitlementStore(suiteName: "livingdex.demo")),
-            reason: String(localized: "Every identification uses a credit."), fixedPlans: demoPlans)
+            reason: String(localized: "Every identification uses a credit."), fixedPlans: { demoPlans })
     }
 
     /// The two plans at their store prices, with no free trial (decision D22).
-    private static let demoPlans = PaywallPlan.assemble(from: [
-        ProPlanQuote(product: .annual, displayPrice: "$29.99", price: 29.99, currencyCode: "USD", trialDays: nil),
-        ProPlanQuote(product: .monthly, displayPrice: "$4.99", price: 4.99, currencyCode: "USD", trialDays: nil),
-    ])
+    @MainActor
+    private static var demoPlans: [PaywallPlan] {
+        PaywallPlan.assemble(from: ProPlanQuote.onSale([
+            ProPlanQuote(product: .annual, displayPrice: "$29.99", price: 29.99, currencyCode: "USD", trialDays: nil),
+            ProPlanQuote(product: .monthly, displayPrice: "$4.99", price: 4.99, currencyCode: "USD", trialDays: nil),
+        ], campaign: .current(among: LivingDexPacks.proProductIDs)))
+    }
 
     /// The photograph the `field` route shows in place of the live camera feed:
     /// `field-backdrop.jpg` in the photos folder, else the Stag Beetle.

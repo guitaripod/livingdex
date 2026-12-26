@@ -95,7 +95,7 @@ extension StoreKitSuites {
             let harness = try await makeHarness()
             #expect(!harness.access.isPro)
 
-            let result = try await harness.access.purchase(product, in: try hostScene())
+            let result = try await harness.access.purchase(product.rawValue, in: try hostScene())
 
             #expect(result == .purchased)
             #expect(harness.access.isPro)
@@ -128,7 +128,7 @@ extension StoreKitSuites {
 
         @Test func aRefundTakesProAway() async throws {
             let harness = try await makeHarness()
-            _ = try await harness.access.purchase(.annual, in: try hostScene())
+            _ = try await harness.access.purchase(ProProduct.annual.rawValue, in: try hostScene())
             #expect(harness.access.isPro)
 
             let transaction = try #require(harness.session.allTransactions().first)
@@ -140,7 +140,7 @@ extension StoreKitSuites {
 
         @Test func aLapsedMonthlyPlanTakesProAwayAtTheNextRefresh() async throws {
             let harness = try await makeHarness()
-            _ = try await harness.access.purchase(.monthly, in: try hostScene())
+            _ = try await harness.access.purchase(ProProduct.monthly.rawValue, in: try hostScene())
             #expect(harness.access.isPro)
 
             let transaction = try #require(harness.session.allTransactions().first)
@@ -159,7 +159,7 @@ extension StoreKitSuites {
             var unlocked = 0
             let observer = harness.access.entitlementPublisher.filter { $0 }.sink { _ in unlocked += 1 }
 
-            let result = try await harness.access.purchase(.monthly, in: try hostScene())
+            let result = try await harness.access.purchase(ProProduct.monthly.rawValue, in: try hostScene())
 
             #expect(result == .pending)
             #expect(PaywallPurchaseEffect.of(result) == .waitForApproval)

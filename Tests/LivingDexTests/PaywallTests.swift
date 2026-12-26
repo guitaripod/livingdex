@@ -1,3 +1,4 @@
+@testable import MidgarOffersUI
 import XCTest
 @testable import LivingDex
 
@@ -59,5 +60,33 @@ final class PaywallTests: XCTestCase {
         XCTAssertEqual(
             plans.map(\.id),
             ["com.guitaripod.livingdex.pro.annual", "com.guitaripod.livingdex.pro.monthly"])
+    }
+
+    func testACampaignSellsThePlanForLessUnderItsOwnName() {
+        let campaign = MidgarPlanOffer(
+            productID: "com.guitaripod.livingdex.shelf.pro.winter", insteadOf: ProProduct.annual.rawValue, price: 17.99,
+            priceDisplay: "$17.99", regular: 29.99, regularDisplay: "$29.99", detail: "Until January 6")
+        let quotes = [
+            quote(.annual, price: 29.99, displayPrice: "$29.99", trialDays: 3),
+            quote(.monthly, price: 4.99, displayPrice: "$4.99"),
+        ]
+        let plans = PaywallPlan.assemble(from: ProPlanQuote.onSale(quotes, campaign: campaign))
+        XCTAssertEqual(plans.map(\.id), [campaign.productID, ProProduct.monthly.rawValue])
+        XCTAssertEqual(plans.map(\.displayPrice), ["$17.99", "$4.99"])
+        XCTAssertEqual(plans.first?.headline, "Annual")
+        XCTAssertEqual(plans.first?.ribbon, "Save 40%")
+        XCTAssertEqual(plans.first?.footnote, "≈ $1.50 / mo\nUntil January 6")
+        XCTAssertNil(plans.first?.trialDays)
+        XCTAssertEqual(PaywallPlan.assemble(from: ProPlanQuote.onSale(quotes, campaign: nil)).map(\.displayPrice), ["$29.99", "$4.99"])
+    }
+
+    func testThePlanACampaignLowersTakesTheRibbonFromTheAnnual() {
+        let campaign = MidgarPlanOffer(
+            productID: "com.guitaripod.livingdex.shelf.pro.monthly", insteadOf: ProProduct.monthly.rawValue, price: 1.99,
+            priceDisplay: "$1.99", regular: 4.99, regularDisplay: "$4.99", detail: nil)
+        let plans = PaywallPlan.assemble(from: ProPlanQuote.onSale(
+            [quote(.annual, price: 29.99, displayPrice: "$29.99"), quote(.monthly, price: 4.99, displayPrice: "$4.99")], campaign: campaign))
+        XCTAssertEqual(plans.map(\.isRecommended), [false, true])
+        XCTAssertEqual(plans.map(\.ribbon), [nil, "Save 60%"])
     }
 }

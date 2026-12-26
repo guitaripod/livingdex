@@ -1,8 +1,10 @@
+import MidgarOffersUI
 import UIKit
 
 /// A selectable Pro-plan card on the paywall. The billed price + cadence dominate; the
 /// monthly-equivalent (annual) sits subordinate beneath it. The recommended annual carries
-/// the single "Best value" ribbon. Selection is shown with an accent border, a tinted
+/// the single "Best value" ribbon, which a plan a campaign sells for less takes over, with its
+/// regular price struck through beside the price. Selection is shown with an accent border, a tinted
 /// fill, and a filled check — never color alone (the check glyph and the accessibility
 /// `.selected` trait carry it too). Built on the same Liquid-Glass surface as the rest of
 /// the Field HUD.
@@ -67,14 +69,19 @@ final class PaywallPlanCard: UIControl {
         cadenceLabel.font = .preferredFont(forTextStyle: .subheadline)
         cadenceLabel.adjustsFontForContentSizeCategory = true
         cadenceLabel.textColor = .secondaryLabel
-        cadenceLabel.text = plan.cadenceCaption
+        if let campaign = plan.campaign {
+            cadenceLabel.attributedText = campaign.struckRegular(
+                before: plan.cadenceCaption, font: cadenceLabel.font, color: cadenceLabel.textColor)
+        } else {
+            cadenceLabel.text = plan.cadenceCaption
+        }
 
         equivalentLabel.font = .preferredFont(forTextStyle: .footnote)
         equivalentLabel.adjustsFontForContentSizeCategory = true
         equivalentLabel.textColor = .secondaryLabel
         equivalentLabel.numberOfLines = 0
-        equivalentLabel.text = plan.monthlyEquivalent
-        equivalentLabel.isHidden = (plan.monthlyEquivalent == nil)
+        equivalentLabel.text = plan.footnote
+        equivalentLabel.isHidden = (plan.footnote == nil)
 
         check.contentMode = .scaleAspectFit
         check.preferredSymbolConfiguration = UIImage.SymbolConfiguration(pointSize: 24, weight: .semibold)
@@ -136,17 +143,16 @@ final class PaywallPlanCard: UIControl {
         return UIFont(descriptor: descriptor, size: 0)
     }
 
-    /// The recommended (annual) plan carries the single "Best value" chip, folding in the
+    /// The recommended plan carries the single ``PaywallPlan/ribbon`` chip, folding in the
     /// live savings when one resolved, so the accent signal is never split across two
     /// competing chips on the same card. It sits inside the card above the headline — fully
     /// within the card's bounds so no ancestor clip can shear it (an outside-the-bounds
     /// straddling ribbon is clipped by the cards stack).
     private func installRibbonIfNeeded(in column: UIStackView) {
-        guard plan.isRecommended else {
+        guard let text = plan.ribbon else {
             ribbon.isHidden = true
             return
         }
-        let text = plan.savings.map { String(localized: "Best value · \($0)") } ?? String(localized: "Best value")
         ribbon.render(text: text)
         column.insertArrangedSubview(ribbon, at: 0)
         column.setCustomSpacing(DesignSystem.Spacing.s, after: ribbon)
@@ -176,10 +182,16 @@ final class PaywallPlanCard: UIControl {
 
     private func accessibilityCopy() -> String {
         var parts: [String] = []
-        if plan.isRecommended { parts.append(String(localized: "Best value")) }
+        if let campaign = plan.campaign {
+            campaign.savedBadge().map { parts.append($0) }
+        } else if plan.isRecommended {
+            parts.append(String(localized: "Best value"))
+        }
         parts.append(String(localized: "\(plan.headline), \(plan.displayPrice) \(plan.cadenceCaption)"))
+        if let campaign = plan.campaign { parts.append(campaign.spokenRegularPrice) }
         if let equivalent = plan.monthlyEquivalentSpoken { parts.append(equivalent) }
-        if let savings = plan.savings { parts.append(savings) }
+        if plan.campaign == nil, let savings = plan.savings { parts.append(savings) }
+        if let detail = plan.campaign?.detail { parts.append(detail) }
         return parts.joined(separator: ", ")
     }
 }

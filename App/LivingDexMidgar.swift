@@ -3,6 +3,7 @@ import MidgarBoardUI
 import MidgarCommerce
 import MidgarCore
 import MidgarCredits
+import MidgarOffers
 import MidgarPortal
 import MidgarUI
 
@@ -121,7 +122,9 @@ final class LivingDexMidgar: Sendable {
     /// Configures anonymous signals for the portal and starts the Midgar ID in the background, so the app holds one
     /// before mako is first asked to link it. Call once at launch. A test host or a demo capture talks to no Midgar
     /// service.
+    @MainActor
     func start() {
+        MidgarOffers.configure(slug: Self.appID, shop: store)
         guard Self.reachesMidgarServices else {
             MidgarLog.info("Midgar services not started: test host or demo", category: .auth)
             return

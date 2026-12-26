@@ -1,6 +1,8 @@
 import Combine
 import MidgarCommerce
 import MidgarCore
+import MidgarOffers
+import MidgarOffersUI
 import MidgarStage
 import UIKit
 
@@ -24,7 +26,8 @@ final class PaywallViewController: UIViewController {
 
     private let access: ProAccess
     private let reason: String
-    private let fixedPlans: [PaywallPlan]?
+    private let fixedPlans: (@MainActor () -> [PaywallPlan])?
+    private var restoreButton: UIButton?
     private let placement: MidgarSignal.Placement
     private var hasNotedShown = false
     private var cancellables = Set<AnyCancellable>()
@@ -58,7 +61,7 @@ final class PaywallViewController: UIViewController {
         access: ProAccess = .shared,
         reason: String = PaywallPresenter.defaultReason,
         shortfall: Int? = nil,
-        fixedPlans: [PaywallPlan]? = nil,
+        fixedPlans: (@MainActor () -> [PaywallPlan])? = nil,
         placement: MidgarSignal.Placement = .feature
     ) {
         self.access = access
@@ -72,6 +75,13 @@ final class PaywallViewController: UIViewController {
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
         noteShownOnce()
+        noteCampaignShown()
+    }
+
+    /// Reports a campaign's price once it is on screen.
+    private func noteCampaignShown() {
+        guard viewIfLoaded?.window != nil else { return }
+        plans.lazy.compactMap(\.campaign).first?.didShow()
     }
 
     override func viewSafeAreaInsetsDidChange() {
@@ -217,7 +227,7 @@ final class PaywallViewController: UIViewController {
     /// retry, unless plans were already shown, which stay: a refresh failure never discards store-sourced prices.
     private func loadPlans() {
         if let fixedPlans {
-            render(.loaded(fixedPlans))
+            render(.loaded(fixedPlans()))
             return
         }
         if plans.isEmpty { render(.loading) }
@@ -242,6 +252,11 @@ final class PaywallViewController: UIViewController {
                 UINotificationFeedbackGenerator().notificationOccurred(.success)
                 self?.celebrateThenDismiss()
             }
+            .store(in: &cancellables)
+
+        NotificationCenter.default.publisher(for: MidgarOffers.didChange)
+            .receive(on: DispatchQueue.main)
+            .sink { [weak self] _ in self?.loadPlans() }
             .store(in: &cancellables)
 
         ModelRegionModel.shared.modelsAvailablePublisher
@@ -278,7 +293,7 @@ final class PaywallViewController: UIViewController {
         // must not wipe the user's current selection back to annual.
         guard plans != self.plans else { return }
         self.plans = plans
-        selectedIndex = plans.firstIndex { $0.billing == .annual } ?? 0
+        selectedIndex = plans.firstIndex(where: \.isRecommended) ?? 0
         cards = plans.enumerated().map { index, plan in
             let card = PaywallPlanCard(plan: plan)
             card.isSelected = index == selectedIndex
@@ -287,6 +302,14 @@ final class PaywallViewController: UIViewController {
         }
         replaceCardRows(with: cards)
         updateCTA()
+        nameRestoreButton()
+        noteCampaignShown()
+    }
+
+    /// While a campaign lowers a price, the restore button speaks to whoever has Pro already, so nobody pays twice.
+    private func nameRestoreButton() {
+        let isLowered = plans.contains { $0.campaign != nil }
+        restoreButton?.setTitle(isLowered ? MidgarPlanOffer.alreadyHaveIt : String(localized: "Restore"), for: .normal)
     }
 
     private func renderLoading() {
@@ -402,6 +425,7 @@ final class PaywallViewController: UIViewController {
                 else if let link = URL(string: url) { self?.open(link) }
             }, for: .touchUpInside)
             links.addArrangedSubview(button)
+            if url.isEmpty { restoreButton = button }
         }
         return links
     }
@@ -413,7 +437,7 @@ final class PaywallViewController: UIViewController {
         Task { [weak self] in
             guard let self else { return }
             do {
-                let result = try await self.access.purchase(plan.product, in: self.view.window?.windowScene)
+                let result = try await self.access.purchase(plan.id, in: self.view.window?.windowScene)
                 self.setPurchasing(false)
                 if PaywallPurchaseEffect.of(result) == .waitForApproval {
                     self.presentAlert(
@@ -422,7 +446,7 @@ final class PaywallViewController: UIViewController {
                 }
             } catch {
                 self.setPurchasing(false)
-                MidgarLog.error("purchase failed \(plan.product.rawValue): \(error)", category: .credits)
+                MidgarLog.error("purchase failed \(plan.id): \(error)", category: .credits)
                 ReviewPrompt.notePurchaseFailure()
                 self.presentAlert(
                     String(localized: "Purchase didn't complete"),

@@ -18,7 +18,7 @@ enum PaywallPresenter {
         access: ProAccess = .shared,
         reason: String = defaultReason,
         shortfall: Int? = nil,
-        fixedPlans: [PaywallPlan]? = nil,
+        fixedPlans: (@MainActor () -> [PaywallPlan])? = nil,
         placement: MidgarSignal.Placement = .feature,
         onDismiss: (@MainActor () -> Void)? = nil
     ) -> Bool {

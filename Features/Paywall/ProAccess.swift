@@ -2,6 +2,7 @@ import Combine
 import Foundation
 import MidgarCommerce
 import MidgarCore
+import MidgarOffersUI
 import UIKit
 
 /// Whether this person has Pro, and the plans the paywall sells. The purchase engine is MidgarStore: it buys, finishes,
@@ -50,7 +51,7 @@ final class ProAccess {
         URL(string: "https://apps.apple.com/account/subscriptions")!
     }
 
-    /// The plans on offer, annual first, with StoreKit's prices and the free trial this customer may use. Empty where
+    /// The plans on offer, annual first, with StoreKit's prices, a campaign's among them, and the free trial this customer may use. Empty where
     /// the app has no store. Throws when StoreKit cannot load the products.
     func plans() async throws -> [PaywallPlan] {
         guard let store else {
@@ -63,23 +64,23 @@ final class ProAccess {
                 ProPlanQuote(product: product, storeProduct: $0, trial: trials[product.rawValue])
             }
         }
-        return PaywallPlan.assemble(from: quotes)
+        return PaywallPlan.assemble(from: ProPlanQuote.onSale(quotes, campaign: .current(among: LivingDexPacks.proProductIDs)))
     }
 
     /// Buys a plan through the store, which carries the Midgar ID as `appAccountToken`. The confirmation sheet is
     /// anchored to `scene` when there is one.
-    func purchase(_ product: ProProduct, in scene: UIScene?) async throws -> MidgarPurchaseResult {
+    func purchase(_ productID: String, in scene: UIScene?) async throws -> MidgarPurchaseResult {
         guard let store else {
             throw MidgarStoreError.unsupportedPlatform
         }
         let result: MidgarPurchaseResult
         if let scene {
-            result = try await store.purchase(product.rawValue, confirmIn: scene)
+            result = try await store.purchase(productID, confirmIn: scene)
         } else {
-            result = try await store.purchase(product.rawValue)
+            result = try await store.purchase(productID)
         }
         await readEntitlements()
-        MidgarLog.info("purchase \(result) \(product.rawValue)", category: .credits)
+        MidgarLog.info("purchase \(result) \(productID)", category: .credits)
         return result
     }
 
