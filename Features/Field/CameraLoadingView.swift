@@ -1,3 +1,4 @@
+import MidgarCore
 import UIKit
 
 /// Opaque cover shown over the not-yet-live camera preview during cold start. The
@@ -42,6 +43,7 @@ final class CameraLoadingView: UIView {
     func startBreathing() {
         glyph.layer.removeAllAnimations()
         let pulse = CAAnimationGroup()
+        pulse.preferredFrameRateRange = MidgarFrameRate.ambient.range()
         let opacity = CABasicAnimation(keyPath: "opacity")
         opacity.fromValue = 0.45
         opacity.toValue = 1.0

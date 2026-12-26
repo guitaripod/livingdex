@@ -1,4 +1,5 @@
 import LivingDexCore
+import MidgarCore
 import UIKit
 
 /// Step 2: choose a starter. A paging carousel of four real species; the centred card is the choice
@@ -406,12 +407,14 @@ private final class ViewfinderCatchView: UIView {
         }
         brackets.path = Self.bracketPath(in: target.insetBy(dx: -14, dy: -14), arm: 34).cgPath
         let closing = CABasicAnimation(keyPath: "path")
+        closing.preferredFrameRateRange = MidgarFrameRate.motion.range()
         closing.fromValue = Self.bracketPath(in: target.insetBy(dx: -90, dy: -110), arm: 34).cgPath
         closing.toValue = brackets.path
         closing.duration = 0.45
         closing.timingFunction = CAMediaTimingFunction(name: .easeOut)
         brackets.add(closing, forKey: "close")
         let fade = CABasicAnimation(keyPath: "opacity")
+        fade.preferredFrameRateRange = MidgarFrameRate.motion.range()
         fade.fromValue = 0
         fade.toValue = 1
         fade.duration = 0.3

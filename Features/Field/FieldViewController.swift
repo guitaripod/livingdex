@@ -480,6 +480,7 @@ final class FieldViewController: UIViewController {
         configureCameraControls()
 
         let fade = CABasicAnimation(keyPath: "opacity")
+        fade.preferredFrameRateRange = MidgarFrameRate.motion.range()
         fade.fromValue = 0
         fade.toValue = 1
         fade.duration = 0.3

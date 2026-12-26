@@ -1,4 +1,5 @@
 import LivingDexCore
+import MidgarCore
 import UIKit
 
 /// A game-like profile hero: a level ring with XP progress, and stat tiles for
@@ -127,6 +128,7 @@ final class ProfileHeaderView: UIView {
         layoutIfNeeded()
         let ratio = CGFloat(lp.into) / CGFloat(max(1, lp.span))
         let anim = CABasicAnimation(keyPath: "strokeEnd")
+        anim.preferredFrameRateRange = MidgarFrameRate.motion.range()
         anim.fromValue = ringLayer.strokeEnd
         anim.toValue = ratio
         anim.duration = 0.5

@@ -1,3 +1,4 @@
+import MidgarCore
 import UIKit
 
 /// Step 1: three rarity-framed species cards float in a fan over the illustrated backdrop, with a
@@ -205,6 +206,7 @@ final class FloatingCardView: UIView {
     func startFloating(phase: Double) {
         guard !Motion.reduced else { return }
         let bob = CABasicAnimation(keyPath: "position.y")
+        bob.preferredFrameRateRange = MidgarFrameRate.drift.range()
         bob.fromValue = layer.position.y - 7
         bob.toValue = layer.position.y + 7
         bob.duration = 3.0 + phase * 0.55

@@ -1,3 +1,4 @@
+import MidgarCore
 import UIKit
 
 /// The first-run backdrop: the app's own realm illustrations, crossfading between steps and
@@ -84,6 +85,7 @@ final class OnboardingBackdropView: UIView {
         sway.fromValue = -14
         sway.toValue = 14
         let group = CAAnimationGroup()
+        group.preferredFrameRateRange = MidgarFrameRate.ambient.range()
         group.animations = [zoom, sway]
         group.duration = 26
         group.autoreverses = true
