@@ -14,7 +14,7 @@ final class SettingsViewController: UIViewController {
     private lazy var list = MidgarSettingsViewController(
         title: String(localized: "Settings"),
         sections: makeSections(),
-        portalCards: [MidgarEntryView(config: LivingDexMidgar.shared.portalConfig), MidgarBugBoardEntryView()],
+        portalCards: [MidgarEntryView(config: LivingDexMidgar.shared.portalConfig), MidgarFeedbackView(appStoreID: LegalLinks.appStoreID)],
         theme: .livingDex
     )
 
