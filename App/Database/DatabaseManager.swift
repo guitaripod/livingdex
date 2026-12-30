@@ -9,24 +9,57 @@ final class DatabaseManager: @unchecked Sendable {
 
     let dbQueue: DatabaseQueue
 
+    /// Set when this session's store is not the person's real one, so the tab shell can say so once
+    /// at launch instead of showing a silently empty Dex. A store that could not be opened is
+    /// quarantined under a backup name first and the session goes on with a fresh one; only when
+    /// even that fails does the session run on memory alone, where nothing written is kept.
+    private(set) var replacedStore = false
+
     private init() {
-        do {
-            let support = try FileManager.default.url(
-                for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true)
-            let dir = support.appendingPathComponent("livingdex", isDirectory: true)
-            try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
-            let path = dir.appendingPathComponent("livingdex.sqlite").path
-            let queue = try DatabaseQueue(path: path)
-            try Self.runMigrations(queue)
-            dbQueue = queue
-            MidgarLog.info("database opened at \(path)", category: .persistence)
-        } catch {
-            MidgarLog.error("database open failed, falling back to in-memory: \(error)", category: .persistence)
+        var opened: DatabaseQueue?
+        var quarantined = false
+        for attempt in 0..<2 {
+            do {
+                let support = try FileManager.default.url(
+                    for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true)
+                let dir = support.appendingPathComponent("livingdex", isDirectory: true)
+                try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+                let path = dir.appendingPathComponent("livingdex.sqlite").path
+                if attempt > 0 {
+                    try Self.quarantineBrokenStore(at: path)
+                    quarantined = true
+                }
+                let queue = try DatabaseQueue(path: path)
+                try Self.runMigrations(queue)
+                opened = queue
+                MidgarLog.info("database opened at \(path)", category: .persistence)
+                break
+            } catch {
+                MidgarLog.error("database open attempt \(attempt) failed: \(error)", category: .persistence)
+            }
+        }
+        if let opened {
+            dbQueue = opened
+            replacedStore = quarantined
+        } else {
+            replacedStore = true
+            MidgarLog.error("database unusable, falling back to in-memory; nothing written this session is kept", category: .persistence)
             // swiftlint:disable:next force_try
             let queue = try! DatabaseQueue()
             try? Self.runMigrations(queue)
             dbQueue = queue
         }
+    }
+
+    /// Moves a store that could not be opened out of the way under a timestamped backup name, so
+    /// the next attempt starts on a fresh file and nothing is deleted. The WAL and SHM sidecars go
+    /// with it.
+    private static func quarantineBrokenStore(at path: String) throws {
+        let stamp = Int(Date().timeIntervalSince1970)
+        for suffix in ["", "-wal", "-shm"] where FileManager.default.fileExists(atPath: path + suffix) {
+            try FileManager.default.moveItem(atPath: path + suffix, toPath: "\(path).broken-\(stamp)\(suffix)")
+        }
+        MidgarLog.info("broken store quarantined under stamp \(stamp)", category: .persistence)
     }
 
     init(inMemoryName: String) throws {

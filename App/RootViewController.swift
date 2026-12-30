@@ -37,15 +37,33 @@ final class RootViewController: UITabBarController, UITabBarControllerDelegate {
         ]
     }
 
-    #if DEBUG
-    private var didOpenDemoRoute = false
+    private var didPresentDatabaseNotice = false
 
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
+        presentDatabaseNoticeIfNeeded()
+        #if DEBUG
         guard DemoSeeder.isEnabled, !didOpenDemoRoute else { return }
         didOpenDemoRoute = true
         DemoSeeder.openRoute(on: self)
+        #endif
     }
+
+    /// Says once, over whatever screen is up, that this session runs on a replacement store: an
+    /// empty-looking Dex with no word would read as lost data.
+    private func presentDatabaseNoticeIfNeeded() {
+        guard !didPresentDatabaseNotice, DatabaseManager.shared.replacedStore else { return }
+        didPresentDatabaseNotice = true
+        let alert = UIAlertController(
+            title: String(localized: "Couldn't open your Dex"),
+            message: String(localized: "A fresh Dex was started. Your previous collection was kept in a backup on this device — contact support to get it back."),
+            preferredStyle: .alert)
+        alert.addAction(UIAlertAction(title: String(localized: "OK"), style: .default))
+        present(alert, animated: true)
+    }
+
+    #if DEBUG
+    private var didOpenDemoRoute = false
     #endif
 
     func tabBarController(_ tabBarController: UITabBarController, didSelect viewController: UIViewController) {
