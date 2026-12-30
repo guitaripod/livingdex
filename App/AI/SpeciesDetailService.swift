@@ -40,6 +40,7 @@ final class SpeciesDetailService: NSObject, @unchecked Sendable {
             guard let c = decoded.call, let u = URL(string: c.url) else { return nil }
             return SpeciesCall(url: u, recordist: c.recordist, license: c.license, source: c.source)
         } catch {
+            MidgarLog.info("species call lookup failed, no recording shown: \(error)", category: .ai)
             return nil
         }
     }
