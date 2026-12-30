@@ -94,9 +94,9 @@ final class CardFanView: UIView {
 
     override init(frame: CGRect) {
         let picks: [(String, String, UIColor)] = [
-            ("sample-robin", "European Robin", DesignSystem.Color.rarityUncommon),
-            ("sample-red-fox", "Red Fox", DesignSystem.Color.rarityRare),
-            ("sample-fly-agaric", "Fly Agaric", DesignSystem.Color.rarityCommon),
+            ("sample-robin", String(localized: "European Robin"), DesignSystem.Color.rarityUncommon),
+            ("sample-red-fox", String(localized: "Red Fox"), DesignSystem.Color.rarityRare),
+            ("sample-fly-agaric", String(localized: "Fly Agaric"), DesignSystem.Color.rarityCommon),
         ]
         cards = picks.map { FloatingCardView(photo: SampleLibrary.image(named: $0.0), name: $0.1, accent: $0.2) }
         super.init(frame: frame)

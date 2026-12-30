@@ -15,10 +15,10 @@ final class CreditsViewController: UIViewController, UITableViewDataSource, UITa
 
     private let tableView = UITableView(frame: .zero, style: .insetGrouped)
 
-    private static let robin = "European Robin"
-    private static let redFox = "Red Fox"
-    private static let flyAgaric = "Fly Agaric"
-    private static let woodAnemone = "Wood Anemone"
+    private static let robin = String(localized: "European Robin")
+    private static let redFox = String(localized: "Red Fox")
+    private static let flyAgaric = String(localized: "Fly Agaric")
+    private static let woodAnemone = String(localized: "Wood Anemone")
     private static let gbif = "GBIF"
     private static let wikipedia = "Wikipedia"
     private static let wikimediaCommons = "Wikimedia Commons"
