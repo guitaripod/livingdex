@@ -22,7 +22,7 @@ final class CreditsModel {
 
     private var runTask: Task<Void, Never>?
     private var retryTask: Task<Void, Never>?
-    private var retryDelay = Self.firstRetryDelay
+    private var retryDelay = CreditsModel.firstRetryDelay
 
     private static let firstRetryDelay: Duration = .seconds(15)
     private static let retryCeiling: Duration = .seconds(120)
