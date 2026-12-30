@@ -56,7 +56,7 @@ final class RootViewController: UITabBarController, UITabBarControllerDelegate {
         didPresentDatabaseNotice = true
         let alert = UIAlertController(
             title: String(localized: "Couldn't open your Dex"),
-            message: String(localized: "A fresh Dex was started. Your previous collection was kept in a backup on this device — contact support to get it back."),
+            message: String(localized: "A fresh Dex was started. Your previous collection was kept in a backup on this device. Contact support to get it back."),
             preferredStyle: .alert)
         alert.addAction(UIAlertAction(title: String(localized: "OK"), style: .default))
         present(alert, animated: true)
