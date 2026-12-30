@@ -21,6 +21,11 @@ final class CreditsModel {
     @Published private(set) var knownBalance: Int?
 
     private var runTask: Task<Void, Never>?
+    private var retryTask: Task<Void, Never>?
+    private var retryDelay = Self.firstRetryDelay
+
+    private static let firstRetryDelay: Duration = .seconds(15)
+    private static let retryCeiling: Duration = .seconds(120)
 
     init(source: (any MidgarCreditStoreSource)?) {
         self.source = source
@@ -57,18 +62,41 @@ final class CreditsModel {
 
     /// Drops the balance of an account that was deleted, so no screen shows credits the wallet no longer holds.
     func forget() {
+        retryTask?.cancel()
         knownBalance = nil
     }
 
-    /// Reads the balance from the wallet. A failed read keeps the last balance known.
+    /// Reads the balance from the wallet. A failed read keeps the last balance known and, while the
+    /// balance has never been read at all, schedules a retry.
     func refresh() async {
         guard let source else {
             return
         }
         do {
             apply(try await source.refresh().credits)
+            retryDelay = Self.firstRetryDelay
         } catch {
             MidgarLog.notice("credits balance read failed: \(error)", category: .credits)
+            scheduleRetry()
+        }
+    }
+
+    /// While the balance has never been read the meter stays hidden and a free player cannot see
+    /// their identifications left, so a failed first read retries with a growing delay until the
+    /// wallet answers, instead of waiting for the next foreground.
+    private func scheduleRetry() {
+        guard knownBalance == nil else {
+            return
+        }
+        retryTask?.cancel()
+        let delay = retryDelay
+        retryDelay = min(retryDelay * 2, Self.retryCeiling)
+        retryTask = Task { [weak self] in
+            try? await Task.sleep(for: delay)
+            guard !Task.isCancelled else {
+                return
+            }
+            await self?.refresh()
         }
     }
 
